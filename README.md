@@ -634,7 +634,8 @@ vendor already sells under the original ID (217244, 217258, 217271, 217280,
 on vendors (Dragonscale Breastplates 227898/227902/228309, Tempest
 Gauntlets 228313, the 2289xx formulas, the Insignia variants 209611-209626
 and more). Remove them the same way once someone confirms the client cannot
-show them.
+show them. Checked in game and fine: Pattern: Invoker's Cord / Mantle
+(215369, 215370) and Recipe: Elixir of Coalesced Regret (210709).
 
 ### Quest log of 40
 
