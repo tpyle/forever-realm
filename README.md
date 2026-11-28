@@ -622,6 +622,20 @@ in. 081 sets StartItem to the writ (from the client's StartQuestID, checked
 against each quest's objective), as upstream's `2026_11_20_63` does for the
 Shipping Labels (their issue #354). Drop it once upstream fixes the writs.
 
+### Season of Discovery patterns off vendors (082)
+
+Upstream's world data has vendors selling Season of Discovery patterns
+(VerifiedBuild 0, so added by hand). The client shows them as "Retrieving
+item information" and using one teaches nothing. 082 takes seven off sale:
+Pattern: Incandescent Mooncloth Robe (228303, at the Shen'dralar Provisioner;
+its robe item does not exist), plus copies of Classic patterns that the same
+vendor already sells under the original ID (217244, 217258, 217271, 217280,
+217282). No restart: `.reload npc_vendor`. Other SoD-range items are still
+on vendors (Dragonscale Breastplates 227898/227902/228309, Tempest
+Gauntlets 228313, the 2289xx formulas, the Insignia variants 209611-209626
+and more). Remove them the same way once someone confirms the client cannot
+show them.
+
 ### Quest log of 40
 
 The Forever client's quest log counts to 40 (12/40), but the core kept
