@@ -716,6 +716,17 @@ never started a server, so steps 4 and 5 only turned up during the deploy:
 5. Stop it, run `tools/rerun_custom_sql.sh` (it lists the tables that
    changed: those upstream had overwritten), start again.
 
+The 2026-12-04 merge (WoW Forever 0.1.40, client builds 71091 and 71139,
+32 commits, merge `3e893ce741`; 2 auth, 20 hotfixes and 171 world files) had
+one conflict, in `StatSystem.cpp`: upstream made the spirit health regen
+formula a helper taking the class (for its Dwarf floor), where we switched on
+`GetEffectiveClass()`. The helper stays and gets the class stance's class,
+for the floor too. The updater re-ran nothing at the first start;
+`rerun_custom_sql.sh` put back rows in `creature_template_model` and
+`quest_poi`. Config: 71091 and 71139 are added to `Realm.AlsoAcceptBuilds`.
+Upstream turned area looting off by default; `Loot.EnableAELoot` stays 1
+here. The new `Rate.PetHappiness.Decay` keeps its default (1.0).
+
 The 2026-11-22 merge (WoW Forever 0.1.39.1, client build 71037, 14 commits,
 merge `b10d9f4c42`) had two conflicts, both kept on both sides: the includes
 in `KillRewarder.cpp`, and upstream's shared-corpse loot comment next to our
