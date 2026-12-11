@@ -122,6 +122,8 @@ SETTINGS = {
         # players' own listings. Amounts are three times the preset's (1500/1500/600/100).
         # 0.1.40 turned area looting off by default (one corpse per loot window, as on live); kept on as it was here.
         "Loot.EnableAELoot": "1",
+        # Find Herbs, Find Minerals and Find Treasure stay on together, and alongside one creature tracking (0.1.41; needs a restart).
+        "Classic.StackResourceTracking": "1",
         "AuctionHouseBot.Seller.Enabled": "1",
         "AuctionHouseBot.Account": "2000000001",
         "AuctionHouseBot.Sellers.Count": "12",
