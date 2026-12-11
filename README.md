@@ -411,7 +411,11 @@ never passes on. `/stance ping` tests the link.
   back to Blizzard's on other configs) and sends a click as `LEARN`; the
   server's reply rewrites the config, and the window's node cache is
   marked stale rather than the tree loaded again (which emptied it for a
-  frame). `/stance tree [class id]` opens any learned stance class's tree
+  frame). The addon asks for every learned stance's ranks (`TALENTS`) as
+  soon as it knows the stances (1.6): up to 1.5 only its own window asked,
+  so on a stance tree in the client's window every talent past the first
+  row read as locked until the first learn, and the click played no
+  sound. `/stance tree [class id]` opens any learned stance class's tree
   there. `/stance talents` opens the addon's own window, `/stance scale`
   or the corner grip sizes it (for the whole account).
 - **A bar per stance** (the server's, since ForeverStances 1.5). The main

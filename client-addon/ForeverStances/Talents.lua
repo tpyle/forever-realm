@@ -671,3 +671,16 @@ ns.On("TALENTS", function()
     -- the update of the config's entries comes with the server's reply; draw once it is in
     C_Timer.After(0.3, Redraw)
 end)
+
+-- Every learned stance's ranks are asked for as soon as the stances are known. Up to 1.5 only this addon's own window asked
+-- (ShowTalents), so on a stance tree opened in the client's window (N, the micro button) the ranks were missing until the
+-- first learn: every talent past the first row read as locked (CanLearn), which drew it so and skipped the select sound.
+local asked = {}
+ns.On("STATE", function()
+    for _, classId in ipairs(ns.state.learned) do
+        if not asked[classId] and not (ns.talents and ns.talents[classId]) then
+            asked[classId] = true
+            ns.Send("TALENTS " .. classId)
+        end
+    end
+end)
