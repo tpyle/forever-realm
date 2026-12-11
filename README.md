@@ -716,6 +716,20 @@ never started a server, so steps 4 and 5 only turned up during the deploy:
 5. Stop it, run `tools/rerun_custom_sql.sh` (it lists the tables that
    changed: those upstream had overwritten), start again.
 
+The 2026-12-11 merge (WoW Forever 0.1.41, client build 71309, 5 commits,
+merge `60636ed315`; 1 auth, 2 characters, 20 hotfixes and 236 world files)
+had one conflict, in `Player::LearnSkillRewardedSpells`: upstream now skips
+Availability 0 language lines inside the block that we look up through
+`ClassStance::GetSkillRaceClassInfo` (both kept). `rerun_custom_sql.sh` ran
+before the first start this time (it put back rows in `quest_template`,
+`quest_offer_reward` and `quest_request_items`), and the updater re-ran
+nothing, so one start was enough. Config: 71309 is added to
+`Realm.AlsoAcceptBuilds`. Upstream's new settings keep their defaults:
+Blizzard's 1 December 2026 hotfix is on (15 health per Stamina point in the
+core, and `Classic.EnemyDamage.OutdoorPct` 20 / `HighDungeonPct` 10 more
+damage from enemies), `Loot.JunkToGold` 0, `Classic.StackResourceTracking`
+0, `Instance.MaxPlayers.*` 0, `Classic.PetGearScaling` 1.
+
 The 2026-12-04 merge (WoW Forever 0.1.40, client builds 71091 and 71139,
 32 commits, merge `3e893ce741`; 2 auth, 20 hotfixes and 171 world files) had
 one conflict, in `StatSystem.cpp`: upstream made the spirit health regen
