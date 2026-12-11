@@ -555,6 +555,19 @@ WotLK realm): each member earns what they would have alone, so grouping
 costs nothing. Nothing still goes to a member for whom the creature is
 gray. Summons of a scaled creature use the retail multipliers.
 
+### Turn/strafe keys (ForeverTurnStrafe)
+
+The client's returning-player check (`Blizzard_RPE_TurnStrafe`,
+`C_KeyBindings.UpdateTurnStrafeBindingsForCharacter`) sets the turn/strafe
+keys back to Enhanced after a loading screen (seen leaving the Stockade,
+2026-12-11); not at a relog. The server is not part of it: it sends
+account data only at login, nothing at a teleport, and the account's saved
+bindings were Classic all along. `client-addon/ForeverTurnStrafe`
+remembers the style picked with the Classic/Enhanced buttons (a hook on
+`C_KeyBindings.SetTurnStrafeStyle`) and puts it back two seconds after
+each loading screen or binding update, out of combat. Keys bound by hand
+(style Custom) are left alone. `/turnstrafe classic | enhanced | off`.
+
 ### Core fixes for the Classic client
 
 - Transmog: only soulbound items were collected, and most white and grey

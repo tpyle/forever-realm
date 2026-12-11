@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Forever Turn/Strafe
+## Notes: Keeps the turn/strafe keys you chose (Classic or Enhanced) when the client switches them back after a loading screen. /turnstrafe
+## Version: 1.0
+## SavedVariables: ForeverTurnStrafeDB
+
+ForeverTurnStrafe.lua
