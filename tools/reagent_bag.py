@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Writes custom-sql/080_crafting_reagent_bag_hotfix.sql (and its rollback): 40 and 64 slot bags for every crafting reagent.
+"""Writes custom-sql/080_crafting_reagent_bag_hotfix.sql (and its rollback): 40 and 64 slot bags for every crafting reagent,
+and a plain 64 slot bag.
 
 A profession bag holds what shares a bit of its own BagFamily (Item.cpp ItemCanGoIntoBag, and the client's bag check).
 Cloth, thread, meat, elementals, engineering parts, stone and the like have no family bit at all, so no bag could take
@@ -10,7 +11,8 @@ Diamond, Deviate Fish, Holiday Spices and so on). Their other bits stay, so herb
 Each bag (BAGS, hotfix only) is a copy of Satchel of Cenarius (22252) as an Engineering Bag (container subclass 4, which
 no Classic bag uses; the server needs a profession subclass to check families, and subclass 11 reagent bags only go in
 the reagent bag slot), BagFamily = REAGENT_FAMILY. The server takes up to 98 slots (MAX_BAG_SIZE). The client shows "Engineering Bag" on it: the server has no
-ItemSubClass hotfix table to rename the subclass. Created with .additem only (no vendor or recipe).
+ItemSubClass hotfix table to rename the subclass. The plain bag (Endless Bag) is a copy of Bottomless Bag (14156), a
+regular container (subclass 0, no family) that holds anything. Created with .additem only (no vendor or recipe).
 
 The reagents' records are whole ItemSparse rows, as in 059: a record no hotfix row has yet comes from the client's
 ItemSparse.db2 (INSERT IGNORE: an upstream row is kept), then one UPDATE sets the bit. Push IDs are 82000000 + item ID, so
@@ -34,10 +36,15 @@ BAG_DESCRIPTION = "Holds any crafting reagent."
 TEMPLATE_BAG = 22252          # Satchel of Cenarius (32 slot herb bag)
 ENGINEERING_CONTAINER = 4
 RARE, EPIC = 3, 4
-# ID, name, slots, quality, item level, sell price, push IDs (Item, ItemSparse)
+PLAIN_TEMPLATE = 14156       # Bottomless Bag (20 slot bag)
+# ID, name, slots, quality, item level, sell price, push IDs (Item, ItemSparse), template, subclass, family, description
 BAGS = [
-    (8104122, "Crafting Reagent Bag", 40, RARE, 70, 40000, (81001898, 81001899)),   # above 059's last, 81001897
-    (8104123, "Large Crafting Reagent Bag", 64, EPIC, 80, 100000, (81002081, 81002082)),   # above 087's 81002080
+    (8104122, "Crafting Reagent Bag", 40, RARE, 70, 40000, (81001898, 81001899),   # above 059's last, 81001897
+     TEMPLATE_BAG, ENGINEERING_CONTAINER, REAGENT_FAMILY, BAG_DESCRIPTION),
+    (8104123, "Large Crafting Reagent Bag", 64, EPIC, 80, 100000, (81002081, 81002082),   # above 087's 81002080
+     TEMPLATE_BAG, ENGINEERING_CONTAINER, REAGENT_FAMILY, BAG_DESCRIPTION),
+    (8104124, "Endless Bag", 64, EPIC, 80, 100000, (81002089, 81002090),   # above 090's 81002088
+     PLAIN_TEMPLATE, 0, 0, ""),
 ]
 BAG_IDS = [b[0] for b in BAGS]
 REAGENT_HOTFIX_BASE = 82000000
@@ -87,18 +94,18 @@ def main():
 
     bag_list = ", ".join(f"{b[1]} {b[0]} ({b[2]} slots)" for b in BAGS)
     lines = [
-        f"-- Crafting Reagent Bags (written by tools/reagent_bag.py): {bag_list}; each holds every crafting reagent.",
+        f"-- Crafting Reagent Bags (written by tools/reagent_bag.py): {bag_list}. The reagent bags hold every crafting reagent; Endless Bag is a plain bag.",
         f"-- Every reagent ({len(reagents)} items: {trade_goods} Trade Goods and {len(reagents) - trade_goods} others the client marks as used in a",
         f"-- tradeskill) gets bag family bit {REAGENT_FAMILY:#x}, the bags' only one; their other bits stay. Reagents without a",
         f"-- hotfix row get their record from the client's ItemSparse.db2 (INSERT IGNORE). The bags copy Satchel of Cenarius",
         f"-- ({TEMPLATE_BAG}) as an Engineering Bag (subclass {ENGINEERING_CONTAINER}). No vendor or recipe: .additem <ID>.",
         "-- Safe to run again. Apply to the `hotfixes` database; restart worldserver. Clients download the hotfixes at login.",
     ]
-    for bag_id, name, slots, quality, ilvl, sell, _ in BAGS:
-        item = dict(zip(item_cols, [TEMPLATE_BAG] + flat(items[TEMPLATE_BAG])))
-        item.update(ID=bag_id, SubclassID=ENGINEERING_CONTAINER)
-        bag = dict(zip(sparse_cols, records[TEMPLATE_BAG]))
-        bag.update(ID=bag_id, Display=name, Description=BAG_DESCRIPTION, ContainerSlots=slots, BagFamily=REAGENT_FAMILY,
+    for bag_id, name, slots, quality, ilvl, sell, _, template, subclass, family, description in BAGS:
+        item = dict(zip(item_cols, [template] + flat(items[template])))
+        item.update(ID=bag_id, SubclassID=subclass)
+        bag = dict(zip(sparse_cols, records[template]))
+        bag.update(ID=bag_id, Display=name, Description=description, ContainerSlots=slots, BagFamily=family,
                    OverallQualityID=quality, ItemLevel=ilvl, SellPrice=sell, BuyPrice=sell * 4)
         lines += [
             f"DELETE FROM item WHERE ID = {bag_id};",
@@ -114,7 +121,7 @@ def main():
         ids = ", ".join(map(str, reagents[start:start + 200]))
         lines.append(f"UPDATE item_sparse SET BagFamily = BagFamily | {REAGENT_FAMILY} WHERE ID IN ({ids});")
     pushes = []
-    for bag_id, *_, (item_push, sparse_push) in BAGS:
+    for bag_id, *_, (item_push, sparse_push), _template, _subclass, _family, _description in BAGS:
         pushes += [(item_push, HASH["item"], bag_id), (sparse_push, HASH["item_sparse"], bag_id)]
     pushes += [(REAGENT_HOTFIX_BASE + i, HASH["item_sparse"], i) for i in reagents]
     lines.append("INSERT IGNORE INTO hotfix_data (Id, UniqueId, TableHash, RecordId, Status, VerifiedBuild) VALUES")
