@@ -842,6 +842,17 @@ recipes (spell ID 1,000,000 and up), 577 can be learned: 49 from trainers and
 other 613 have no source: 524 have a recipe item that nothing sells or drops,
 and 89 have no item and no trainer.
 
+### Poisons skill
+
+Poisons (skill 40) is 5 per level, always at its maximum, like a skill
+flagged always-max (`Player::UpdateSkillsForLevel`, `LearnDefaultSkill`).
+In vanilla it rose by crafting poisons. The 1.60 client's poison recipes
+have no difficulty ranks (`SkillLineAbility` trivial ranks 0, no skill-up
+line), so it stayed at 1 for everyone and the rogue trainers' ranked
+poisons (Instant Poison II at 120, up to Instant Poison VI at 280) could
+not be learned. Their ranks line up with the level: 5 × the trainer level
+is always enough.
+
 ## Bots (TrinityCore branch `bots`)
 
 Deployed 2026-12-11 as a trial. `TrinityCore/` branch `bots` is `trunk` merged
