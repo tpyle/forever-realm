@@ -2,7 +2,7 @@
 -- hunter pet (HasPetUI() returns true, false), so it hides the pet's happiness and loyalty: C_PetInfo.GetPetHappiness and
 -- GetPetLoyalty return nothing. The stable values still reach the client, and the server keeps the summoned pet's happiness
 -- in them current (Player::UpdateStablePetHappiness, every 12 s loyalty tick). This shows them on the two happiness faces
--- (pet frame, pet tab of the character window) and the pet tab's loyalty text.
+-- (pet frame, pet tab of the character window) with their tooltip's diet, and the pet tab's loyalty text.
 --
 -- Only those two frames are changed (their own methods), never HasPetUI or C_PetInfo: other code that checks for a hunter
 -- pet keeps the client's answer. A real hunter's pet is left to the client.
@@ -60,6 +60,26 @@ local function Patch(frame)
             return happiness ~= nil and DAMAGE[happiness] ~= nil
         end
         return blizzardShouldShow(self, happiness)
+    end
+    -- the tooltip's diet: C_PetInfo.GetPetFoodTypes is empty for a pet the client takes for no hunter pet ("Diet: None"), the
+    -- stable entry's has it. The rest is Blizzard's OnEnter (PetHappinessIndicatorMixin).
+    local blizzardOnEnter = frame.OnEnter
+    frame.OnEnter = function(self)
+        local info = not self.stabledPetID and not IsClientHunterPet() and CurrentPetInfo()
+        local data = self.tooltipData
+        if not info or not info.slotID or not data then return blizzardOnEnter(self) end
+        GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+        GameTooltip_SetTitle(GameTooltip, _G["PET_HAPPINESS" .. data.happiness] or NONE)
+        GameTooltip_AddNormalLine(GameTooltip, PET_DAMAGE_PERCENTAGE:format(data.damagePercentage))
+        if data.loyaltyRate < 0 then
+            GameTooltip_AddNormalLine(GameTooltip, LOSING_LOYALTY)
+        elseif data.loyaltyRate > 0 then
+            GameTooltip_AddNormalLine(GameTooltip, GAINING_LOYALTY)
+        end
+        local ok, diet = pcall(C_StableInfo.GetStablePetFoodTypes, info.slotID)
+        diet = ok and diet or {}
+        GameTooltip_AddNormalLine(GameTooltip, PET_DIET_TEMPLATE:format(#diet > 0 and table.concat(diet, PET_FOOD_DELIMIT) or NONE))
+        GameTooltip:Show()
     end
 end
 

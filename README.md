@@ -363,7 +363,10 @@ pet's stable happiness on each 12 s loyalty tick
 (`Player::UpdateStablePetHappiness`). ForeverStances' `PetHappiness.lua`
 reads the stable values for the summoned pet and shows them on the pet
 frame's and the pet tab's happiness faces (their own methods only, not
-`HasPetUI`) and in the pet tab's level line.
+`HasPetUI`) and in the pet tab's level line. Since 1.7 their tooltips also
+show the diet. It comes from `C_StableInfo.GetStablePetFoodTypes` for the
+summoned pet's stable slot, because `C_PetInfo.GetPetFoodTypes` is empty
+there ("Diet: None").
 
 For the same reason the client won't open Beast Training for a non-hunter.
 The ranks bought from a pet trainer (4195 Great Stamina, the Growl ranks)
