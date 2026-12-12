@@ -457,7 +457,15 @@ never passes on. `/stance ping` tests the link.
   sometimes not put back); 1.5 sends those saved layouts once
   (`BARSETB`/`BARSET`/`BARSETE`). `/stance bars reset` (`BARRESET`) clears
   every other stance's set. `ClassStance.SeparateActionBars = 0`: one set
-  for all.
+  for all. A form of a class other than the one fought as (a
+  warrior's Battle Stance in Mage Stance) shows to the client as no form
+  (`ClassStance::IsFormShown`, on a stance change and when a form aura
+  lands), the aura and its effects staying: the client pages the main bar
+  by the form, so a mage stance's bar was the Battle or Defensive Stance
+  page (slots 73-84 or 85-96), whichever stance it was entered in, and
+  looked wiped in the other. 094 (characters, one-off) copied the paged
+  buttons of Sarah's paladin, hunter and mage sets into slots 1-12. Rogue
+  and druid stances still page by Stealth and their forms.
 - **The stance bar by class** (1.9, `FormBar.lua`). The client's stance
   bar lists every form the character knows on ten buttons: every class
   stance and each learned class's stances, auras and forms, so a character
