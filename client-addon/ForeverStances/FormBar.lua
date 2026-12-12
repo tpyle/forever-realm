@@ -167,6 +167,11 @@ local function Layout()
     forms:ClearAllPoints()
     if StanceBar then
         forms:SetPoint("BOTTOMLEFT", StanceBar, "BOTTOMLEFT")
+        -- above the client's stance bar: it takes the mouse (for Edit Mode) over its whole width, at a fixed level 70
+        for _, bar in ipairs({ forms, switches }) do
+            bar:SetFrameStrata(StanceBar:GetFrameStrata())
+            bar:SetFrameLevel(StanceBar:GetFrameLevel() + 10)
+        end
     else
         forms:SetPoint("BOTTOM", UIParent, "BOTTOM", -200, 130)
     end
