@@ -657,6 +657,14 @@ records, then one `UPDATE` of the bit) and `rerun_custom_sql.sh` re-runs
 it. Reagent push IDs are 82000000 + item ID; the bags' are 81001898-81001899
 and 81002081-81002082.
 
+### Summoner's Salt drops (088)
+
+Earning Your Salt (78091) asks for 14 Summoner's Salt (209778) from
+Blackrock Summoners in Redridge, but upstream has it only on Incinerator
+Gar'im, one spawn with a 10 minute respawn. 088 adds it, as on Wowhead, to
+every Blackrock Summoner kill (4463) and at 10% to Blackrock Champions (435)
+and Trackers (615), all as quest drops. Gar'im keeps his.
+
 ### Craftsman's Writs keep the writ (081)
 
 Each Craftsman's Writ starts its order quest and is also the quest's first
