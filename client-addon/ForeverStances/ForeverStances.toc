@@ -1,12 +1,13 @@
 ## Interface: 16001
 ## Title: Forever Stances
 ## Notes: Class stances: talents for your stance classes, an action bar per stance, other classes' spells greyed out, and a stance panel. /stance
-## Version: 1.7
+## Version: 1.8
 ## SavedVariables: ForeverStancesAccountDB
 ## SavedVariablesPerCharacter: ForeverStancesDB
 
 Data\Talents.lua
 Data\SpellClasses.lua
+Data\PetFood.lua
 Core.lua
 Net.lua
 Usable.lua

@@ -4,8 +4,8 @@
 -- in them current (Player::UpdateStablePetHappiness, every 12 s loyalty tick). This shows them on the two happiness faces
 -- (pet frame, pet tab of the character window) with their tooltip's diet, and the pet tab's loyalty text.
 --
--- Only those two frames are changed (their own methods), never HasPetUI or C_PetInfo: other code that checks for a hunter
--- pet keeps the client's answer. A real hunter's pet is left to the client.
+-- Only those two frames are changed (their own methods), and C_PetInfo.CanPetEatItem for Feed Pet; never HasPetUI: other
+-- code that checks for a hunter pet keeps the client's answer. A real hunter's pet is left to the client.
 
 local _, ns = ...
 
@@ -90,6 +90,31 @@ local function Update()
             Patch(frame)
             if frame.UpdateHappiness then pcall(frame.UpdateHappiness, frame) end
         end
+    end
+end
+
+-- Feed Pet: the bags light up the food C_PetInfo.CanPetEatItem allows (ItemButtonUtil, FeedPet context), and it allows none
+-- for a pet the client takes for no hunter pet. For that pet only, it answers from the item's food type (Data/PetFood.lua,
+-- the server's) and the diet of the pet's stable entry; a real hunter's pet keeps the client's answer.
+local function StanceDiet()
+    local info = not IsClientHunterPet() and CurrentPetInfo()
+    if not info or not info.slotID then return nil end
+    local ok, diet = pcall(C_StableInfo.GetStablePetFoodTypes, info.slotID)
+    if not ok or not diet then return nil end
+    local set = {}
+    for _, name in ipairs(diet) do set[name] = true end
+    return set
+end
+
+if C_PetInfo and C_PetInfo.CanPetEatItem then
+    local blizzardCanPetEatItem = C_PetInfo.CanPetEatItem
+    C_PetInfo.CanPetEatItem = function(itemID, ...)
+        local diet = itemID and StanceDiet()
+        if diet then
+            local foodType = ns.petFood and ns.petFood[itemID]
+            return foodType ~= nil and diet[ns.petFoodNames[foodType]] == true
+        end
+        return blizzardCanPetEatItem(itemID, ...)
     end
 end
 
