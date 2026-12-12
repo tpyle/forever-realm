@@ -663,7 +663,8 @@ Earning Your Salt (78091) asks for 14 Summoner's Salt (209778) from
 Blackrock Summoners in Redridge, but upstream has it only on Incinerator
 Gar'im, one spawn with a 10 minute respawn. 088 adds it, as on Wowhead, to
 every Blackrock Summoner kill (4463) and at 10% to Blackrock Champions (435)
-and Trackers (615), all as quest drops. Gar'im keeps his.
+and Trackers (615), and at 5% to Outrunners (485) and Grunts (440), all as
+quest drops. Gar'im keeps his.
 
 ### Craftsman's Writs keep the writ (081)
 
