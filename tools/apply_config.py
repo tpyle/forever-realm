@@ -165,6 +165,31 @@ SETTINGS = {
 
 SETTING_LINE = re.compile(r"^([A-Za-z][\w.]*)\s*=")
 
+# The bot module (TrinityCore branch "bots", built with -DBUILD_PLAYERBOT_V2=1). Its config is worldserver.conf.d/
+# playerbot.conf: the module's playerbot.conf.dist with the defaults the forever-bots build ships as active zz-*.conf files
+# (world bots, dungeon finder bots, logging), all copied in as worldserver.conf.d/*.conf.dist at deploy. Every *.conf in
+# worldserver.conf.d loads after worldserver.conf and wins over it, so their auction house bot settings are left out: ours
+# above stay. BOT_SETTINGS go on top. Without playerbot.conf.dist (a build without the module) nothing is written.
+BOT_CONF = "worldserver.conf.d/playerbot.conf"
+BOT_OVERLAYS = ["zz-0-playerbot-defaults.conf", "zz-forever-bots.conf", "zz-forever-classic-log.conf",
+                "zz-forever-lfg.conf"]
+BOT_SKIPPED = ("AuctionHouseBot.", "Appender.Playerbot")   # Appender.Playerbot: the .dist's one rotates the log
+BOT_SETTINGS = {}
+
+
+def bot_settings():
+    settings = {}
+    for name in BOT_OVERLAYS:
+        path = ETC / "worldserver.conf.d" / f"{name}.dist"
+        if not path.exists():
+            continue
+        for line in path.read_text().splitlines():
+            match = SETTING_LINE.match(line)
+            if match and not match.group(1).startswith(BOT_SKIPPED):
+                settings[match.group(1)] = line.split("=", 1)[1].strip()
+    settings.update(BOT_SETTINGS)
+    return settings
+
 
 def render(dist_text, settings, password):
     """Returns dist_text with each setting replaced, or appended when the .dist lacks it."""
@@ -193,7 +218,10 @@ def main():
 
     password = (ROOT / ".db_pass").read_text().strip()
     stale = False
-    for name, settings in SETTINGS.items():
+    configs = dict(SETTINGS)
+    if (ETC / f"{BOT_CONF}.dist").exists():
+        configs[BOT_CONF] = bot_settings()
+    for name, settings in configs.items():
         target = ETC / name
         text = render((ETC / f"{name}.dist").read_text(), settings, password)
         if target.exists() and target.read_text() == text:

@@ -817,6 +817,40 @@ recipes (spell ID 1,000,000 and up), 577 can be learned: 49 from trainers and
 other 613 have no source: 524 have a recipe item that nothing sells or drops,
 and 89 have no item and no trainer.
 
+## Bots (TrinityCore branch `bots`)
+
+Deployed 2026-12-11 as a trial. `TrinityCore/` branch `bots` is `trunk` merged
+with upstream `forever-bots` (WoW Forever Bots, Karrz's PlayerbotV2 module;
+369 commits, clean merge, commit `97f12cefca`). To merge new upstream changes,
+merge `upstream/forever-bots` into `bots` and `trunk` into `bots`.
+
+- Built in `build-bots/` (gitignored), with the same options as `build/` plus
+  `-DBUILD_PLAYERBOT_V2=1`. `build/` still builds `trunk`.
+- Shared database `playerbot`: upstream's
+  `sql/playerbot_shared/playerbot_shared_schema.sql`, loaded as MySQL root
+  (`sudo mysql`) because its routines need SUPER with binary logging on, then
+  `playerbot_shared_data.sql` as `trinity`. `trinity` has all privileges on it.
+- The module applies its own migrations (`sql/playerbot_v2/`) at each start,
+  to `characters` and `playerbot`. It finds them through the source path
+  compiled into the build, so `TrinityCore/` has to stay on the `bots` branch
+  while this build runs.
+- The four new `sql/custom/world` files (hire brokers at the inns, entries
+  6110000/9110000, guids 61100000+; `.playerbot lazy`; Darrowshire) went in
+  through `tools/apply_upstream_sql.sh`. They don't overlap our ID ranges.
+- Config: `server/etc/worldserver.conf.d/playerbot.conf`, written by
+  `apply_config.py` from the module's `playerbot.conf.dist` plus upstream's
+  shipped `zz-*.conf` defaults (world bots on, at most 220; dungeon finder
+  bots on). Those are copied in as `worldserver.conf.d/*.conf.dist` (only
+  `*.conf` files load). Their `AuctionHouseBot.*` keys are left out, so our
+  auction house settings stay. Bot settings of our own go in `BOT_SETTINGS`.
+- Bot diagnostics go to `server/logs/Playerbot.log`.
+
+Going back to `trunk`: stop both servers and restore `server/bin/*.pre-bots`.
+Delete `server/etc/worldserver.conf.d/`. Restore the databases from
+`server/backups/pre-bots-20261211-2122-*.sql.gz` (taken with the servers
+stopped, just before the deploy), then drop `playerbot`. Check out `trunk` in
+`TrinityCore/`.
+
 ## Configuration
 
 `tools/apply_config.py` writes `server/etc/*.conf` from the stock `.dist`
