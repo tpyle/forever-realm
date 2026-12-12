@@ -458,6 +458,19 @@ never passes on. `/stance ping` tests the link.
   (`BARSETB`/`BARSET`/`BARSETE`). `/stance bars reset` (`BARRESET`) clears
   every other stance's set. `ClassStance.SeparateActionBars = 0`: one set
   for all.
+- **The stance bar by class** (1.9, `FormBar.lua`). The client's stance
+  bar lists every form the character knows on ten buttons: every class
+  stance and each learned class's stances, auras and forms, so a character
+  with a few stances ran past ten. The addon hides the client's buttons
+  (parented to a hidden frame, the bar itself stays for Edit Mode) and
+  shows two bars at its place: the forms of the class fought as now (the
+  real class's out of a class stance; a form of no class always) on the
+  stance bar keys (`SHAPESHIFTBUTTON1-10`, override bindings; a key with no
+  form shown clicks nothing, not the hidden client button), then the
+  switches: the real class (`/cancelaura` of the active stance) and each
+  learned stance. Which buttons show changes out of combat only, as class
+  stances do; the active glow and cooldowns update in combat too.
+  `/stance bar off` gives the client's bar back, `/stance bar on` the two.
 - **The stance spellbook.** In a class stance the spellbook key and micro
   button (intercepted as the talent ones are) open that class's spells,
   sent by the server (`SPELLS`), a tab per class skill line after the
