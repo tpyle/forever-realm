@@ -853,6 +853,12 @@ poisons (Instant Poison II at 120, up to Instant Poison VI at 280) could
 not be learned. Their ranks line up with the level: 5 × the trainer level
 is always enough.
 
+The skill itself comes only from the level 20 rogue quests, as in vanilla
+(086): Klaven's Tower (2359) for the Alliance and Hinott's Assistance
+(2480) for the Horde. Their reward spells (364159, 2995) teach Poisons.
+Rogue trainer 26 also sold it at level 20; that row is gone. Characters
+who already know it keep it.
+
 ## Bots (TrinityCore branch `bots`)
 
 Deployed 2026-12-11 as a trial. `TrinityCore/` branch `bots` is `trunk` merged
