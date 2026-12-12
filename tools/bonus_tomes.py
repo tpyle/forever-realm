@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Writes custom-sql/066_bonus_tomes_hotfix.sql (and its rollback): the Tome items that grant talent points and bonus stats.
 
-Eighteen new soulbound consumables, each with its own new spell: the Tome of Talent (one talent point, as .talents grant 1)
+Twenty new soulbound consumables, each with its own new spell: the Tome of Talent (one talent point, as .talents grant 1)
 and one Tome per bonus stat (+1 of that stat, as .bonusstats grant <stat> 1). Neither exists in the client files, so every
 record is a hotfix row with a new ID: Item, ItemSparse, ItemEffect and ItemXItemEffect for the item, and SpellName,
 SpellMisc, SpellEffect, SpellXSpellVisual and Spell (its description, as a hotfix_blob) for the spell. The item and spell records start from
@@ -25,8 +25,9 @@ import db2read  # noqa: E402
 from reagent_stacks import DBC, ROOT, VERIFIED_BUILD, columns, flat, meta, sql_value  # noqa: E402
 
 OUT = ROOT / "custom-sql" / "066_bonus_tomes_hotfix"
-FIRST_HOTFIX_ID = 81001626
-OLD_HOTFIX_IDS = [(81001482, 81001625)]     # first version: instant, no visual
+FIRST_HOTFIX_ID = 81001900
+OLD_HOTFIX_IDS = [(81001482, 81001625),     # first version: instant, no visual
+                  (81001626, 81001787)]     # 18 Tomes, before Rage and Energy
 CAST_TIME_INDEX = 16         # SpellCastTimes 16: 1.5 seconds (recipes take 3, index 14)
 LEARN_VISUAL = 222           # SpellVisual of learning a recipe (spell 402265)
 TEMPLATE_ITEM = 954          # Scroll of Strength
@@ -41,7 +42,7 @@ HASH = {
     "spell_x_spell_visual": 666345498,
 }
 
-# (ID, name, use text, quality, icon). The order of the stat Tomes is BONUS_TOMES in cs_bonusstats.cpp.
+# (ID, name, use text, quality, icon). The stat Tomes are BONUS_TOMES in cs_bonusstats.cpp and BonusLoot::StatTomes.
 TOMES = [
     (8104001, "Tome of Talent", "Permanently grants you one additional talent point.", EPIC, TALENT_ICON),
 ] + [
@@ -65,6 +66,10 @@ TOMES = [
         ("Health", "maximum health"),
         ("Mana", "maximum mana"),
     ])
+] + [
+    # 8104019-8104027 are the class stances
+    (8104028, "Tome of Rage", "Permanently increases your maximum rage by 1.", RARE, TOME_ICON),
+    (8104029, "Tome of Energy", "Permanently increases your maximum energy by 1.", RARE, TOME_ICON),
 ]
 
 
@@ -137,7 +142,7 @@ def main():
 
     lines = [
         f"-- The Tome items (written by tools/bonus_tomes.py): Tome of Talent ({ids[0]}) and a Tome per bonus stat",
-        f"-- ({ids[1]}-{ids[-1]}), each a new soulbound consumable with its own new spell (same ID). Item records start",
+        f"-- ({ids[1]}-{ids[17]}, {ids[18]}-{ids[-1]}), each a new soulbound consumable with its own new spell (same ID). Item records start",
         f"-- from Scroll of Strength ({TEMPLATE_ITEM}); spells are self only with one dummy effect (scripted in 067), cast in",
         "-- 1.5 seconds with the visual and sound of learning a recipe (SpellVisual 222).",
         "-- The Spell record (the tooltip's Use: text) is a hotfix_blob: NameSubtext, Description, AuraDescription.",

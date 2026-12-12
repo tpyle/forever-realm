@@ -255,8 +255,11 @@ than the character owns, as after lowering its level.
     .bonusstats set   <stat> <amount> [player]
 
 Stats: strength, agility, stamina, intellect, spirit, hit, crit, haste,
-expertise, dodge, parry, block, attackpower, spellpower, armor, health, mana
-(at most 100000 each). Bonuses are rows in `characters.character_bonus_stat`,
+expertise, dodge, parry, block, attackpower, spellpower, armor, health, mana,
+rage, energy (at most 100000 each). Rage is kept in tenths internally, so
++1 rage is 10 of those, and shows as +1. A stance character has every stance
+power (the `chr_classes_x_power_types` hotfixes), so a warrior's energy bonus
+applies in Rogue Stance. Bonuses are rows in `characters.character_bonus_stat`,
 applied at every login the way gear applies its stats; primary stats, armor,
 health and mana as base values (white, scaled by percentage buffs). Level-ups
 never reset these modifiers. Offline characters can be changed; it applies at
@@ -270,15 +273,17 @@ only that part.
 
 ### Tomes from enemies (066-067, core `BonusLoot.h`)
 
-Eighteen soulbound consumables grant the two bonuses above when used: the
+Twenty soulbound consumables grant the two bonuses above when used: the
 Tome of Talent (8104001, epic) gives one talent point as `.talents grant 1`
-does, and a Tome per bonus stat (8104002-8104018, rare: Strength through
-Mana, in the order of the list above) gives +1 of that stat. A Tome is
+does, and a Tome per bonus stat gives +1 of that stat. Those are rare:
+8104002-8104018 are Strength through Mana in the order of the list above,
+and 8104028-8104029 are Rage and Energy (085, added 2026-12-12; 8104019-27
+were taken by the class stances). A Tome is
 refused, and kept, once the character has all 249 granted points or a stat
 is at its cap.
 
 Every kill rolls once, whoever and however many tapped it. A stat Tome (one
-of the 17, picked evenly) drops at 1% from normal enemies, 2% from elites
+of the 19, picked evenly) drops at 1% from normal enemies, 2% from elites
 and rares, 3% from rare elites and 10% from bosses (a dungeon encounter, a
 creature flagged as a dungeon or world boss, or classification 3). The Tome
 of Talent rolls on its own at 0.1% from anything. Nothing drops from pets,
