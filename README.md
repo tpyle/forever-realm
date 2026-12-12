@@ -691,6 +691,16 @@ too. 092 (world) makes the drop quest-only. 091 (hotfixes) puts back the
 client's Bonding 4 under push ID 81002092: an earlier 091 had set
 Bonding 0 under 81002091, and clients cached that record.
 
+### Gnomish and Goblin Engineering together (093)
+
+The engineering specialization chains were one exclusive group per step:
+the nine Goblin/Gnome Engineering openers (3526) and the three The Pledge
+of Secrecy (3638), so one side's quest closed the other's. 093 gives each
+side its own groups (Goblin 3526, Gnome 3630 and 3640; the Goblin pledge
+none); a side's per-faction variants stay exclusive with each other.
+Nothing else keeps a character from both specializations (Goblin Engineer
+20222, Gnomish Engineer 20219).
+
 ### Craftsman's Writs keep the writ (081)
 
 Each Craftsman's Writ starts its order quest and is also the quest's first
