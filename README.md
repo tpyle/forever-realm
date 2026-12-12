@@ -668,13 +668,15 @@ every Blackrock Summoner kill (4463) and at 10% to Blackrock Champions (435)
 and Trackers (615), and at 5% to Outrunners (485) and Grunts (440), all as
 quest drops. Gar'im keeps his.
 
-### Great Goretusk Snout is no quest item (091)
+### Great Goretusk Snout is a quest item, dropped for the quest (091, 092)
 
-The client's ItemSparse marks Great Goretusk Snout (2296) as a quest item
-(Bonding 4), so it showed "Quest Item", but it is a cooking reagent that
-Goretusks drop with or without Redridge Goulash. 091 sets Bonding 0 on its
-hotfix row (from 080) under a new push ID. It is the only reagent with
-Bonding 4. `rerun_custom_sql.sh` re-runs it after 080.
+Great Goretusk Snout (2296) is a quest item (Bonding 4) for Redridge
+Goulash (92) only: the Redridge Goulash recipe (2547) takes Crisp Spider
+Meat and Tough Condor Meat. The VMaNGOS loot rows for Bellygrub (345) and
+Great Goretusk (547) had QuestRequired 0, so it dropped without the quest
+too. 092 (world) makes the drop quest-only. 091 (hotfixes) puts back the
+client's Bonding 4 under push ID 81002092: an earlier 091 had set
+Bonding 0 under 81002091, and clients cached that record.
 
 ### Craftsman's Writs keep the writ (081)
 

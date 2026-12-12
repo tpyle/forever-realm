@@ -2,8 +2,7 @@
 # Re-runs our custom-sql files on auth and world, to put back what upstream's files overwrote. Run with worldserver stopped,
 # after an upstream merge has been through one worldserver start (see README, "Upstream merges").
 # Skipped: 005/006 (would undo the NPC models set in game), 012 (not idempotent), 064 (characters, one-off). Of the
-# hotfixes files only 059 (Trade Goods stack to 999), 080 (crafting reagent bag family) and 091 (Goretusk Snout no quest
-# item) are re-run: upstream files
+# hotfixes files only 059 (Trade Goods stack to 999) and 080 (crafting reagent bag family) are re-run: upstream files
 # replace whole item_sparse records. Prints the tables that changed: those are the ones upstream had overwritten.
 #
 #   tools/rerun_custom_sql.sh [suffix]     suffix "_merge" runs it on the scratch copies
@@ -34,7 +33,7 @@ for db in auth world; do
 done
 stacks() { $M -N hotfixes$SUFFIX -e "select count(*) from item_sparse where Stackable = 999"; }
 before=$(stacks)
-for f in 059_reagent_stacks_999 080_crafting_reagent_bag_hotfix 091_goretusk_snout_not_quest_item; do
+for f in 059_reagent_stacks_999 080_crafting_reagent_bag_hotfix; do
   sed -E "s/(^|[^a-z_])(auth|world|characters|hotfixes)\.([a-z_])/\1\2${SUFFIX}.\3/g" $ROOT/custom-sql/$f.sql |
     $M hotfixes$SUFFIX || { echo "FAILED: $f.sql"; exit 1; }
 done
