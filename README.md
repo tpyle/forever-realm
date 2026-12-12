@@ -365,6 +365,16 @@ reads the stable values for the summoned pet and shows them on the pet
 frame's and the pet tab's happiness faces (their own methods only, not
 `HasPetUI`) and in the pet tab's level line.
 
+For the same reason the client won't open Beast Training for a non-hunter.
+The ranks bought from a pet trainer (4195 Great Stamina, the Growl ranks)
+stayed in the spellbook, uncastable, and the pet never learned them.
+`Pet::LearnOwnerBeastTraining` now teaches the pet of a non-hunter every
+such rank its owner knows. It checks what the window would: the pet's
+family has the ability, the pet's level, the lower rank first, and the
+training points. It runs when the pet is summoned, levels, or gains a
+loyalty level, and after a pet trainer purchase. Real hunters still use
+Beast Training.
+
 Learning a stance also teaches its classes' automatic abilities of every
 skill line the character holds, at login too
 (`Player::LearnClassStanceSkillSpells`). It must skip lines held at 0:
