@@ -639,8 +639,10 @@ rollback only sets the stock stacks back; it no longer deletes rows by
 
 ### Crafting Reagent Bag (080, `tools/reagent_bag.py`)
 
-A 40 slot bag (8104122, `.additem 8104122`, no vendor or recipe) that holds
-every crafting reagent. A profession bag takes what shares a bit of its own
+Two bags that hold every crafting reagent: Crafting Reagent Bag, 40 slots
+(8104122), and Large Crafting Reagent Bag, 64 slots (8104123, epic). Both
+come from `.additem` only, with no vendor or recipe; the server takes up to
+98 slots (`MAX_BAG_SIZE`). A profession bag takes what shares a bit of its own
 BagFamily (`ItemCanGoIntoBag`, and the client's check), and cloth, thread,
 meat, elementals, engineering parts or stone have no bit at all. So 080
 gives 671 items a new family bit, 0x10000000, which no item had: every
@@ -652,7 +654,8 @@ bag uses; the client labels it so, as the server has no ItemSubClass
 hotfix table). Subclass 11, the retail reagent bag, would only go in the
 reagent bag slot. Like 059, 080 is safe to run again (`INSERT IGNORE`
 records, then one `UPDATE` of the bit) and `rerun_custom_sql.sh` re-runs
-it. Reagent push IDs are 82000000 + item ID; the bag's are 81001898-81001899.
+it. Reagent push IDs are 82000000 + item ID; the bags' are 81001898-81001899
+and 81002081-81002082.
 
 ### Craftsman's Writs keep the writ (081)
 
