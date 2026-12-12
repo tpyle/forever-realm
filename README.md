@@ -859,6 +859,11 @@ The skill itself comes only from the level 20 rogue quests, as in vanilla
 Rogue trainer 26 also sold it at level 20; that row is gone. Characters
 who already know it keep it.
 
+A non-rogue who did the quest (Rogue Stance) had the skill but the client
+didn't list it, because the stock SkillRaceClassInfo row (80) is rogue-only.
+087 (hotfixes) adds row 2617, a copy for every class and race, as 060 does
+for Lockpicking.
+
 ## Bots (TrinityCore branch `bots`)
 
 Deployed 2026-12-11 as a trial. `TrinityCore/` branch `bots` is `trunk` merged
