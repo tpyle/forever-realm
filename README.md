@@ -876,6 +876,10 @@ didn't list it, because the stock SkillRaceClassInfo row (80) is rogue-only.
 087 (hotfixes) adds row 2617, a copy for every class and race, as 060 does
 for Lockpicking.
 
+Comprehension (3012, deciphering the mage's scrolls, 078) had the same
+problem for Mage Stance characters: its row (2551) is mage-only. 089
+(hotfixes) adds row 2618, a copy for every class and race.
+
 ## Bots (TrinityCore branch `bots`)
 
 Deployed 2026-12-11 as a trial. `TrinityCore/` branch `bots` is `trunk` merged
