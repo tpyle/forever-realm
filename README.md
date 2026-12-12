@@ -880,6 +880,13 @@ Comprehension (3012, deciphering the mage's scrolls, 078) had the same
 problem for Mage Stance characters: its row (2551) is mage-only. 089
 (hotfixes) adds row 2618, a copy for every class and race.
 
+090 (hotfixes) does the same for the armor proficiencies (Plate Mail, Mail,
+Leather, Cloth, Shield; rows 2619-2623), whose rows only cover the classes
+that start with them. The copies are not learned at creation
+(Availability 0), so nobody gains one; a stance user who learned one now
+sees it. The class skill lines (Fire, Combat...) stay out: the client
+hides those for the character's own class as well.
+
 ## Bots (TrinityCore branch `bots`)
 
 Deployed 2026-12-11 as a trial. `TrinityCore/` branch `bots` is `trunk` merged
