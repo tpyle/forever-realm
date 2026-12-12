@@ -668,6 +668,14 @@ every Blackrock Summoner kill (4463) and at 10% to Blackrock Champions (435)
 and Trackers (615), and at 5% to Outrunners (485) and Grunts (440), all as
 quest drops. Gar'im keeps his.
 
+### Great Goretusk Snout is no quest item (091)
+
+The client's ItemSparse marks Great Goretusk Snout (2296) as a quest item
+(Bonding 4), so it showed "Quest Item", but it is a cooking reagent that
+Goretusks drop with or without Redridge Goulash. 091 sets Bonding 0 on its
+hotfix row (from 080) under a new push ID. It is the only reagent with
+Bonding 4. `rerun_custom_sql.sh` re-runs it after 080.
+
 ### Craftsman's Writs keep the writ (081)
 
 Each Craftsman's Writ starts its order quest and is also the quest's first
