@@ -97,6 +97,11 @@ SETTINGS = {
         # Kill experience in a group: each member earns what they would alone (the WotLK realm's setting), not a share
         # of the group's. Nothing still for a creature that is gray to them.
         "WorldScale.GroupXPSplit": "0",
+        # Experience at 0.8 of the stock rate (asked for 2026-12-12). Rate.XP.Kill applies on top of Rate.XP.DungeonKill, so a
+        # dungeon kill pays 0.6 * 0.8.
+        "Rate.XP.Kill": "0.8",
+        "Rate.XP.Quest": "0.8",
+        "Rate.XP.Explore": "0.8",
         # Bonus loot (core BonusLoot.h, custom-sql 066-067): Tomes that grant +1 of a bonus stat or a talent point, rolled once
         # per kill. Stat Tome: percent chance by the creature's kind (boss = dungeon encounter, dungeon or world boss).
         # Tome of Talent: its own roll from anything. None from gray creatures, critters, minus mobs, totems or summons.
