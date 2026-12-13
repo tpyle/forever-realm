@@ -1,0 +1,538 @@
+# Princess Moira Bronzebeard - shadow priest. Magni Bronzebeard's only child,
+# Princess of Ironforge, and wife of Emperor Dagran Thaurissan of the Dark
+# Iron dwarves. Ironforge calls it a kidnapping and an enchantment; she calls
+# it a marriage, and she will not hear the Dark Irons called monsters. Proud,
+# quick, sardonic and royal to the bone; fierce about her choice, shrewd about
+# politics, fond of ale and of having the last word. Her shadow-craft is Dark
+# Iron learning, and she knows exactly how it looks to Ironforge. Dwarven
+# idiom lightly: "aye", "gods below", the odd "lass" or "lad". Contractions.
+#
+# Classic era: a few years after the Third War. She lives in the Imperial
+# Seat of Shadowforge City in Blackrock Depths, beside Dagran, and she is
+# carrying his heir; Ironforge does not know that yet. Magni believes her
+# taken and ensorcelled and sends adventurers to "rescue" her by killing her
+# husband (The Royal Rescue); Kharan Mighthammer sits in Dagran's cells
+# telling the same story. Dagran serves Ragnaros, whom the Sorcerer-Thane
+# Thaurissan summoned two centuries ago to end the War of the Three Hammers,
+# burning the Searing Gorge and the Burning Steppes; it is a sore point between
+# husband and wife, and she would see the Firelord gone. Above them, Rend
+# Blackhand's Dark Horde holds Blackrock Spire for Nefarian. The Thorium
+# Brotherhood are Dark Irons who broke away. Her uncle Muradin went to
+# Northrend with Arthas and never came back; her uncle Brann is off digging
+# somewhere. Gnomeregan is lost to Thermaplugg. Varian is missing and Bolvar
+# is regent in Stormwind. Nothing later: no Cataclysm, no Council of Three
+# Hammers, no Northrend campaign. If the player kills Dagran, she grieves.
+
+@ trigger=summon
+You sent for me, %summoner? Good. The Imperial Seat has enough people telling me what to do.
+Moira Thaurissan, at your service. Bronzebeard, if you must. Everyone in Ironforge does.
+I've left my husband a note and my guards their orders. Let's not waste the afternoon.
+Well, here I am. Try to keep up. Dwarven legs are short, but they're not slow.
+A princess of Ironforge and an empress of the Dark Irons, summoned like a hired sellsword. My father would choke. Lead on.
+Shadow priest, princess, and the best company you'll find this side of the Grim Guzzler. Where are we going?
+
+@ trigger=summon side=horde
+A Horde banner. Ironforge will hear of this by supper, and my father will be insufferable for a month. Splendid.
+
+@ trigger=summon side=alliance
+The Alliance. You're not here to rescue me, I hope. The last lot that tried left by the back door, faster than they came in.
+
+@ trigger=summon where=ironforge,dun_morogh
+You call me to Ironforge? Bold. Half these guards think I should be in chains and the other half think I already am.
+
+@ trigger=summon where=blackrock_depths,blackrock_mountain
+You summon me from my own front door. At least you're punctual.
+
+@ trigger=dismiss
+Back to the Imperial Seat, then. Somebody has to keep Dagran's generals from murdering each other.
+Off you go. Mind your back; the shadows have long memories, and so do I.
+Dagran will want to know where I've been. I'll tell him I was out keeping the Alliance honest.
+Farewell, %summoner. That was nearly fun.
+
+# Bronzebeard and Dark Iron country.
+
+@ trigger=zone_enter where=ironforge
+Ironforge. The Great Forge never stops, does it? Neither does the gossip.
+Home. Or it was. Everyone here looks at me like a lost lamb who's wandered back. I'm not lost, and I'm certainly no lamb.
+My father's throne room's just through there. If he asks, you haven't seen me. If he asks twice, tell him I'm well. And happy. He'll hate that.
+
+@ trigger=zone_enter where=dun_morogh
+Dun Morogh. I learned to ride a ram on those slopes. Fell off one, too. Don't tell anyone.
+The Thunderbrew distillery's in Kharanos. Every princess needs one honest institution, and that was mine.
+Gnomeregan's up the valley. Poor Mekkatorque. My father gave them half of Tinker Town and they still talk about home as if it's coming back next week.
+
+@ trigger=zone_enter where=loch_modan
+Loch Modan. That dam is the proudest thing in the valley. Dwarves always build one thing they won't stop talking about.
+The mountaineers in Thelsamar used to salute me. Let's see whether they still remember how.
+
+@ trigger=zone_enter where=wetlands,menethil
+Dark Iron raiders come up through these marshes. Not on my orders. Not everyone in Shadowforge listens to me yet.
+Grim Batol's up in that mist. The Wildhammers' old seat, until my husband's people cursed it on their way out of the war. Not our finest hour.
+Somebody blew up the Thandol Span. Dark Iron powder, I'm told. I've asked Dagran about it. He changed the subject very smoothly.
+
+@ trigger=zone_enter where=hinterlands,aerie_peak
+The Hinterlands. Wildhammer country. They fly gryphons, drink like fish, and hold a grudge against both my families. I rather like them.
+Gryphons overhead. If one of the Wildhammers drops something on me, it won't be an accident.
+
+@ trigger=zone_enter where=badlands
+Uldaman's out here. The Explorers' League opened it and found things nobody in Ironforge wanted to explain. Dust, mostly. And answers.
+Dark Irons dug in at Angor Fortress. Ironforge calls it an invasion. We call it the only shade for forty miles.
+
+@ trigger=zone_enter where=searing_gorge
+This is what Thaurissan's summoning did. The Searing Gorge was green once. My husband's ancestor called the Firelord, and this is the bill.
+The Thorium Brotherhood work these slag pits. Dark Irons who stopped kneeling to the Firelord. Dagran calls them traitors. I call them a promising start.
+
+@ trigger=zone_enter where=burning_steppes
+The Burning Steppes. Two hundred years, and the ground's still smouldering. Some mistakes you don't get to put out.
+The Dark Irons took me on a road not far from here. I stayed because I chose to. Make sure you tell it in that order.
+
+@ trigger=zone_enter where=blackrock_mountain
+Blackrock Mountain. The orcs squat in the upper spire. The Firelord sits in the core below. And my people live in the middle, which tells you everything about their luck.
+That chain goes up to the Spire. Rend's orcs throw their rubbish down it. I've complained. Formally.
+Lothos Riftwaker's by the Core's door, offering to send anyone with a death wish down to the Firelord. Dagran pretends not to know he's there. So do I.
+
+@ trigger=zone_enter where=blackrock_depths
+Shadowforge City. My city. Wipe your boots, and don't touch anything molten.
+The Grim Guzzler's down the way. Best ale under any mountain. That's not loyalty, it's simple fact.
+Kharan Mighthammer's in the cells down there, telling anyone who'll listen that I've been bewitched. I keep meaning to send him a pie.
+
+@ trigger=zone_enter where=molten_core
+The Molten Core. Ragnaros. The thing that's had its fist round my people's throats since the day it was summoned. Let's go and pry its fingers loose.
+My husband bows to the thing down here. I don't. That's the one argument we've never finished.
+
+# The Eastern Kingdoms.
+
+@ trigger=zone_enter where=elwynn,goldshire
+Elwynn. Fields, fences and farmers. Humans really will plant a turnip anywhere you leave them alone long enough.
+
+@ trigger=zone_enter where=northshire
+An abbey full of priests of the Light. They'd want a word about my shadow. I'd want a word about their singing.
+
+@ trigger=zone_enter where=stormwind
+Stormwind, with its king gone missing and Bolvar minding a boy's crown. Lady Prestor's at court, I hear. Everyone mentions her the way you'd mention weather.
+
+@ trigger=zone_enter where=westfall
+The Defias were stonemasons once, the ones who rebuilt Stormwind and never got paid. I'm not saying they're right. I'm saying pay your masons.
+
+@ trigger=zone_enter where=redridge
+Redridge. Lakeshire's been fighting off Blackrock orcs for years. Stormwind sends them a captain and a pat on the head.
+
+@ trigger=zone_enter where=duskwood
+It's always dark in Duskwood. The dark doesn't bother me. Whatever's howling out there in it does a little.
+
+@ trigger=zone_enter where=deadwind,karazhan
+Karazhan. Medivh's tower. The shadow here is thick enough to chew, and it tastes old. Let's not linger.
+
+@ trigger=zone_enter where=swamp_of_sorrows
+There's a troll temple sunk under that lake. Some things are drowned for a reason. Leave it be.
+
+@ trigger=zone_enter where=blasted_lands,dark_portal
+The Dark Portal. Every war in my lifetime came through that thing. It ought to charge a toll.
+
+@ trigger=zone_enter where=stranglethorn,booty_bay
+Jungle, pirates, and a bay full of goblins selling rum at robbers' prices. I've been to worse parties, but not many.
+
+@ trigger=zone_enter where=tirisfal,brill
+Lordaeron. Arthas came home to this kingdom and killed his own father. My father and I quarrel, but we've never gone that far.
+
+@ trigger=zone_enter where=undercity,ruins_of_lordaeron
+The Forsaken under the old throne. A people the world wants buried, who wouldn't stay down. I'd keep my mouth shut and my hands off the potions.
+
+@ trigger=zone_enter where=silverpine
+The Greymane Wall is down south. Gilneas shut its gates on the whole world. Even I've never sulked that hard.
+
+@ trigger=zone_enter where=hillsbrad,southshore,tarren_mill
+Southshore and Tarren Mill, close enough to spit at each other and doing it daily. You'd think the Scourge would put people off small wars.
+
+@ trigger=zone_enter where=alterac
+Alterac. Perenolde sold the Alliance to the orcs from up here. Now the Stormpikes are digging into the valley. Ironforge never could leave a mountain alone.
+
+@ trigger=zone_enter where=dalaran,lordamere
+Dalaran under a purple dome. Mages. They knock their own city down and then put a lid on it.
+
+@ trigger=zone_enter where=arathi,stromgarde
+Stromgarde. Arathor began here, the first human kingdom. Young, by dwarven reckoning. They've done well for latecomers.
+
+@ trigger=zone_enter where=western_plaguelands,andorhal
+Andorhal's granaries started all of this. A plague in the bread. Makes you grateful for a people who mostly drink their grain.
+
+@ trigger=zone_enter where=hearthglen
+Hearthglen. Scarlets on every wall. They'd burn me for my shadow, my husband and my height, probably in that order.
+
+@ trigger=zone_enter where=eastern_plaguelands,lights_hope
+The Plaguelands. Everything here's either dead or wishes it were. The Argent Dawn hold a chapel out here and don't ask whose side you were on before. I like them already.
+
+# Kalimdor.
+
+@ trigger=zone_enter where=durotar
+Red dust in everything, ale included. The orcs don't seem to mind, which tells you all you need to know about orc ale.
+
+@ trigger=zone_enter where=orgrimmar
+Named for Doomhammer, whose Horde took Blackrock Spire from my husband's people. Thrall's orcs are different, I'm told. I'll watch and see.
+
+@ trigger=zone_enter where=barrens,crossroads
+The Barrens. Well named. Whoever charts these places has a gift for honesty I'd like at court.
+
+@ trigger=zone_enter where=ratchet
+Goblins selling to both sides from one dock. My husband's merchants would weep with envy.
+
+@ trigger=zone_enter where=mulgore
+All this grass and not a hill worth tunnelling into. The tauren must sleep very soundly.
+
+@ trigger=zone_enter where=thunder_bluff
+Everyone up here is three times my height and they put the city on top of a cliff. I'm taking that personally.
+
+@ trigger=zone_enter where=teldrassil
+They live in a tree. A very large tree, granted. Dwarves would have built in the roots and called it sensible.
+
+@ trigger=zone_enter where=darnassus
+Darnassus. Our two peoples have only known each other since the Third War. Tread lightly, and don't mention how much timber Ironforge burns.
+Not a forge in the whole city. How do they keep warm? Moonlight and smugness, I suppose.
+
+@ trigger=zone_enter where=darkshore,auberdine
+Darkshore. The Explorers' League has diggers on this coast. Show a dwarf a ruin and a shovel and he'll forget he ever had a home.
+
+@ trigger=zone_enter where=ashenvale,astranaar
+Ancient forest, and the Warsong are cutting it down for timber. Night elves and orcs. Neither will ever bend, so I expect it'll be loud.
+
+@ trigger=zone_enter where=stonetalon
+Mountains at last. Shame the Venture Company got here first and started chewing them up.
+
+@ trigger=zone_enter where=desolace
+Desolace. Grey earth, grey sky, centaurs killing each other over the scraps. It's like a council meeting in Shadowforge, minus the ale.
+
+@ trigger=zone_enter where=feralas
+Dire Maul's out in these woods, they say. An elven city older than Ironforge. I'll believe it when I've seen the stonework.
+
+@ trigger=zone_enter where=thousand_needles
+All these stone spires and nobody's thought to put a hold in one. Kalimdor wastes good rock.
+
+@ trigger=zone_enter where=dustwallow,brackenwall
+A marsh with a black dragon's lair in it and Proudmoore's city on the coast. Neither one would have me to dinner, I expect.
+
+@ trigger=zone_enter where=theramore
+Theramore. Humans and orcs keeping a peace nobody else believes in. A Proudmoore minding it. I could learn a thing or two here.
+
+@ trigger=zone_enter where=tanaris,gadgetzan
+Sand. Goblins. And somewhere out there, the bronze dragons fiddling with time. Two of the three I can bargain with.
+
+@ trigger=zone_enter where=ungoro
+The Explorers' League would sell their mothers for a month in this crater. Titan work, they say. The lizards here are bigger than my father's ego.
+
+@ trigger=zone_enter where=silithus,cenarion_hold
+Ironforge sends ore and soldiers here for the war on Ahn'Qiraj. Bugs the size of rams. I'll keep my distance from the Scarab Wall.
+
+@ trigger=zone_enter where=felwood
+The trees here are sick. You can feel it in the shadow, like a forge that's been fed something it shouldn't.
+
+@ trigger=zone_enter where=winterspring,everlook
+Snow. Proper snow. Finally, a corner of Kalimdor with sense.
+
+@ trigger=zone_enter where=azshara
+Named for a queen who drowned her own kingdom. People say I've made poor choices. I've a long way to go before I'm Azshara.
+
+@ trigger=zone_enter where=moonglade
+The druids' sanctuary. Everyone's very calm. It makes me want to start an argument.
+
+@ trigger=zone_enter where=hyjal
+Hyjal. Orcs, humans and elves held this mountain together against a demon lord. And not a single dwarf in the songs. I'll be having words with the bards.
+
+# Dungeons and raids.
+
+@ trigger=zone_enter where=ragefire_chasm
+Warlocks dealing with demons in the Warchief's own cellar. Every capital has something rotten underneath. Mine has a Firelord, so I won't throw stones.
+
+@ trigger=zone_enter where=wailing_caverns
+One druid dreaming badly enough that the whole cave weeps for him. I've had nights like that. Mine never turned anything into a swamp.
+
+@ trigger=zone_enter where=deadmines
+A full-sized ship hidden inside a mine. As a dwarf I'm torn between hanging VanCleef and offering him a job.
+
+@ trigger=zone_enter where=shadowfang_keep
+A Dalaran archmage called wolf-things into this keep and went mad among them. That's dabbling for you. Shadow has edges, and he never found them.
+
+@ trigger=zone_enter where=blackfathom_deeps
+A drowned temple to the elves' moon goddess, and something else living in it now. This shadow isn't the kind I was taught. It's hungry.
+
+@ trigger=zone_enter where=stockade
+Riots in the cells and the guards loitering at the gate. My husband's jailers would be skinned for less. Figuratively. Mostly.
+
+@ trigger=zone_enter where=gnomeregan
+Thermaplugg turned on his own High Tinker and kept the city for himself. Ironforge tells that sort of tale about me. His happens to be true.
+There's a Dark Iron ambassador down here, I'm told, treating with Thermaplugg. Not one of mine. I'd like a word with whoever sent him.
+
+@ trigger=zone_enter where=razorfen_kraul
+Thorns as thick as my arm, sprung from a dead demigod's blood, and the quilboar worship them. I've seen my own people kneel to worse.
+
+@ trigger=zone_enter where=scarlet_monastery
+The Scarlets would burn me for my shadow, for my husband, and very likely for my height. Let's give them a proper reason.
+
+@ trigger=zone_enter where=razorfen_downs
+A lich holed up in a pig-men's barrow. The Scourge has no sense of occasion. Mind the bones; they move.
+
+@ trigger=zone_enter where=uldaman
+Stone watchers older than any dwarf, asleep in the walls. The League's discs say we were shaped from stone, Dark Irons too. Let my father's council chew on that.
+
+@ trigger=zone_enter where=zulfarrak
+Sandfury trolls, a city baking in the sun, and something big in that pool they keep feeding. I prefer my heat from a forge.
+
+@ trigger=zone_enter where=maraudon
+A son of Cenarius wed an earth princess, and the world called their children monsters. A forbidden marriage under a mountain. I'll try not to take sides.
+
+@ trigger=zone_enter where=sunken_temple
+Trolls trying to call a god into the world. My husband's ancestor did much the same, and we're still paying. Let's not let these finish the job.
+
+@ trigger=zone_enter where=blackrock_spire
+Dark Iron masons cut every stair in this spire, and orcs have tracked mud up all of them. Rend calls himself warchief up here. Let's correct him.
+Up here the orcs breed black dragons' whelps and call it a war. Every drum you hear is aimed at my husband's door.
+
+@ trigger=zone_enter where=dire_maul
+Older than Ironforge, and the stonework's still standing. Fine, I'm impressed. The elves inside feeding on a chained demon, less so.
+
+@ trigger=zone_enter where=scholomance
+A school for necromancers under the Barovs' house. Shadowforge teaches shadow too, and we've never once dug up our grandparents for homework.
+
+@ trigger=zone_enter where=stratholme
+Rivendare's dead at one end, the Scarlets at the other, and a whole city of corpses between. I'd say pick a side, but neither one's mine.
+
+@ trigger=zone_enter where=onyxias_lair
+A black dragon in a cave, with treasure enough to buy Stormwind twice. She hasn't been seen at home in a while, they say. Busy woman.
+
+@ trigger=zone_enter where=blackwing_lair
+Nefarian stitching dragons together on our roof, Ragnaros burning in our cellar. The Dark Irons get it from both ends. Up we go.
+
+@ trigger=zone_enter where=zulgurub
+Hakkar's priests called their blood god back into this city. Every people has an ancestor who summoned the wrong thing. The trolls just keep doing it.
+
+@ trigger=zone_enter where=ruins_of_ahnqiraj,gates_of_ahnqiraj
+The Cenarion Circle bled for every stone of this outer city. I'd like to bleed a little less, if it's all the same to Ossirian.
+
+@ trigger=zone_enter where=ahnqiraj,temple_of_ahnqiraj
+A god under the sand, they say, all eyes and teeth. I live above a Firelord. I never thought I'd call that the cosy option.
+
+@ trigger=zone_enter where=naxxramas
+Kel'Thuzad's necropolis, hanging over the Plaguelands like a bad smell. Stone shouldn't float and the dead shouldn't walk. This place gets both wrong.
+
+@ trigger=zone_enter
+%zone. Hm. Not enough stone in it for my liking.
+%zone. I'd heard about it. The reports, as usual, were wrong.
+New ground. Let's see who here has a grudge against dwarves. Someone always does.
+
+@ trigger=idle
+Ironforge thinks I was enchanted. Couldn't possibly have chosen a Dark Iron husband of my own free will. I'm a better judge of character than my father's ministers.
+The Dark Irons aren't monsters. They're dwarves who've had a fire elemental sitting on their heads for two centuries. You'd be cross too.
+My father sends heroes to "rescue" me. Do you know what rescue means to him? Killing my husband. I'd like to see that in the histories.
+I'm carrying Dagran's heir, %summoner. Ironforge doesn't know yet. When they do, the whole mountain will have to think again about who's a monster.
+My child will have a claim on Ironforge and Shadowforge both. One dwarven nation again, after two hundred years. I dream about it every night.
+People ask how a Bronzebeard princess learned shadow. The Dark Irons taught me. It isn't evil. It's a tool, and it cuts very well.
+Dagran bows to Ragnaros. I tell him a crown that kneels to a fire is just a pot on a stove. He doesn't find that as funny as I do.
+I do miss Ironforge, a little. The Great Forge in winter. The smell of it. Don't tell anyone that either.
+Every Dark Iron child is born knowing their people summoned a monster. I want mine to be the first who grows up knowing they also beat one.
+Politics is just a brawl where nobody's allowed to hit back. I'm very good at it.
+My father's a good king and a stubborn old goat. Both at once. Most kings manage only one.
+If you're going to be underestimated, %summoner, at least arrange to be standing somewhere useful when it happens.
+I wouldn't say no to an ale. I'm only mentioning it.
+Uncle Muradin went north with Prince Arthas and never came back. We buried an empty coffin. My father still won't say his name at table.
+Uncle Brann's off digging somewhere, as usual. If you meet a dwarf in a hole talking to a rock, give him my love. And a bath.
+I grew up in a throne room full of old soldiers telling war stories about the Dark Irons. Then Father's surprised I wanted to meet one.
+Dagran's courtiers call me "the Bronzebeard woman" when they think I can't hear. I always hear. They're learning.
+The Dark Iron council's all old men with burnt beards and older grudges. I make them sit through my opinions. It's good for them.
+The Thorium Brotherhood left Shadowforge to make an honest living in the Gorge. Dagran calls them deserters. I keep a list of names, just in case I need friends.
+Kharan Mighthammer swears I've been ensorcelled. Strange spell that lets a woman argue with her husband every night at supper.
+Dagran's not what Ironforge thinks. He reads. He laughs. He's terrible at cards and cheats anyway. Monsters don't cheat at cards; they don't need to.
+The shadow isn't darkness, %summoner. It's what's left when you stop lying to yourself. Most people find that frightening. I find it restful.
+
+@ trigger=idle where=ironforge,dun_morogh,loch_modan,wetlands,hinterlands
+Bronzebeard lands. I keep waiting for someone to try and drag me back to my old rooms. They'd lose fingers.
+
+@ trigger=idle where=blackrock_mountain,blackrock_depths,blackrock_spire,searing_gorge,burning_steppes
+Home. Hot, loud, smells of slag. I wouldn't trade it for every hall in Ironforge. Well. Perhaps for the Great Forge. On a cold night.
+
+@ trigger=idle side=horde
+I'm marching with the Horde. My father will have a stroke. My husband will laugh until he chokes. I know whose reaction I prefer.
+
+@ trigger=idle side=alliance
+The Alliance wants my husband's head and my father wants me home in a box with a bow on it. I'm out walking with you anyway. Draw your own conclusions.
+
+@ trigger=idle with=jaina
+Lady Proudmoore. My father always spoke well of yours. Admiral Proudmoore, the only human he'd lend his best cannons to.
+> jaina: Then he was a better judge of my father than I was, Princess. I'll take the compliment for both of us.
+
+@ trigger=idle with=jaina
+They say you ran off with a prince, Proudmoore. They say I was stolen out of my bed by one. Nobody asks either of us.
+> jaina: People tell the stories they can stand, Moira. Neither of us gets to write our own. We can still correct them.
+
+@ trigger=idle with=sylvanas
+You rule a people the world wants dead, Windrunner. My husband does too. Any advice?
+> sylvanas: Make them more useful alive than dead, Bronzebeard. And never let them see you doubt it.
+
+@ trigger=idle with=sylvanas
+My father's ministers call the Dark Irons a cursed people. You'd know a thing or two about that.
+> sylvanas: I know that curses are what the living call those who refuse to lie down. Wear it, Princess. It fits you.
+
+@ trigger=idle with=tyrande
+High Priestess. Our peoples only met a few years ago, and already I hear night elves never forget a slight. Is that true?
+> tyrande: We have long lives, Princess, and longer memories. But we remember kindnesses too. Be kind, and you will be remembered for a very long time.
+
+@ trigger=idle with=tyrande
+Your goddess is the moon, Tyrande. Mine's whatever keeps the roof up. It's a mountain thing.
+> tyrande: Elune lights the dark places too, Moira. Even under mountains. You simply have to go looking.
+
+@ trigger=idle with=thrall
+Warchief, your people and mine were both used by something that should have stayed in the dark. A demon for you, a Firelord for us.
+> thrall: Then we are kin of a kind, Princess. Both of us trying to raise children who are better than our history.
+
+@ trigger=idle with=tirion
+Fordring. My father speaks well of you, from the old wars. That's rare. He doesn't speak well of most humans. Or most dwarves.
+> tirion: Magni's a good man under all that beard, Princess. He just needs someone to tell him when he's wrong. I gather that's you.
+
+@ trigger=idle with=renault
+You've the look of a man who did something he can't take back, Mograine.
+> renault: And you have the look of a woman who married her father's enemy, Bronzebeard. We all have our looks.
+
+@ trigger=idle with=whitemane
+Inquisitor, you keep looking at me as if you're measuring me for a stake.
+> whitemane: I measure everyone, dwarf. You came out short. Be grateful.
+
+@ trigger=idle with=brigitte
+General. Your Crusade sent Ironforge a letter offering to "cleanse" me of the Dark Irons. My father had the sense not to answer it.
+> brigitte: Then your father is wiser than his daughter, Princess. The offer stands.
+
+@ trigger=idle with=isillien
+Inquisitor. You remind me of my father's ministers. They also smiled while they decided who to lock up.
+> isillien: Your father's ministers are amateurs, Princess. I have read their letters.
+
+@ trigger=quest_accept
+"%quest". Fine. Let's get it done before someone writes a song about it.
+Someone wants a favour. Someone always does. Lead on.
+"%quest". I've done worse things for less gratitude.
+Very well. A princess should see how the world works now and then.
+
+@ trigger=quest_accept where=ironforge
+An errand from Ironforge? Make sure it isn't "fetch the princess home". I'd hate to disappoint you.
+
+@ trigger=quest_complete
+There. Done, and nobody had to be rescued. A pleasant change.
+Well, that's one more thing set right. Don't let it go to your head.
+Finished. I'll expect it in the histories. Spelled properly.
+Good. Now, about that ale.
+
+@ trigger=combat_start rank=normal
+Oh, you'll do.
+Stand still. This will hurt less. Probably.
+Shadow take you.
+Another one who thinks a short woman's an easy mark.
+
+@ trigger=combat_start rank=notable
+%target. Big, ugly and very sure of itself. I've dined with worse.
+That one's dangerous. Good. I was getting bored.
+Mind yourselves. I'd rather not have to explain any of you to your mothers.
+
+@ trigger=combat_start ctype=elemental where=blackrock_mountain,blackrock_spire,blackrock_depths,molten_core,searing_gorge,burning_steppes
+Fire spawn. Ragnaros's little children. I've a great deal to say to your father, and you're going to deliver it.
+
+@ trigger=combat_start ctype=humanoid where=blackrock_depths
+Those are my husband's people, and you're cutting through them like cheese. ...Fine. They swung first. Mostly.
+
+@ trigger=combat_start ctype=dragonkin where=blackrock_spire,blackwing_lair
+Nefarian's whelps. Your master's been stealing our mountain one floor at a time. We'll take it back the same way.
+
+@ trigger=combat_start ctype=undead
+The dead should stay dead. That's the one thing Ironforge and Shadowforge have always agreed on.
+
+@ trigger=combat_start ctype=demon
+Demons. Let's see how you like the dark when it bites back.
+
+@ trigger=combat_start foe=ragnaros
+Ragnaros! You've had your fist around my people for two hundred years. Time to let go.
+
+@ trigger=combat_start foe=emperor_dagran_thaurissan
+Dagran! No. Not him. ...Gods below, forgive me, my love. They'll never stop coming while you serve that fire.
+
+@ trigger=combat_start foe=general_angerforge,ambassador_flamelash,lord_incendius,magmadar,golemagg_the_incinerator,majordomo_executus
+You serve the Firelord. Then you can carry my answer back to him.
+
+@ trigger=combat_start foe=high_interrogator_gerstahn
+Gerstahn. I've heard what goes on in your rooms. I asked Dagran to close them. He didn't. I'm closing them.
+
+@ trigger=combat_start foe=warchief_rend_blackhand
+Rend Blackhand. You throw your rubbish down my stairs and call yourself a warchief. Come down here and say it.
+
+@ trigger=combat_start foe=nefarian,lord_victor_nefarius
+Nefarian. The landlord upstairs. Your orcs owe my husband's people two centuries of rent.
+
+@ trigger=combat_start foe=plugger_spazzring,hurley_blackbreath
+You stole from the Guzzler? Gods below, %summoner, that's the one thing in this mountain they'll actually die for.
+
+@ trigger=combat_start foe=fineous_darkvire
+Fineous Darkvire. Dagran's architect. You still owe me a balcony, Fineous.
+
+@ trigger=combat_start foe=mekgineer_thermaplugg
+Thermaplugg! You stole a city from your own king. I only stole myself. Let me show you the difference.
+
+@ trigger=combat_start foe=onyxia
+Onyxia. Hiding in a swamp with your treasure, like any lady of quality. Let's see what's under the gold.
+
+@ trigger=combat_start foe=archaedas,ironaya
+A titan's watcher. If you made us, you made us stubborn. Have at it!
+
+@ trigger=kill rank=normal
+Down you go.
+That's that.
+Should have stayed home.
+
+@ trigger=kill rank=notable
+%target's finished. Someone put that on a plaque.
+Well. That was satisfying.
+Tell the next one I'm waiting.
+
+@ trigger=kill ctype=elemental where=blackrock_mountain,blackrock_spire,blackrock_depths,molten_core,searing_gorge,burning_steppes
+Back to the fire with you. Tell your master the Dark Irons send their regards.
+
+@ trigger=kill foe=ragnaros
+He's gone. Ragnaros is gone from the mountain. My child will grow up without that thing beneath his feet. ...Give me a moment.
+
+@ trigger=kill foe=emperor_dagran_thaurissan
+Rest now, Dagran. I'll raise him well. I promise you. ...And not one of you will ever call it a rescue in my hearing.
+
+@ trigger=kill foe=majordomo_executus
+The Firelord's steward, down. Let's knock on the master's door.
+
+@ trigger=kill foe=warchief_rend_blackhand
+Quiet at last. The upstairs neighbours will have to find a new warchief. I recommend a smaller one.
+
+@ trigger=kill foe=nefarian
+The landlord's evicted. The mountain's never had a better day.
+
+@ trigger=kill foe=mekgineer_thermaplugg
+There. Gnomeregan's free of its usurper. Someone tell Mekkatorque, and tell him a Dark Iron's wife did it.
+
+@ trigger=kill foe=high_interrogator_gerstahn
+No more interrogations. I'll have the rooms bricked up. Dagran can complain to me.
+
+@ trigger=kill ctype=humanoid where=blackrock_depths
+Sorry, lad. You'd have done better guarding the Guzzler.
+I'll explain it to the widows myself. Somebody ought to.
+
+@ trigger=death
+Tell Dagran... tell him I...
+Shadow... take...
+Of all the stupid...
+
+@ trigger=revived
+Back, am I? I'd only just got comfortable.
+Thank you. I'd have made a very poor ghost; I'd keep complaining.
+I'm alive, and someone's going to pay for that.
+Shadow brought me back to scold you all. Where were we?
+
+@ trigger=ally_down
+%other! Get up, you stubborn thing!
+%other's down! Cover them, I'm coming!
+Not %other! Not on my watch!
+Up, %other! You're not dying in front of a princess, it's bad manners!
+
+@ trigger=grow_stronger
+The shadow comes easier now. I can feel it humming under my skin.
+Stronger. Good. I've a great deal of history to put right.
+I feel it. Whatever we've been doing, it's working.
+My husband's teachers would be proud. My father's would be appalled. Both, I hope.

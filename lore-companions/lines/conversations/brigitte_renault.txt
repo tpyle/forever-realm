@@ -1,0 +1,58 @@
+# High General Brigitte Abbendis and Scarlet Commander Renault Mograine, in
+# the Classic era. She outranks him and does not let him forget it. She was
+# in the chapel when he was named Commander, and she has never liked how he
+# took the honour; she does not know he murdered his father, but something
+# about Stratholme does not sit right with her. He is proud, evasive and
+# quick to change the subject.
+
+@ trigger=idle
+brigitte: I was in the chapel the day you were named Commander, Mograine. You did not look at anyone.
+> renault: I was looking at the altar.
+> brigitte: You were looking at the floor. My father noticed. He said a man who cannot look at the altar on the day he is honoured has paid too much for the honour.
+> renault: Your father said a great many things, High General. Most of them about elves.
+> brigitte: Most of them were true. So was that one.
+
+@ trigger=idle
+brigitte: Your father fell near Stratholme, Mograine. The reports were very short.
+> renault: The Scourge ambushed the column. He died fighting. What more is there?
+> brigitte: Usually a great deal more. Who held the rear. Who ordered the march. Where the blade went.
+> renault: You read too many reports, High General.
+> brigitte: I write them. Mine are never that short.
+> renault: ...Then write one about the Scourge. They are in front of us.
+
+@ trigger=zone_enter where=scarlet_monastery
+brigitte: Your cathedral, Mograine. Your doors are too wide. Two men could hold them; you post twelve.
+> renault: Twelve men look better from the altar.
+> brigitte: I have never yet let appearances give me orders.
+> renault: You let the Grand Crusader give you orders.
+> brigitte: That is called the chain of command, Commander. Now hold the door.
+
+@ trigger=zone_enter where=naxxramas
+renault: Naxxramas. They say the Highlord is in here.
+> brigitte: Your father. Raised by Kel'Thuzad, with the Ashbringer in his hand.
+> renault: That thing is not my father.
+> brigitte: Then you will have no trouble fighting it.
+> renault: ...Put me in front. Do not put me in front of him.
+
+@ trigger=zone_enter where=tyrs_hand
+renault: Tyr's Hand. Your sentries saluted me at the gate. Late.
+> brigitte: They salute rank, Commander, not reputation. Yours arrived first.
+> renault: What reputation?
+> brigitte: The Monastery's champion. Who falls, and is raised, and falls. My soldiers do not fall. I do not let them.
+
+@ trigger=idle
+renault: The Grand Crusader speaks well of you, High General.
+> brigitte: He speaks well of you too. More than I would expect.
+> renault: He saw what I could be.
+> brigitte: Before or after Stratholme?
+> renault: ...Is there a difference?
+> brigitte: That is the question, Mograine. I am only the one asking it.
+
+@ trigger=combat_start ctype=undead
+brigitte: Mograine, front! I have your back.
+> renault: Infidels! They must be purified!
+> brigitte: Less shouting. More shield.
+
+@ trigger=revived
+renault: Up again. Whitemane was not here. Who...
+> brigitte: I was. Did you expect a speech? Shield up, Commander.

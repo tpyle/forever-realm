@@ -1,0 +1,57 @@
+# Lady Liadrin and Lady Sylvanas Windrunner, in the Classic era: the
+# priestess who lost her faith when Quel'Thalas fell, and the Ranger-General
+# who died trying to stop it. Sylvanas rules the Forsaken in the Undercity;
+# Liadrin leads the Blood Knights in a Silvermoon that stands alone. Sylvanas
+# is sardonic about Kael'thas's gifts; Liadrin defends her prince.
+
+@ trigger=idle
+liadrin: Where were you, Windrunner, when the second gate opened? I have heard a dozen versions.
+> sylvanas: On the wall, with what was left of my rangers. Then on the ground. Then I was something else.
+> liadrin: I was in Silvermoon, praying for you. I prayed until the Light stopped answering.
+> sylvanas: Then we both learned something that day, Matriarch. You that the Light can go silent. I that it was never listening.
+> liadrin: It answers me again now. I made it.
+> sylvanas: Made it. Good. I do not envy you. But I approve.
+
+@ trigger=idle
+sylvanas: You were the first of the Blood Knights, Matriarch. Who gave you the idea?
+> liadrin: Rommath. The prince sent a captive naaru from Outland, and Rommath asked who would take its Light by force.
+> sylvanas: And you said yes before he finished the question.
+> liadrin: I did. I was hungry, and angry, and I believed no one would ever give us anything again.
+> sylvanas: So Kael'thas gave you a prisoner. He always did know how to wrap a gift around a hook.
+> liadrin: Mind your tongue about my prince, Windrunner.
+> sylvanas: He is not my prince. I have outlived the habit.
+
+@ trigger=idle
+liadrin: Lor'themar speaks of the Horde. They say you would speak for us in Orgrimmar.
+> sylvanas: I would. The Horde needs mages, and I need a vote in Orgrimmar that is not an orc's.
+> liadrin: That is a cold way to describe a kindness.
+> sylvanas: It is the only way I can describe one. Accept it, and do not make me say it twice.
+
+@ trigger=idle
+liadrin: Windrunner Spire still stands, out in the Ghostlands. The Scourge crawl through its halls. My knights have cleared it three times.
+> sylvanas: And it fills again. Ghosts know their way home better than the living, Matriarch.
+> liadrin: I could take you there. Under a flag of truce.
+> sylvanas: No. Let them keep it. There is nothing in there I want to see with these eyes.
+
+@ trigger=idle
+liadrin: Dar'Khan Drathir sits in Deatholme still, lord of the Ghostlands' dead. I hunt his creatures every week.
+> sylvanas: I remember Dar'Khan. A clever, small, jealous man. I should have shot him the first time he smiled at me.
+> liadrin: You would have saved us all a great deal.
+> sylvanas: Very few of my regrets are about arrows I fired, Matriarch. Most are about the ones I did not.
+
+@ trigger=idle
+liadrin: You killed Garithos, I hear.
+> sylvanas: I did. He was useful, until he was not.
+> liadrin: He threw our prince's soldiers in chains in Dalaran. Silvermoon owes you for that.
+> sylvanas: Then I will collect, Matriarch. Someday. I always do.
+
+@ trigger=zone_enter where=undercity
+liadrin: Some of your Forsaken were elves, Windrunner. I see them in the halls. They look away when I pass.
+> sylvanas: They were yours, once. Rangers, mostly. They followed me to the gate, and then they followed me here.
+> liadrin: Will they come home?
+> sylvanas: They are home. Do not ask them again. It is unkind, and they will answer you.
+
+@ trigger=kill foe=kel'thuzad
+sylvanas: The last time I saw this one, Arthas was pouring him into the Sunwell. I watched, and could do nothing.
+> liadrin: I was on Quel'Danas that day. I felt it from the shore, the Light curdling. The Well has been dark ever since.
+> sylvanas: Well. Neither of us is only watching today.

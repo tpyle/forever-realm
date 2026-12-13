@@ -1,0 +1,40 @@
+# Princess Moira Bronzebeard and Tirion Fordring, in the Classic era. An
+# exile who lost everything for sparing an orc, and a princess Ironforge
+# calls bewitched for loving a Dark Iron: both told they could not have
+# meant it. Tirion's son Taelan thinks him dead; Moira's father thinks her
+# enchanted. He is no Highlord now, just an old man from a hut by a lake.
+
+@ trigger=idle
+tirion: I was exiled for sparing one orc, Princess. You married a Dark Iron. I think we've a good deal in common.
+> moira: Except my lot still say I was ensorcelled. Nobody ever said you were enchanted.
+> tirion: Oh, they did. They said the orc had bewitched me. It's what people say when they can't imagine you meant it.
+> moira: ...I meant it. Every word, at the altar.
+> tirion: I know. It shows whenever you talk about him.
+
+@ trigger=idle
+moira: You've a son, Fordring, haven't you? In the Scarlets.
+> tirion: Taelan. He thinks I'm dead. His mother told him so.
+> moira: My father thinks I'm bewitched. I'm not sure which is worse.
+> tirion: Yours still writes to people about you, I'd wager. That's something.
+> moira: Aye. He sends men with axes. It's how he says he misses me.
+> tirion: Then write back, lass. Before one of you runs out of time. Take it from someone who waited too long.
+
+@ trigger=idle
+moira: You knew my father in the old wars, Fordring?
+> tirion: I knew Magni a little, when he was a prince and not yet a king. Loud. Generous. Never once wrong, to hear him tell it.
+> moira: He hasn't changed.
+> tirion: No. But he'd walk into fire for anyone he loves. He's trying to, for you. He's just picked the wrong fire.
+> moira: ...You're a soft old thing, aren't you?
+
+@ trigger=zone_enter where=blackrock_depths
+moira: Welcome to Shadowforge, Fordring. Wipe your boots. The Grim Guzzler's that way, and I'm buying.
+> tirion: I'm too old for Dark Iron ale, Princess.
+> moira: Nobody's too old for it. Some are too dead after it, mind.
+> tirion: ...One. Just the one.
+> moira: That's what they all say. Half the Guzzler's floor is people who said "just the one".
+
+@ trigger=zone_enter where=eastern_plaguelands
+tirion: My hut's down by the lake. I'd offer you a fish supper, Princess, but I doubt it's up to palace standards.
+> moira: I live in a volcano with a fire elemental for a landlord, Fordring. Your fish will do nicely.
+> tirion: Mirador might not let you in. He's particular about dwarves.
+> moira: So is everybody. I'll bring him an apple.

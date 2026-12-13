@@ -1,0 +1,22 @@
+# Thrall and High General Brigitte Abbendis, in the Classic era. Her father's
+# Lordaeron ran the internment camps; Thrall grew up a slave in Durnholde. She
+# would kill him on a battlefield and heals him here. Short and pointed.
+
+@ trigger=zone_enter where=durnholde,hillsbrad
+thrall: Durnholde. I grew up in that keep, General. In chains.
+> brigitte: The camps were run from here. My father said they cost Lordaeron a fortune.
+> thrall: They cost me my childhood. I think Lordaeron got the better bargain.
+> brigitte: Lordaeron no longer exists, orc. Neither does the bargain.
+> thrall: The keep does. I look at it, and I am not angry any longer. Only tired. I wish the same for you.
+
+@ trigger=idle
+thrall: Your Crusade burns villages that are not yet sick, General.
+> brigitte: We burn villages that will be. The plague does not wait for proof.
+> thrall: Nor did Blackmoore, when he chose who would be beaten. Certainty is a cruel master.
+> brigitte: Certainty kept Tyr's Hand standing. Your spirits are welcome to try.
+
+@ trigger=revived
+thrall: The spirits sent me back.
+> brigitte: The spirits had help. No one under my command stays down.
+> thrall: Not even an orc?
+> brigitte: Do not push it. On your feet, Warchief. Report.

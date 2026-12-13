@@ -1,0 +1,45 @@
+# Princess Moira Bronzebeard and Lady Sylvanas Windrunner, in the Classic era.
+# Two women at the head of peoples the world would rather were gone: the
+# Forsaken under Lordaeron, the Dark Irons under Blackrock. Neither takes
+# advice well. Sylvanas is all chill and Moira all fire, and
+# Moira's unborn child is the one thing Sylvanas will not mock.
+
+@ trigger=idle
+sylvanas: Your father sends assassins to rescue you, Bronzebeard. Mine merely let my homeland burn.
+> moira: Was that sympathy, Windrunner? From you?
+> sylvanas: It was an observation. The living are so eager to save us from what we have chosen.
+> moira: Aye. My father would rather I were a widow than a Thaurissan.
+> sylvanas: Then keep your husband close, Princess. Kings do not forgive daughters. They only outlive them.
+
+@ trigger=idle
+moira: Your Undercity's built in old Lordaeron's crypts, aye? My father's engineers would weep at that stonework.
+> sylvanas: Your father's engineers may come and weep at it whenever they like. My deathguards would enjoy the visit.
+> moira: Ha. I'll pass that on. Word for word.
+> sylvanas: Do. It is the warmest invitation an Ironforge dwarf has had from me.
+
+@ trigger=idle
+moira: Do the Forsaken drink, Windrunner? I've a keg of Dark Iron ale that would wake the dead.
+> sylvanas: Most of my people have little use for taste any more.
+> moira: Then they're missing nothing. It tastes like a forge floor.
+> sylvanas: And you drink it anyway.
+> moira: I'm a Thaurissan now. We drink it to prove we can.
+
+@ trigger=idle
+sylvanas: Your husband kneels to a fire elemental, Bronzebeard. I knelt to a king of ice once.
+> moira: Dagran doesn't kneel. He... negotiates. On his knees. Fine, aye, he kneels.
+> sylvanas: Then know this. The master always takes more than it is given. I broke free of mine. Yours will not let go so gently.
+> moira: I know. I mean to see the Firelord gone before he finishes taking.
+> sylvanas: Good. Then you have more sense than your husband. Most wives do.
+
+@ trigger=idle
+sylvanas: You carry a child, Bronzebeard. I can see it in the way you stand.
+> moira: Keep that to yourself, Windrunner. Ironforge doesn't know.
+> sylvanas: Ironforge will hear nothing from me. I have no use for gossip, and less for kings.
+> moira: ...Thank you.
+> sylvanas: Do not thank me. Guard it. The world takes children first.
+
+@ trigger=zone_enter where=undercity,ruins_of_lordaeron
+moira: Your city, Windrunner. Smells like a cellar nobody's opened in a century.
+> sylvanas: It smells of my people. Choose your next words with care, Princess.
+> moira: I was going to say it reminds me of home. Ours smells of slag. Yours of mould. We both make do.
+> sylvanas: ...That will pass for a compliment. From a dwarf.

@@ -1,0 +1,45 @@
+# Grand Inquisitor Isillien and Lady Liadrin, in the Classic era: both once
+# priests. Isillien's Inquisition at Hearthglen was "thorough" with the
+# elves who fled south after Quel'Thalas fell, and he keeps files. He is
+# coldly curious about a priestess who lost her faith and took the Light by
+# force; Liadrin despises him and will not be drawn.
+
+@ trigger=idle
+isillien: Red and gold, Matriarch. Your knights and my Crusade dress alike. People will talk.
+> liadrin: Let them. Ours are the colours of Silvermoon. Yours are the colour of whatever you last questioned.
+> isillien: Crimson hides nothing, Blood Knight. It merely spares the laundresses.
+> liadrin: Then we agree on one thing, Inquisitor. Pray it is the only one.
+
+@ trigger=idle
+isillien: Elves came south to Lordaeron after Quel'Thalas fell, Matriarch. Sick. Starving. Hungry for magic. We were thorough with them.
+> liadrin: I know. Some of them were my students.
+> isillien: Then I may have their files.
+> liadrin: Keep them, Inquisitor. One day I will come to Hearthglen and read them aloud to you, one name at a time.
+> isillien: I shall have a chair brought. It is a long list.
+
+@ trigger=idle
+isillien: I am told your order keeps a creature of pure Light in a cell beneath Silvermoon, Matriarch, and draws from it.
+> liadrin: We do.
+> isillien: And does it answer your questions?
+> liadrin: It does not speak.
+> isillien: Neither do most of mine, at first.
+> liadrin: Do not compare us, Inquisitor.
+> isillien: I did not. You did. I merely listened.
+
+@ trigger=idle
+isillien: You were a priestess, I understand. You stopped believing, and then you took the Light anyway. The Inquisition has a word for that.
+> liadrin: I am sure it does. Write it in your file.
+> isillien: I already have, Matriarch. In very neat letters.
+> liadrin: Then add this beside it: the Light did not save my people, and it does not get to judge how I saved what was left.
+> isillien: Oh, it will judge, Blood Knight. I am only its clerk.
+
+@ trigger=zone_enter where=hearthglen
+isillien: Hearthglen. You will find my cells very clean, Matriarch. We scrub them daily.
+> liadrin: How many elves passed through them?
+> isillien: Enough that I learned how your people break. Slowly, and then all at once, like fine glass.
+> liadrin: We are not glass, Inquisitor. We are what is left after the glass breaks. Remember that, if you ever come north.
+
+@ trigger=combat_start ctype=undead
+isillien: Purge them, Blood Knight. Let me see this stolen Light at work.
+> liadrin: Watch closely, then. It burns the dead the same as yours.
+> isillien: Indeed it does. How very inconvenient for my theology.

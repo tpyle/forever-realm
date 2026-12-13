@@ -1,0 +1,49 @@
+# Lady Jaina Proudmoore and Lady Liadrin, in the Classic era: a Kirin Tor
+# mage who rules Theramore and the Matriarch of a people the world left to
+# burn. Jaina knew Kael'thas in Dalaran and is uneasy that he has gone to
+# Illidan; Liadrin trusts her prince and bristles at pity. Magic, hunger,
+# and an Alliance that did not come.
+
+@ trigger=idle
+liadrin: The Kirin Tor think my people are addicts, Lady Proudmoore. Do you?
+> jaina: I think your people lost the Sunwell overnight and nobody in Dalaran offered them anything better.
+> liadrin: That is a kinder answer than I expected.
+> jaina: It isn't kind. It's an accusation, and some of it's aimed at me.
+> liadrin: Then I accept it on behalf of both of us. We are learning to live on what we can find. Do not ask me what.
+
+@ trigger=idle
+jaina: Liadrin, how is Kael'thas? I hear he's gone to Outland. With Illidan.
+> liadrin: Our prince is well, and working for his people. He sent us a naaru, and the means to use it.
+> jaina: Illidan devoured the Skull of Gul'dan. I watched what that did to him.
+> liadrin: And Kael'thas watched what the Alliance did to us. He chose the ally who answered.
+> jaina: I know. I just... he used to say Quel'Thalas would outlast every human kingdom.
+> liadrin: It may yet, Lady Proudmoore. He means to see that it does.
+
+@ trigger=zone_enter where=dalaran
+liadrin: Dalaran. Garithos threw our prince's soldiers into these cells for the crime of being elves.
+> jaina: I was across the sea by then. I've heard what he did. I'm ashamed it was done under the Alliance's banner.
+> liadrin: Lady Vashj broke them out. A naga. Not one human lifted a hand.
+> jaina: I'd have lifted mine.
+> liadrin: Perhaps. But you were not here, Proudmoore. None of you ever are.
+
+@ trigger=zone_enter where=theramore
+liadrin: Theramore. Humans and orcs at peace, on a rock in a swamp. Your work?
+> jaina: Mine and Thrall's. It's fragile, but it holds.
+> liadrin: There are high elves in your guard. I saw them on the docks.
+> jaina: A few. Quel'dorei who stayed with the Alliance. They're welcome here. So are you.
+> liadrin: ...They looked at me as if I were a ghost. Perhaps I am, to them.
+
+@ trigger=zone_enter where=eastern_plaguelands,stratholme
+jaina: I walked away from Arthas, here. I couldn't watch what he meant to do.
+> liadrin: And he went on north, to us. I was in Silvermoon, praying. You were on your way to Kalimdor.
+> jaina: I'm sorry. I keep saying that to your people, and it keeps not being enough.
+> liadrin: Then stop saying it. Stand here a while with me instead, and look north. That is enough.
+
+@ trigger=idle
+liadrin: You were raised by the Kirin Tor, Proudmoore. Did they teach you what happens to a mage when the magic stops?
+> jaina: In theory. I've never seen it.
+> liadrin: I have seen thousands. Scholars, lords, children. Some of them sit in Silvermoon's alleys now and beg.
+> jaina: Is there nothing that can be done for them?
+> liadrin: Something is being done. My knights are proof of it. You would not approve of how.
+> jaina: Try me.
+> liadrin: Not today, Lady Proudmoore.

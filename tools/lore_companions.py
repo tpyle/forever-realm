@@ -52,15 +52,19 @@ OUT = ROOT / "custom-sql" / "095_lore_companions.sql"
 ROLLBACK = ROOT / "custom-sql" / "095_lore_companions.rollback.sql"
 
 # id, name, surname, title, race, class, gender, display, scale, role, spec, sort
-#   race 1 human, 2 orc, 4 night elf, 95 High Order Skyborne (Forever draws Sylvanas's Undercity model on it);
+#   race 1 human, 2 orc, 3 dwarf, 4 night elf, 10 blood elf, 95 High Order Skyborne (Forever draws Sylvanas's Undercity model on it);
 #   class 2 paladin, 3 hunter, 5 priest, 7 shaman, 8 mage; gender 0 male, 1 female
 #   display: the lore creature's CreatureDisplayInfo (creature_template_model): 2970 is Lady Jaina Proudmoore, Ruler of
 #            Theramore (creature 4968); 2043 is High Inquisitor Whitemane in the Scarlet Monastery (creature 3977); 7274 is Tyrande Whisperwind in
 #            Darnassus (creature 7999); 4527 Thrall in Orgrimmar (4949); 11657 Sylvanas in Undercity (10181); 9477
-#            Tirion Fordring, the hermit in the Eastern Plaguelands (1855); 2042 Scarlet Commander Mograine (3976)
+#            Tirion Fordring, the hermit in the Eastern Plaguelands (1855); 2042 Scarlet Commander Mograine (3976); 10431
+#            High General Abbendis at Tyr's Hand (10828); 10339 Grand Inquisitor Isillien (1840); 8705 Princess Moira
+#            Bronzebeard in Blackrock Depths (8929); 0 for Liadrin, whose models are not in this client: her race model
+#            with a look built by hand (HAND_BUILT in lore_companion_looks.py)
 #   role:    dps | healer | tank, the bot module's companion role
 #   spec:    a Classic spec id in the bot module's retail numbering (64 Frost mage, 257 Holy priest, 263 Enhancement shaman, 254
-#            Marksmanship hunter, 70 Retribution and 66 Protection paladin)
+#            Marksmanship hunter, 70 Retribution, 66 Protection and 65 Holy paladin,
+#            258 Shadow priest)
 #   weapons: main hand, off hand, ranged: the item ids drawn in her hands, the lore creature's (creature_equip_template), 0 none.
 #            Her armour slots are drawn empty, so the lore model's own outfit shows; her real gear still does the fighting.
 COMPANIONS = [
@@ -71,6 +75,10 @@ COMPANIONS = [
     ("sylvanas",  "Sylvanas",  "Windrunner", "Lady Sylvanas Windrunner",   95, 3, 1, 11657, 1.0, "dps",   254, 5, 2179,  0, 14118),
     ("tirion",    "Tirion",    "Fordring",   "Tirion Fordring",            1, 2, 0, 9477, 1.0, "dps",    70,  6, 14082, 0,     0),
     ("renault",   "Renault",   "Mograine",   "Scarlet Commander Mograine", 1, 2, 0, 2042, 1.0, "tank",   66,  7, 7706,  12933, 0),
+    ("brigitte",  "Brigitte",  "Abbendis",   "High General Brigitte Abbendis", 1, 2, 1, 10431, 1.0, "healer", 65, 8, 13104, 12933, 0),
+    ("isillien",  "Isillien",  "",           "Grand Inquisitor Isillien",  1, 5, 0, 10339, 1.0, "dps",    258, 9, 12591, 0,     0),
+    ("moira",     "Moira",     "Bronzebeard", "Princess Moira Bronzebeard", 3, 5, 1, 8705, 1.0, "dps",    258, 10, 0,    0,     0),
+    ("liadrin",   "Liadrin",   "",           "Lady Liadrin, Blood Knight Matriarch", 10, 2, 1, 0, 1.0, "tank", 66, 11, 19352, 19349, 0),
 ]
 
 TRIGGERS = {
@@ -408,7 +416,7 @@ def main():
         "  `Text` TEXT NOT NULL,",
         "  `Places` VARCHAR(255) NOT NULL DEFAULT '' COMMENT 'zone or area ids, comma separated',",
         "  `CreatureTypes` VARCHAR(64) NOT NULL DEFAULT '',",
-        "  `Foes` VARCHAR(255) NOT NULL DEFAULT '' COMMENT 'creature names, | separated',",
+        "  `Foes` VARCHAR(1024) NOT NULL DEFAULT '' COMMENT 'creature names, | separated',",
         "  `Rank` TINYINT NOT NULL DEFAULT -1 COMMENT '-1 any, 0 normal, 1 elite/rare/boss',",
         "  `Side` TINYINT NOT NULL DEFAULT -1 COMMENT '-1 any, 0 Alliance, 1 Horde',",
         "  `With` VARCHAR(32) NOT NULL DEFAULT '' COMMENT 'companion who must be present',",

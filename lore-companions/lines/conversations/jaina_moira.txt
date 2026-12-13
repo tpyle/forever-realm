@@ -1,0 +1,60 @@
+# Lady Jaina Proudmoore and Princess Moira Bronzebeard, in the Classic era.
+# Two women who are talked about more than they are listened to: one a
+# diplomat who ran off with a prince's memory and a kingdom's grudges, one
+# who married into a people Ironforge calls monsters and needs a diplomat.
+# Jaina knew Muradin, who went north with Arthas and never came back.
+
+@ trigger=idle
+moira: Proudmoore. You're the Alliance's peacemaker. How would you get the Dark Irons a seat at my father's table?
+> jaina: Slowly. With a great deal of ale, and a treaty nobody in Ironforge can claim to have been tricked into.
+> moira: You've met Ironforge, then.
+> jaina: I've met your father. He told me a story about you and a pony that I'm not to repeat.
+> moira: He told you the pony story? Gods below. I'll be having words.
+
+@ trigger=idle
+moira: You knew my uncle Muradin, didn't you? He went north with your prince.
+> jaina: I did. He taught Arthas to swing a hammer and me to drink dwarven stout. Only one of us was any good at it.
+> moira: Which one?
+> jaina: Arthas. I've never managed a whole pint. Muradin said it was a disgrace to the Kirin Tor.
+> moira: We buried an empty coffin for him in Ironforge. Father still won't say his name at table.
+> jaina: He wouldn't want you to stop saying it, Moira. He was far too vain for that.
+
+@ trigger=idle
+moira: How do you do it, Proudmoore? Run a city, when half of it thinks you're too soft and the other half thinks you're too young.
+> jaina: I let them both be right, now and then. It confuses them.
+> moira: That's it? That's the secret of Theramore?
+> jaina: That, and I never let anyone see me read the letters from Stormwind.
+> moira: Hm. Mine come from Ironforge. I use them to light the forge.
+
+@ trigger=idle
+jaina: Moira, may I ask you something impertinent? Did you go willingly?
+> moira: You're the first in two years to ask instead of tell. Aye. I went willingly. I'd go again.
+> jaina: Then I'll say so, if anyone in Stormwind asks me.
+> moira: They won't ask. They'll have decided.
+> jaina: I know. I'll say it anyway. Somebody ought to say it out loud where they can hear.
+
+@ trigger=idle
+jaina: Your father writes to Theramore now and then. He never mentions you, and every letter is about you.
+> moira: That sounds like him. What does he say?
+> jaina: That the Dark Irons are moving in the Wetlands, and the Searing Gorge, and Blackrock. He's afraid, Moira.
+> moira: Of my husband?
+> jaina: Of losing you the way he lost his brother. Fathers don't fear armies. They fear empty chairs.
+> moira: ...Don't you dare make me cry in front of the Alliance, Proudmoore.
+
+@ trigger=zone_enter where=theramore
+moira: So this is Theramore. Smaller than I imagined.
+> jaina: Everyone says that. Then they try to take it, and find it's exactly big enough.
+> moira: Ha. That's a Dwarven answer. You'd do well in Shadowforge.
+> jaina: I'd melt in Shadowforge. Literally. I'm a frost mage.
+
+@ trigger=zone_enter where=blackrock_depths
+jaina: So this is Shadowforge. I expected it to be gloomier.
+> moira: It is gloomy. You're just used to a marsh.
+> jaina: Fair. Is that the Grim Guzzler I can smell from here?
+> moira: It is. First round's on the crown. Don't tell my father whose crown.
+
+@ trigger=zone_enter where=ironforge
+jaina: Shall we call on your father while we're here, Moira?
+> moira: Only if you fancy watching a king try to have me locked in my old rooms. In front of the court.
+> jaina: Then we'll stay in the Mystic Ward and buy something expensive. Very quietly.
+> moira: Proudmoore, I'm starting to like you.

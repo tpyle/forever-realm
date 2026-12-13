@@ -1,0 +1,42 @@
+# Princess Moira Bronzebeard and Thrall, in the Classic era. A mountain with
+# orcs upstairs: Rend Blackhand's Dark Horde holds Blackrock Spire above the
+# Dark Iron city and calls Rend Warchief, which Thrall does not forgive.
+# Both have peoples once used by something that should have stayed in the
+# dark, a demon for the orcs and the Firelord for the Dark Irons.
+
+@ trigger=zone_enter where=blackrock_mountain
+thrall: Upstairs, the Dark Horde, and Rend Blackhand calling himself Warchief. Downstairs, you. A crowded mountain, Princess.
+> moira: Noisy neighbours. They drum all night and throw their rubbish down the chain.
+> thrall: Has Rend troubled your people?
+> moira: Rend troubles everyone, Warchief. If you ever want him dealt with, I'd lend you a few hammers.
+> thrall: An orc who stole my title, and a dwarf who offers to help me keep it. Strange days.
+
+@ trigger=kill foe=warchief_rend_blackhand
+thrall: There is one Warchief of the Horde, Rend. It was never you.
+> moira: Noisiest neighbour I ever had.
+> thrall: He is quiet now.
+
+@ trigger=idle
+thrall: Your father believes you are a prisoner, Princess. I was a prisoner. You do not stand like one.
+> moira: Thank you. Would you write that down and send it to Ironforge? With a seal?
+> thrall: I do not think a letter from the Warchief of the Horde would help your case with King Magni.
+> moira: No. But I'd pay good gold to watch him read it.
+
+@ trigger=idle
+thrall: Your child will be born into two peoples who hate each other, Princess. I was raised among humans who owned me. It is not an easy thing.
+> moira: I know. That's why I'm not waiting for them to stop hating. I'm making one dwarf who belongs to both.
+> thrall: Then tell the child everything. Even the parts that make you angry.
+> moira: ...Especially those, I'd think. Thank you, Warchief.
+
+@ trigger=idle
+moira: Mind if I look at that hammer, Warchief? ...Good balance. Ugly as sin. Orcs don't polish anything, do they?
+> thrall: It was Orgrim Doomhammer's before it was mine. He did not polish it either.
+> moira: Then I won't mention the nick in the haft. Bring it to Shadowforge some day and we'll fix it properly.
+> thrall: Orgrim's spirit would never let me hear the end of it. But thank you, Princess.
+
+@ trigger=idle
+moira: The Dark Irons summoned a Firelord, Warchief. Your people drank a demon's blood. Do you ever stop paying for it?
+> thrall: Not in one lifetime. Grom paid the most of anyone, and still the debt is not settled.
+> moira: Then what's the use?
+> thrall: The use is that your child, and the children of my warriors, will owe a little less than we did.
+> moira: Hm. That's the most dwarvish thing I've ever heard an orc say.

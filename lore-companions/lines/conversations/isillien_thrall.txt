@@ -1,0 +1,39 @@
+# Thrall and Grand Inquisitor Isillien, in the Classic era. To Isillien the
+# Warchief is a beast that walked out of Durnholde and the reason Fordring
+# fell; Eitrigg sits at Thrall's side in Orgrimmar. Thrall is patient with
+# him, as he was patient with his gaolers.
+
+@ trigger=idle
+isillien: Tell me, orc. In Durnholde, did they ever question you properly?
+> thrall: Blackmoore's men beat me when I lost and when I won, if that is what you mean.
+> isillien: Crude. Pain is a tool, not a temper. Blackmoore never understood the difference.
+> thrall: And you do.
+> isillien: I keep very good notes.
+> thrall: The spirits keep better ones, Inquisitor. You will find that out.
+
+@ trigger=zone_enter where=hearthglen
+isillien: Hearthglen. My town. Keep your voice down, orc. The faithful shoot first here.
+> thrall: This was Tirion Fordring's land. Eitrigg has told me of it.
+> isillien: And of the night Fordring chose your kind over his own? I have the trial record. Every word.
+> thrall: Then you know an orc saved his life, and he returned the favour.
+> isillien: I know a lord threw away his keep and his son for a beast. I took the keep. The son I keep a closer eye on.
+> thrall: Be careful, Inquisitor. Fathers and sons find their way back to each other. I have seen it.
+
+@ trigger=idle
+thrall: The earth does not like you, Inquisitor. It goes still where you walk.
+> isillien: How fortunate that I do not require its approval.
+> thrall: It is not disapproval. It is caution. I have felt it do the same around warlocks.
+> isillien: The Light uses many tools, orc. Shadow is one of them. Your rocks may draw their own conclusions.
+
+@ trigger=zone_enter where=orgrimmar
+isillien: Your city, Warchief. Is Eitrigg at home? I should like to see him. Merely to see him.
+> thrall: Eitrigg is at my side, where he belongs. You will not go near him.
+> isillien: I wish only to understand what Fordring saw in him.
+> thrall: Honour, Inquisitor. You would not recognise it. That is why you will never understand.
+
+@ trigger=zone_enter where=durnholde
+thrall: Durnholde. My cell was in that keep.
+> isillien: Then you were in the right place, orc, and someone failed to keep you there.
+> thrall: Taretha Foxton opened the door. She paid for it with her life.
+> isillien: A human who helped a beast escape. I would have hanged her too.
+> thrall: Blackmoore did. Be glad, Inquisitor, that you were not the one I met on my way out.

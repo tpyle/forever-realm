@@ -1,0 +1,37 @@
+# Grand Inquisitor Isillien and Lady Sylvanas Windrunner, in the Classic
+# era. To him she is the queen of the Forsaken, a corpse with a crown in the
+# cellar of Lordaeron; to her he is a jailer of her people, and the servant
+# of a Grand Crusader she suspects, and enjoys not explaining.
+
+@ trigger=idle
+sylvanas: Your Grand Crusader, Inquisitor. Dathrohan. Do you ever wonder what he does when the doors are shut?
+> isillien: He prays, Banshee. He writes orders. He reads my reports.
+> sylvanas: Does he. My dreadlord Varimathras is very fond of the name. He laughs whenever it is spoken.
+> isillien: A demon's laughter is not evidence.
+> sylvanas: No. But you have just told me you noticed it. That is a beginning, Inquisitor.
+> isillien: ...You will not do my work for me, Banshee.
+
+@ trigger=zone_enter where=undercity
+isillien: The Undercity. I always wondered where the Crusade's missing prisoners went.
+> sylvanas: Some came here. They tell very interesting stories about your Hearthglen cells.
+> isillien: I hope they were accurate. I take pride in my work.
+> sylvanas: They were. My people remember everything, Inquisitor. Death is very good for the memory.
+
+@ trigger=idle
+isillien: Tell me, Banshee. When you close your eyes, what do you see?
+> sylvanas: The elfgates of Quel'Thalas, Inquisitor, and a prince with a runeblade riding through them. Every time.
+> isillien: The prince who purged Stratholme. The Crusade admired him, once, for that.
+> sylvanas: Then you admired the wrong half of him. The other half is sitting on a throne of ice, waiting for you.
+> isillien: Then we shall meet him in the north, you and I. I will ask the questions. You may watch.
+
+@ trigger=zone_enter where=tirisfal
+sylvanas: Tirisfal. My people wake in Deathknell, and your Crusade shoots them in their first hour.
+> isillien: It is a mercy. They should never have had a second one.
+> sylvanas: Mercy. I will tell them you said so, when they burn the next of your outposts.
+> isillien: Do. I like to be quoted precisely.
+
+@ trigger=idle
+isillien: Your apothecaries brew in Terenas's cellars, Banshee. A new plague, I am told. For the Scourge.
+> sylvanas: For my enemies, Inquisitor. The Scourge are first in a long line.
+> isillien: And where in that line is Hearthglen?
+> sylvanas: Further back than you fear. Closer than you hope.

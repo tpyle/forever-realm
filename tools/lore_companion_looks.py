@@ -45,6 +45,19 @@ NPC_SLOTS = {
 }
 
 
+# A companion with no lore display in this client (display 0) gets a look built by hand: ChrCustomizationOption ->
+# ChrCustomizationChoice of her own race's model, and real client items (drawn through their own ItemModifiedAppearance)
+# by equipment slot. Her weapons are in lore_companions.py.
+#   Liadrin: blood elf female (ChrModel 20). Ponytail (1781), deep red hair (1803, swatch #BA1C07), fel-green eyes (6587,
+#   #49FF38); the red-and-gold Judgement plate, bare-headed so the hair shows.
+HAND_BUILT = {
+    "liadrin": {
+        "options": {121: 1781, 122: 1803, 572: 6587},
+        "slots": {2: 16953, 4: 16958, 5: 16952, 6: 16954, 7: 16957, 8: 16951, 9: 16956},
+    },
+}
+
+
 def load(name):
     return db2read.read(DBC / f"{name}.db2", meta(name))[0]
 
@@ -92,6 +105,22 @@ def main():
     next_id = FIRST_ID
     for companion in COMPANIONS:
         cid, name, title, display = companion[0], companion[1], companion[3], companion[7]
+        if cid in HAND_BUILT:
+            own_model = race_model.get((companion[4], companion[6]))
+            look = HAND_BUILT[cid]
+            for option, choice in look["options"].items():
+                opt = option_db2.get(option)
+                ch = choice_db2.get(choice)
+                if not opt or opt[4] != own_model or not ch or ch[2] != option:
+                    sys.exit(f"{cid}: option {option} choice {choice} is not one of her race's model {own_model}")
+                look_rows.append((cid, "option", option, choice))
+            for equip_slot, item_id in look["slots"].items():
+                if item_id not in item_db2 or not any(v[1] == item_id for v in modified.values()):
+                    sys.exit(f"{cid}: item {item_id} has no appearance in the client files")
+                look_rows.append((cid, "slot", equip_slot, item_id))
+            print(f"{cid} ({title}): built by hand, outfit {len(look['slots'])} items, "
+                  f"{len(look['options'])} customization choices")
+            continue
         info = display_info.get(display)
         extra_id = info[7] if info else 0
         if not extra_id or extra_id not in extra:

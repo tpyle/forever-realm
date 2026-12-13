@@ -1,0 +1,44 @@
+# Lady Liadrin and Scarlet Commander Renault Mograine, in the Classic era:
+# two shields. Renault holds the Scarlet Monastery; his murder of his father
+# is secret, and he flinches from Stratholme and from the word "father".
+# Liadrin has no idea what he did, but she knows the posture of a guilty
+# man, and she is not ashamed of her own naaru. He calls her "elf".
+
+@ trigger=combat_start
+liadrin: Behind me, Mograine.
+> renault: Behind you? I hold the line. You get behind me.
+> liadrin: Then we both hold it. Try to keep up.
+
+@ trigger=idle
+liadrin: I will say it plainly, Mograine. My order chains a naaru and draws the Light from it. I am not ashamed of it.
+> renault: Why tell me?
+> liadrin: Because you carry something, and you are ashamed of it. I know the weight by how a man stands.
+> renault: You know nothing about how I stand, elf.
+> liadrin: Then stand straighter, Commander, and prove me wrong.
+
+@ trigger=idle
+renault: Paladins without a church. Without the Silver Hand. Who ordained your Blood Knights, elf?
+> liadrin: Need. Who ordained you, Commander?
+> renault: My father. ...The Crusade.
+> liadrin: Which one?
+> renault: The Crusade. Drop it.
+
+@ trigger=zone_enter where=scarlet_monastery
+renault: The Monastery. Keep your hands off your sword inside, elf. My men have orders about your kind.
+> liadrin: Your men had orders about my kind after Quel'Thalas fell. I know how they were carried out.
+> renault: The elves who came south were tainted. By the plague, or by worse.
+> liadrin: They were hungry, Mograine.
+> renault: Hunger is how it starts. You of all people should understand a purge.
+
+@ trigger=zone_enter where=stratholme
+liadrin: Stratholme. Arthas began here. Everything that came to my gates began in these streets.
+> renault: Do not speak to me of Stratholme.
+> liadrin: Why not? Your Crusade holds half of it.
+> renault: Because I said so. Walk.
+> liadrin: ...As you like, Commander. I know a grave when someone is standing on it.
+
+@ trigger=idle
+liadrin: Whitemane calls you back every time you fall, Mograine. I have watched her do it.
+> renault: The Light is not finished with me.
+> liadrin: Or she is not. Do you ever wonder which?
+> renault: I do not wonder, elf. I rise. Wondering is for those who stay down.

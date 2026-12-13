@@ -1,0 +1,67 @@
+# High General Brigitte Abbendis and Grand Inquisitor Isillien, in the
+# Classic era. Both of the Crusade's first days: he sat at the Southshore inn
+# with her father, Mograine, Doan and Dathrohan when the Crusade was born.
+# He rules Hearthglen's dungeons beside Highlord Taelan, whose softness he
+# watches; she holds Tyr's Hand. Rivals with a long, cold respect. He probes;
+# she reports and gives nothing away. Neither knows what Dathrohan is.
+
+@ trigger=zone_enter where=southshore,hillsbrad
+isillien: Southshore. The inn. Mograine's crystal on the table, and all of us pretending we were not afraid of it.
+> brigitte: My father told it differently. He said you tried to Smite it.
+> isillien: And it drank the Light like water. I remember the look on Doan's face.
+> brigitte: He said the look on yours was better. The only time anyone ever saw you surprised.
+> isillien: He exaggerated. But treasure it, Abbendis. It will not come again.
+
+@ trigger=zone_enter where=hearthglen
+brigitte: Hearthglen. You were on the walls the night my father fell, Isillien.
+> isillien: I was in the chapel, praying for the walls. Someone had to.
+> brigitte: He died by the gate. He asked whether we had held.
+> isillien: I remember him. He called you Brig in front of the whole chapter. You hated it.
+> brigitte: I did. I would give a great deal to hear it again.
+> isillien: Sentiment, Abbendis. Keep it out of your reports.
+
+@ trigger=zone_enter where=hearthglen
+isillien: Hearthglen. The Highlord will want to greet us. Taelan greets everyone.
+> brigitte: He is a fine officer. His men would follow him into fire.
+> isillien: That is precisely what troubles me. They follow him. Not the Crusade.
+> brigitte: You are speaking of a Highlord, Isillien.
+> isillien: I am speaking of Tirion Fordring's son. Blood tells, General. I am only listening for it.
+
+@ trigger=zone_enter where=tyrs_hand
+isillien: Tyr's Hand. Your walls are very fine, Abbendis. Your prisons are very empty.
+> brigitte: I hang the infected and I burn the dead. I do not keep guests.
+> isillien: A pity. One learns so much from guests.
+> brigitte: One learns more from a clean wall. Inspect it, if you like. You will find no rot.
+> isillien: I always find rot, General. It is a matter of knowing where to dig.
+
+@ trigger=idle
+isillien: You prayed for an hour last night, Abbendis. I listened. Nobody answered.
+> brigitte: You were spying on my prayers.
+> isillien: Listening to them. It is a professional habit. Does the Light often keep you waiting?
+> brigitte: The Light is not quiet. It is patient.
+> isillien: So am I. Remember that, the next time it says nothing.
+> brigitte: Enough, Isillien. One more word on it and I will forget you are on my side.
+
+@ trigger=idle
+brigitte: The Grand Crusader summoned you to Stratholme last month. You came back thinner.
+> isillien: Dathrohan asks a great deal of his servants. As he should.
+> brigitte: What did he ask of you?
+> isillien: To watch. Hearthglen, Tyr's Hand, the Monastery. Everyone. He was quite specific.
+> brigitte: He asked me to watch you.
+> isillien: Of course he did. That is how one builds a crusade that cannot rot, Abbendis. Everyone watching everyone.
+
+@ trigger=idle
+isillien: Tell me, Abbendis. If the Highlord at Hearthglen began to doubt, what would you do?
+> brigitte: Report it to the Grand Crusader. Through the proper channels.
+> isillien: And if the channels were slow?
+> brigitte: Then I would wait. I am a soldier, Inquisitor, not an assassin.
+> isillien: How restful that must be.
+
+@ trigger=combat_start ctype=undead
+brigitte: Scourge. Isillien, stay behind the line.
+> isillien: I am always behind the line, General. It is the best place to watch who flinches.
+> brigitte: Then watch the dead. They flinch at nothing.
+
+@ trigger=ally_down
+isillien: %other has fallen. A lapse of faith, perhaps.
+> brigitte: A lapse of armour. I will raise them. You will hold your tongue.

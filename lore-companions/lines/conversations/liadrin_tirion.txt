@@ -1,0 +1,49 @@
+# Lady Liadrin and Tirion Fordring, in the Classic era: two paladins who lost
+# the Light. Tirion's was stripped from him and came back when he needed it;
+# Liadrin's went silent and she took it back by force from a naaru. Tirion,
+# a hermit by Darrowmere Lake, is gentle with her and asks the questions she
+# will not ask herself.
+
+@ trigger=idle
+tirion: Did you know Uther took my Light away once, Lady Liadrin? In a ceremony, in front of everyone.
+> liadrin: I had heard. Mine left without a ceremony. One morning I prayed, and nothing answered.
+> tirion: Then here's the strange part. Not long after, I healed an orc with it. The Light I wasn't supposed to have.
+> liadrin: ...It came back to you? Without being asked?
+> tirion: I don't think Uther ever really took it. The Light stayed where it was and waited for me to need it.
+> liadrin: I did not wait, Fordring. I went and took it.
+> tirion: I know, my lady. I've heard. I'd wonder, if I were you, whether it was waiting for you too.
+
+@ trigger=idle
+tirion: They tell me your knights draw their Light from a naaru, my lady. A creature that's the Light itself, near enough.
+> liadrin: They tell you right.
+> tirion: Does it consent?
+> liadrin: It does not refuse.
+> tirion: That's not the same thing, and you know it.
+> liadrin: I know what my people needed, Fordring. Do not ask me the rest.
+
+@ trigger=idle
+liadrin: Why did they expel you from the Silver Hand?
+> tirion: An orc saved my life. When the Alliance took him, I spoke for him, and then I broke him out.
+> liadrin: You lost everything for a single orc.
+> tirion: I lost a title, some land, and a wife. I kept the part that mattered.
+> liadrin: Which part?
+> tirion: The part that lets me sleep, my lady. You'll know it when you find it.
+
+@ trigger=zone_enter where=naxxramas
+tirion: Alexandros Mograine is in there. Raised. He carried the Ashbringer, and the Scourge carry him.
+> liadrin: The Light's greatest champion, and it let him fall.
+> tirion: It didn't let him. A man did.
+> liadrin: Then the Light should have stopped the man.
+> tirion: That's not the Light's job, my lady. It's ours. Shield up.
+
+@ trigger=zone_enter where=eastern_plaguelands
+liadrin: My people's road home runs north of here, Fordring. The Scourge hold it.
+> tirion: I heard them go north, those years. The whole army of the dead, past the lake. I was too old and too disgraced to follow.
+> liadrin: It would not have mattered. Nothing stopped them.
+> tirion: No. But I'd have liked to stand in front of them anyway. That's the trouble with being a paladin, my lady. You'll find it's catching.
+
+@ trigger=combat_start ctype=undead
+liadrin: On me, Fordring. Stay behind my shield.
+> tirion: I've stood behind worse. And in front of worse. Go on, my lady.
+> liadrin: For Quel'Thalas!
+> tirion: And for Lordaeron. Somebody ought to say it.

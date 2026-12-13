@@ -1,0 +1,58 @@
+# Grand Inquisitor Isillien and Scarlet Commander Renault Mograine, in the
+# Classic era. Isillien brought Renault into the Crusade the week his father
+# died, at Dathrohan's word, and has kept a file on him ever since. He
+# suspects something about Stratholme; he never states it. Renault never
+# confesses.
+
+@ trigger=idle
+isillien: I arranged your induction, Mograine. Do you remember who asked me to?
+> renault: The Grand Crusader.
+> isillien: Dathrohan himself. A Grand Crusader taking an interest in a grieving son. I thought it a kindness at the time.
+> renault: It was.
+> isillien: Dathrohan is seldom kind, Commander. I have served him for years. I wonder what he saw in you, that week.
+> renault: A sword, Isillien. The same as he saw in you.
+
+@ trigger=idle
+isillien: Fairbanks rode with your father on his last day, did he not? He came back to the Monastery, and the Crusade found him a blasphemer.
+> renault: Fairbanks was a heretic. He wore Sally's title before her. That is all he was.
+> isillien: I was in Hearthglen that week. I should very much like to know what he said, before the Crusade stopped his mouth.
+> renault: Then go and ask him.
+> isillien: I am told he still mutters, in a sealed room of your own cathedral. I may do exactly that.
+
+@ trigger=idle
+renault: You keep a file on everyone, they say.
+> isillien: They are correct.
+> renault: And on me?
+> isillien: The thickest, after Fordring's. Yours has a blank page at Stratholme, Commander. I dislike blank pages.
+> renault: Then write "died bravely, betrayed by the dead". Everyone else does.
+> isillien: Everyone else is not the Inquisition.
+
+@ trigger=idle
+isillien: Your father rides for Kel'Thuzad now, they say. Highlord Mograine of Naxxramas, with his blade gone black.
+> renault: I know what they say.
+> isillien: Should we meet him, Commander, will you strike first? Or will you let him speak?
+> renault: The dead have nothing to say.
+> isillien: In my experience, Mograine, the dead say a very great deal. It is the living who prefer they did not.
+
+@ trigger=zone_enter where=scarlet_monastery
+isillien: Whitemane's cathedral. Tell me, Mograine, how many times has she raised you now?
+> renault: I do not count.
+> isillien: I do. It is my calling. A man the Light sends back so often must be very precious to it. Or very hard to judge.
+> renault: Or Sally simply refuses to let me go. Leave her out of your files.
+> isillien: Nobody is out of my files, Commander. Hers is thicker than yours.
+
+@ trigger=zone_enter where=hearthglen
+renault: Hearthglen. You still have Fordring's boy on the walls.
+> isillien: Highlord Taelan. A fine officer. He reminds me of you, Mograine, at the same age. So eager to put his father behind him.
+> renault: ...What does that mean?
+> isillien: Only what it says, Commander. I always mean only what I say. Others hear the rest.
+
+@ trigger=combat_start foe=highlord_mograine
+isillien: Your father, Mograine. Look at him. Does he know you?
+> renault: He knows nothing. Kill it!
+> isillien: He is looking at you, Commander. Only at you. How very interesting.
+
+@ trigger=kill ctype=undead
+renault: Down. Stay down.
+> isillien: They never do. I have stopped taking it personally.
+> renault: I have not.

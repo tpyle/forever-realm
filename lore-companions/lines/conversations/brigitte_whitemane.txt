@@ -1,0 +1,61 @@
+# High General Brigitte Abbendis and High Inquisitor Whitemane, in the Classic
+# era. Two of the Crusade's women in command: Abbendis holds Tyr's Hand in the
+# east, Whitemane the Scarlet Monastery in Tirisfal. They correspond; they do
+# not agree. Abbendis is the soldier, Whitemane the inquisitor. Both serve
+# Grand Crusader Dathrohan. Abbendis feels a coldness around him and will not
+# name it; Whitemane calls any such thought a symptom.
+
+@ trigger=idle
+brigitte: When you knelt before the Grand Crusader at Stratholme, Whitemane. Did you feel anything?
+> whitemane: Awe, Abbendis. As one should.
+> brigitte: I felt cold. The Light goes quiet around him. I have never said so.
+> whitemane: Then do not say so now. Doubt is the plague's first symptom.
+> brigitte: It is not doubt. It is a report.
+> whitemane: A report of nothing. File it accordingly.
+
+@ trigger=idle
+whitemane: Your father died in your arms at Hearthglen, they say.
+> brigitte: On the walls. I was still giving orders while he bled. He would have expected nothing less.
+> whitemane: And after?
+> brigitte: After, I built walls of my own. That is how I grieve, Whitemane. In stone.
+> whitemane: I grieve in fire. Neither of us is very good at it.
+
+@ trigger=zone_enter where=tyrs_hand
+whitemane: Tyr's Hand. So this is what you keep instead of a monastery.
+> brigitte: Walls on the sea. A harbour, an abbey, an army. Inspect it, if you like.
+> whitemane: The walls are adequate. The abbey is too quiet.
+> brigitte: ...You noticed that.
+> whitemane: A chapel should hum with the Light, Abbendis. Yours sounds like a room waiting for someone.
+> brigitte: It is a siege, Whitemane. Everyone is waiting for someone.
+
+@ trigger=zone_enter where=scarlet_monastery
+brigitte: The Monastery. Your novices drill like farmhands, Whitemane.
+> whitemane: My novices pray like saints. You may have their drill when you can teach them to do that.
+> brigitte: Prayer does not hold a door.
+> whitemane: Mograine holds the door. My novices hold Mograine up. Every part has its use.
+
+@ trigger=idle
+brigitte: Mograine follows you about like a hound, Whitemane.
+> whitemane: My champion goes where he is needed.
+> brigitte: He goes where you are. I used to think you kept him for the raising. Now I think he keeps you.
+> whitemane: Careful, Abbendis. That very nearly sounded kind.
+> brigitte: Report it to no one.
+
+@ trigger=idle
+whitemane: You heal the way you give orders, Abbendis. Quickly, and without asking.
+> brigitte: A wound does not wait for permission. Neither do I.
+> whitemane: I ask the Light first. Whether they deserve it.
+> brigitte: And while you ask, they bleed.
+> whitemane: Some of them should.
+
+@ trigger=idle
+brigitte: The Argent Dawn sent a rider to Tyr's Hand. They want to "coordinate".
+> whitemane: They took in a Forsaken last month. A walking corpse, at their altar.
+> brigitte: I sent the rider back with his horse and nothing else.
+> whitemane: You let him keep his horse? You are getting soft in the east, Abbendis.
+
+@ trigger=revived
+whitemane: Up, Abbendis. I would not leave a general on the floor. It sets a poor example.
+> brigitte: You did not say "Arise, my champion".
+> whitemane: You are not my champion. You are merely useful.
+> brigitte: I will take it.

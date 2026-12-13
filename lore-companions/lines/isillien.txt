@@ -1,0 +1,573 @@
+# Grand Inquisitor Isillien - shadow priest. Grand Inquisitor of the Scarlet
+# Crusade, one of the men who built it from the remnants of the Church in the
+# ruins of Lordaeron, and master of its questions at Hearthglen, in
+# Mardenholde Keep, the keep that once belonged to Tirion Fordring. Cold,
+# eloquent, cruel and very patient; he uses shadow as freely as the Light and
+# calls it the Inquisition's necessary work. He purges by fire and sees taint
+# everywhere: in the dead, in the sick, in the merciful, in the doubtful.
+#
+# Voice: chilling courtesy and a sermon's cadence. Soft, complete sentences,
+# no contractions; every remark sounds like a charge being read. "Purge" is
+# his favourite word, and files are his favourite things. He despises
+# nonhumans, but he serves whoever summoned him, and if they are Horde he
+# lets them hear the disdain under the manners.
+#
+# Classic era: a few years after the Third War. Highlord Taelan Fordring
+# commands Hearthglen's garrison; Isillien commands what happens inside its
+# walls, watches Taelan's softness and doubts with suspicion, and reports
+# them to Grand Crusader Saidan Dathrohan in Stratholme. Tirion, "the
+# traitor", lives as a hermit by Darrowmere Lake; Isillien knows where, and
+# waits. The In Dreams events have not happened: no line knows how Taelan
+# dies, though some brood over it. Dathrohan is secretly the dreadlord
+# Balnazzar; Isillien does not know, and feels at most a cold unease.
+# High General Brigitte Abbendis holds Tyr's Hand, a peer he respects;
+# Whitemane and Renault Mograine hold the Scarlet Monastery, and Isillien
+# brought Renault into the Crusade (he suspects something about the death
+# of Renault's father; he never says what). The Argent Dawn hold Light's
+# Hope, and he despises them. Kel'Thuzad's Naxxramas hangs over the
+# Plaguelands; Gandling's Scholomance sits in Caer Darrow; Arthas is the Lich
+# King, far in the north. Nothing later than that: no Northrend campaign, no
+# Onslaught, no Argent Crusade.
+
+@ trigger=summon
+Grand Inquisitor Isillien. You have called the Inquisition, %summoner. I hope your conscience is clean.
+I am here. I never refuse an opportunity to observe.
+Lead, then. I will be watching. I am always watching.
+You summoned me. How interesting. Tell me everything about yourself. I will find out anyway.
+Hearthglen can spare its Inquisitor for a time. Its prisoners will wait. They are very good at waiting.
+
+@ trigger=summon side=horde
+The Horde. I would put you all to the question, given time. Today, it seems, I am to put you to use instead.
+Orcs, and the walking dead, and I am expected to fight beside them. The Light sets its servants strange penances. Lead on, %summoner.
+
+@ trigger=summon where=hearthglen,western_plaguelands
+You summon me within sight of my own keep. Bold, or careless. We will find out which.
+
+@ trigger=summon where=scarlet_monastery,tirisfal
+You call me to Whitemane's doorstep. She will want to know why. So, I confess, do I.
+
+@ trigger=dismiss
+I return to Hearthglen. I will remember you, %summoner. That is not always a comfort.
+Enough. The Inquisition has other work.
+Farewell. Keep your thoughts pure. I can tell when they are not.
+Go with the Light. I will be there when it fails you.
+
+# Lordaeron: the Plaguelands.
+
+@ trigger=zone_enter where=hearthglen
+Mardenholde Keep. Fordring's, once. He gave it up for an orc. I keep it for the Light. Which of us is the better steward?
+Hearthglen. The heart of the Crusade, whatever Abbendis and Dathrohan pretend. Mind the gallows. They are seldom empty.
+Hearthglen. Highlord Taelan holds the walls, and I hold everything inside them. He has not yet noticed the difference.
+
+@ trigger=zone_enter where=western_plaguelands
+The Western Plaguelands. Every farm here was a suspect. Every farmer was a question. We asked them all.
+Home. Hearthglen on the hill, Andorhal rotting below it. I have always found the view instructive.
+
+@ trigger=zone_enter where=andorhal
+Andorhal. The granary that fed a kingdom its death. Every sack that left these gates was an accomplice. I would burn the fields again, and the ash after them.
+
+@ trigger=zone_enter where=caer_darrow
+Caer Darrow. The Barovs sold the Cult of the Damned their cellar for a little gold and a little longer life. I would have liked to question the Barovs. The Scourge got there first.
+
+@ trigger=zone_enter where=uthers_tomb
+Uther's tomb. A great paladin, who stripped Fordring of the Light and wept while he did it. Tears are where every weakness begins.
+
+@ trigger=zone_enter where=eastern_plaguelands
+Tyr's Hand holds for Abbendis. And somewhere by the lake, Fordring lives in a hut like a hermit. I know exactly where.
+The Eastern Plaguelands. The plague is thickest here, and so is the heresy. The Argent Dawn camp in the middle of it and call it hope.
+
+@ trigger=zone_enter where=lights_hope
+Light's Hope. The Argent Dawn. I keep a list of their members. It grows longer every year.
+A chapel that lets in dwarves, elves and, I am told, the walking dead. A house with no door is not a house, %summoner. It is a ruin with an altar.
+
+@ trigger=zone_enter where=tyrs_hand
+Tyr's Hand. Abbendis runs it like a fist: tight, hard and always closed. I approve. I visit, now and then, to be sure it stays closed.
+
+@ trigger=zone_enter where=stratholme
+Stratholme. The Grand Crusader's seat. I have often thought it would suit me better.
+Stratholme. The prince purged it in a night, and the Crusade has been finishing his work ever since. Half the city is ours. The other half is waiting for us.
+
+@ trigger=zone_enter where=naxxramas
+Kel'Thuzad's floating tomb. It hangs over the Plaguelands like a judgement nobody has read aloud. I intend to read it.
+
+@ trigger=zone_enter where=scholomance
+The Scholomance. Half of Lordaeron's necromancers learned their letters in that cellar. One does not reform a school like that. One burns it with the pupils inside.
+
+# Lordaeron: the rest.
+
+@ trigger=zone_enter where=scarlet_monastery
+The Monastery. Whitemane's little kingdom. She has a talent for interrogation. I taught her most of it.
+Herod in the armoury, Doan among his books, young Mograine in the cathedral. I put that boy in his armour myself. Let us see if he remembers his manners.
+
+@ trigger=zone_enter where=tirisfal
+Lordaeron's oldest glades, and the dead keep shops in them now. Brill sells ale to corpses. We will take it back, one door at a time.
+
+@ trigger=zone_enter where=brill
+Brill. A tavern full of the dead, drinking. I cannot imagine what they taste. I can imagine how they burn.
+
+@ trigger=zone_enter where=deathknell
+Deathknell. The Banshee drags our dead out of their own graves and tells them they are free. Some of them were buried by my hand. I buried them very carefully.
+
+@ trigger=zone_enter where=undercity,ruins_of_lordaeron
+Terenas's throne room sits empty overhead while the Banshee rules from the cellar. I find empty thrones very interesting.
+The capital. A prince came home to it and murdered his king, and the dead have kept the furniture ever since. Ten thousand questions, and every one of them already dead.
+
+@ trigger=zone_enter where=undercity side=horde
+I am walking into the Banshee's sewer as her guest. Note the hour, %summoner. Someone will one day ask me to account for it, and I should like to be precise.
+
+@ trigger=zone_enter where=silverpine
+The Banshee's sentries in the pines, and Arugal's wolves in the keep. Dalaran made monsters here and blamed the forest.
+
+@ trigger=zone_enter where=hillsbrad
+Hillsbrad. The men who would make the Crusade sat together in this county once, before any of us knew what we were for.
+
+@ trigger=zone_enter where=southshore
+Southshore. Fishermen, farmers and a militia that shoots at the Forsaken. Loyal people. I should still like to look in their cellars.
+
+@ trigger=zone_enter where=tarren_mill
+Tarren Mill, and the dead hold it. A village of Lordaeron, taken by its own corpses. I would purge it in an afternoon, given torches and a free hand.
+
+@ trigger=zone_enter where=durnholde
+Durnholde. Blackmoore kept the orcs in pens here, and one of them walked out and made himself a king. Lordaeron's greatest error was a lock that was not checked.
+
+@ trigger=zone_enter where=alterac
+Perenolde sold his kingdom to the orcs from these hills. Treason always picks a view.
+
+@ trigger=zone_enter where=dalaran
+The Kirin Tor let Kel'Thuzad study necromancy under their own roof. Now they hide under a dome. And they wonder why I keep files.
+
+@ trigger=zone_enter where=lordamere
+Lordamere Lake. Dalaran on one shore, the dead on the other. Water does not purge anything. It only carries it further.
+
+@ trigger=zone_enter where=arathi,stromgarde
+The first human kingdom, and ogres sleep in its towers now. Strength without faith never lasts.
+
+@ trigger=zone_enter where=hinterlands,aerie_peak
+Dwarves on gryphons and trolls in the hills. I never trust anyone who lives above everyone else. Present company excepted.
+
+# The Eastern Kingdoms.
+
+@ trigger=zone_enter where=dun_morogh
+The gnomes poisoned their own city, and the dwarves took them in anyway. Charity is so easily abused.
+
+@ trigger=zone_enter where=ironforge
+A king under a mountain, and his daughter gone off to the Dark Irons. Magni should have had her watched.
+
+@ trigger=zone_enter where=loch_modan
+One dam holding back a whole lake. A single crack and it all comes down. Faith works the same way.
+
+@ trigger=zone_enter where=wetlands,menethil
+Menethil Harbor. Half of Lordaeron fled south through here when the plague came. I wonder how many brought it with them.
+
+@ trigger=zone_enter where=badlands
+Scorched rock, dragons overhead, dwarves digging for ruins. Everything here is dead or looking for something buried.
+
+@ trigger=zone_enter where=searing_gorge
+Rivers of slag, and Dark Irons who worship a lord of fire. Their heresy, at least, is easy to see.
+
+@ trigger=zone_enter where=burning_steppes,blackrock_mountain
+Orcs, black dragons and Dark Irons, all sharing one mountain and plotting against each other. It reminds me of the Crusade's council.
+
+@ trigger=zone_enter where=elwynn,goldshire
+Green fields, and not one farmer here has watched a neighbour climb out of his grave. It shows.
+
+@ trigger=zone_enter where=northshire
+Northshire Abbey. The Church's house in the south. I learned my catechism from men trained here. They would not recognise what I have made of it. That is their failing.
+
+@ trigger=zone_enter where=stormwind
+Stormwind sent Lordaeron very little when it burned. It did find the stone for a cathedral. A lovely cathedral.
+A missing king, a boy on the throne, and a noblewoman at court nobody has thought to question. Stormwind is a very trusting city.
+
+@ trigger=zone_enter where=westfall
+Stormwind cheated its masons, and the masons became bandits. Every heresy starts with an unpaid debt.
+
+@ trigger=zone_enter where=redridge
+Orcs and gnolls at the border, and Stormwind sends adventurers instead of soldiers. Kingdoms fray at the edges first.
+
+@ trigger=zone_enter where=duskwood
+Endless night, and the dead walking out of the graveyard. Lordaeron in miniature. They have no idea what is coming.
+
+@ trigger=zone_enter where=deadwind,karazhan
+Medivh's tower. A guardian who let the orcs in. Every tower has a traitor at the top, if you climb far enough.
+
+@ trigger=zone_enter where=swamp_of_sorrows
+A troll temple lies drowned in this swamp, and its priests still pray to what is inside. Some heresies will not stay underwater.
+
+@ trigger=zone_enter where=blasted_lands,dark_portal
+The Dark Portal. Where the orcs came from. Every grave they filled in Lordaeron began on the far side of that arch.
+
+@ trigger=zone_enter where=stranglethorn,booty_bay
+Jungle, trolls and pirates, and Booty Bay sells to all of them. I would very much like to read its ledgers.
+
+# Kalimdor.
+
+@ trigger=zone_enter where=durotar
+Orc country, named for the warchief's father. Sentiment in a savage. I find that worth studying.
+
+@ trigger=zone_enter where=orgrimmar
+Somewhere in this city is the orc Fordring threw away his title for. Eitrigg. I should like to meet him. Briefly.
+
+@ trigger=zone_enter where=orgrimmar side=alliance
+A city of orcs, and we walk its streets by their leave. Keep your hands visible, %summoner. I am memorising faces. It passes the time.
+
+@ trigger=zone_enter where=barrens,crossroads
+So much open ground. Nowhere to hide out here, and still everyone looks as if they are trying.
+
+@ trigger=zone_enter where=ratchet
+Goblins selling to both sides from the same pier. They at least do not pretend to have a conscience. Refreshing.
+
+@ trigger=zone_enter where=mulgore
+Grass, cattle, and very large people who talk to the earth. Heathens, but tidy ones.
+
+@ trigger=zone_enter where=thunder_bluff
+They build on top of mesas so nothing can climb up to them. I understand the instinct. It never works.
+
+@ trigger=zone_enter where=dustwallow,theramore
+Proudmoore's daughter keeps her city among orcs, and her father lies dead not far from it. I note both.
+
+@ trigger=zone_enter where=teldrassil
+A tree the size of a mountain, planted for the elves' gods. I would ask whether the gods were consulted.
+
+@ trigger=zone_enter where=darnassus
+A city of priestesses and not a single inquisitor. I wonder how they know who is lying.
+
+@ trigger=zone_enter where=darkshore,auberdine
+Grey shore, ruined temples, bear-men going mad. The elves let their land rot quietly. In Lordaeron we burn what rots.
+
+@ trigger=zone_enter where=ashenvale,astranaar
+An orc killed a demigod in this forest, I am told, and the trees have not forgiven it. Good. Neither should they.
+
+@ trigger=zone_enter where=stonetalon
+Goblins felling a mountain one tree at a time. Greed is the most honest sin. It never pretends to be faith.
+
+@ trigger=zone_enter where=desolace
+Grey earth, and centaurs killing one another over it. The land has given up. The centaurs, I admit, are diligent.
+
+@ trigger=zone_enter where=feralas
+Rain and ruins. There was an elven city here once, and something in it is still awake. There always is.
+
+@ trigger=zone_enter where=thousand_needles
+Stone needles and salt. A fine place to see who is following us. I always assume someone is.
+
+@ trigger=zone_enter where=tanaris,gadgetzan
+Sand, goblins, and a town that hangs its law on a wall for everyone to read. Law in public, bribes in private. Gadgetzan has understood government.
+
+@ trigger=zone_enter where=caverns_of_time
+They say the dragons keep time itself down there. I should like to see the records. Every age has its unrepentant.
+
+@ trigger=zone_enter where=ungoro
+A crater full of beasts the world forgot. Nothing here has ever heard of the Light. I find that restful, briefly.
+
+@ trigger=zone_enter where=silithus,cenarion_hold
+Insects the size of horses, and a wall to keep worse ones in. Some heresies are older than people.
+
+@ trigger=zone_enter where=felwood
+The demons touched this forest and it rotted. Lordaeron's plague did the same. Corruption always looks like this from inside.
+
+@ trigger=zone_enter where=winterspring,everlook
+Snow, silence, and goblins selling furs. Even at the top of the world someone is profiting. Someone always is.
+
+@ trigger=zone_enter where=azshara
+Ruins named for a queen who opened her kingdom to demons. Her people still whisper her name. Nobody questioned her early enough.
+
+@ trigger=zone_enter where=moonglade
+Druids of every race at peace, by agreement. A truce is only a list of people waiting to break it.
+
+@ trigger=zone_enter where=hyjal
+Men, orcs and elves held this mountain together against a demon, they say, while Lordaeron buried its dead alone. I am not moved.
+
+# Dungeons and raids.
+
+@ trigger=zone_enter where=ragefire_chasm
+Demon-worshippers in the cellar of the Warchief's own city. I always knew the orcs had not changed. Now I shall have it in writing.
+
+@ trigger=zone_enter where=wailing_caverns
+A druid went to sleep down here to heal the land, and his dream went bad. His friends still try to wake him. I would simply question him. Asleep is no excuse.
+
+@ trigger=zone_enter where=deadmines
+VanCleef built half of Stormwind, then built a ship inside a mine. A craftsman. A pity about his loyalties.
+
+@ trigger=zone_enter where=shadowfang_keep
+Silverlaine's keep, and Arugal of Dalaran made himself its master. He called up beasts to fight the dead and became one. Dalaran never runs short of these.
+
+@ trigger=zone_enter where=blackfathom_deeps
+A temple to the elves' moon, drowned and full of cultists praying to something in the water. Their goddess keeps poor watch over her houses.
+
+@ trigger=zone_enter where=stockade
+A prison! At last, something I understand. Badly run, I see. They have let the inmates take the keys.
+
+@ trigger=zone_enter where=gnomeregan
+Thermaplugg advised his king to flood the city, then kept it for himself. Every throne needs one man watching the adviser. I volunteer.
+
+@ trigger=zone_enter where=razorfen_kraul
+Pig-men living in the thorns of a dead boar god. Heathens build with whatever their gods leave lying about.
+
+@ trigger=zone_enter where=razorfen_downs
+A lich in a pig-men's barrow, an ocean from Lordaeron. The plague does not care about seas. Neither, it seems, does anyone else.
+
+@ trigger=zone_enter where=scarlet_monastery
+Whitemane's halls. Should any brother inside raise his blade to us, %summoner, remember I can name his sins. I will do it while he bleeds.
+
+@ trigger=zone_enter where=uldaman
+Dwarves digging for proof they were carved, not born. Careful what you dig for. Some answers do not go back in the ground.
+
+@ trigger=zone_enter where=zulfarrak
+A pyramid, and prisoners on the steps waiting for the knife. Public. Sloppy. A confession should never have an audience.
+
+@ trigger=zone_enter where=maraudon
+The centaurs began here, they say, born of a demigod's son and a princess of living stone. That explains a great deal about the centaurs.
+
+@ trigger=zone_enter where=sunken_temple
+Hakkar's priests below, green dragons set to guard them, and some of the dragons gone mad in the dark. Even the wardens need watching.
+
+@ trigger=zone_enter where=blackrock_depths
+The Dark Iron emperor's halls, and Magni's daughter sits beside him on his throne. Kidnapped, Ironforge says. I have heard every excuse a heretic can make. That is the first one.
+
+@ trigger=zone_enter where=blackrock_spire
+Rend Blackhand's Dark Horde. An orc who refused his warchief's peace. I could almost respect him. Almost.
+
+@ trigger=zone_enter where=dire_maul
+Elves who keep a demon chained in their cellar and drink from it to keep their magic. The Kirin Tor would call it research.
+
+@ trigger=zone_enter where=scholomance
+Caer Darrow. The Barovs gave the Cult of the Damned their cellar for a school. Gandling teaches the dead their lessons. Let us end the term with a fire.
+
+@ trigger=zone_enter where=stratholme
+The Grand Crusader's Bastion is in this city. If we reach it, %summoner, let me speak first. Dathrohan has been... particular, of late. I should like to know why.
+The Scourge hold half these streets and we hold the rest. Rivendare sits in the ziggurats. Barthilas keeps the gate for him. Barthilas sold us Fordring once. Traitors keep changing masters.
+
+@ trigger=zone_enter where=molten_core
+Ragnaros's own halls. The Dark Irons called him up to win a war and have served him ever since. Never summon what you cannot question.
+
+@ trigger=zone_enter where=onyxias_lair
+A black dragon who, they whisper, sat at Stormwind's court wearing a noblewoman's face. Nobody questions nobility. That is the whole trick.
+
+@ trigger=zone_enter where=blackwing_lair
+Nefarian's laboratory. He breeds dragons from the blood of other dragons. Every heretic believes he is improving on creation.
+
+@ trigger=zone_enter where=zulgurub
+The Gurubashi priests have called their blood god into the world. And now they seem surprised that he is thirsty.
+
+@ trigger=zone_enter where=ruins_of_ahnqiraj,gates_of_ahnqiraj
+An insect empire under the sand, older than any kingdom of men, and the druids lead the war on it. Druids. I would have sent someone who enjoys the work.
+
+@ trigger=zone_enter where=ahnqiraj,temple_of_ahnqiraj
+Something beneath this temple whispers to the faithful. I have made a long career of ignoring every whisper I did not start myself.
+
+@ trigger=zone_enter where=naxxramas
+Kel'Thuzad's necropolis. The man who poisoned Lordaeron's bread, in a house of the dead above my own Plaguelands. I have waited years for this interview.
+
+@ trigger=zone_enter
+%zone. I wonder who here is hiding something. Everyone, I expect.
+%zone. Tell me about the people here. Who are the troublemakers?
+A new place. New faces. New questions.
+
+@ trigger=idle
+Everyone confesses, %summoner. Eventually. The only variable is the price.
+The Light is a lamp. The shadow is the hand that holds it steady. The Inquisition uses both. The Light does not complain.
+I built this Crusade beside Dathrohan and Abbendis. They lead armies. I lead souls. Mine is the harder work.
+Highlord Taelan is a fine young man. Devout. Diligent. He has his father's eyes. I watch them very closely.
+Every week I write to the Grand Crusader. Taelan drills the garrison well, I tell him. Taelan prays well. Taelan rides out toward the lake road more often than a Highlord should.
+Do you know what the most dangerous word in the world is? "Mercy." It sounds so harmless.
+Rest, if you must. I never sleep before I have finished thinking.
+Whitemane questions with fire. I question with silence. Hers is faster. Mine is more thorough.
+You have a guilty look, %summoner. No, do not explain. I prefer to work it out myself.
+The plague teaches us that anyone can be corrupt. The Inquisition teaches us that everyone is.
+Purge is not a cruel word. It is a physician's word. One cuts away the rot so that the body may live.
+I have burned granaries, villages and a choir loft. Every fire was a prayer. The Light has never once complained of the smoke.
+Fordring lives in a hut by Darrowmere and fishes. A traitor with a fishing rod. I have men who could walk there in a day. Not yet. Some questions are better asked in front of witnesses.
+Should the son ever choose the father, I will be the one to tell him what that choice costs. I have the words ready. I have had them ready for years.
+The Grand Crusader answers my reports before I have finished writing them. I tell myself it is devotion. I tell myself a great many things, lately.
+Renault Mograine came to us the week his father died, composed, dry-eyed, so very eager. I opened a file on him that day. I have never had cause to close it.
+Kel'Thuzad was a magister of Dalaran once. A respected man. I remember that whenever I meet someone respected.
+The Argent Dawn take anyone. Dwarves, elves, the dead, I am told. A brotherhood with no door is no brotherhood at all.
+I was a priest of the Church before the plague. I heard confessions through a screen. The plague taught me to take the screen away.
+The Lich King sits on a throne of ice, far in the north. One day the Crusade will march to it. I intend to ask the first question.
+You fight well, %summoner. Who taught you? Where? Who else did they teach? I ask for no particular reason.
+Andorhal's grain went into every pantry in Lordaeron. Every household was an accomplice. I have simply been thorough about it.
+
+@ trigger=idle where=hearthglen,western_plaguelands
+Hearthglen's bells. Taelan will be at prayer now, or so he tells his chaplain. I have his chaplain's reports as well.
+
+@ trigger=idle where=eastern_plaguelands,lights_hope,naxxramas
+Look up, %summoner. That necropolis hangs over the Argent Dawn's chapel, and they hold prayer meetings beneath it. Faith, or blindness. The two are very hard to tell apart.
+
+@ trigger=idle side=horde
+I am walking with the Horde. I will note it in my own file. Someone should.
+Your kind fight competently, I grant you. So do wolves. Nobody asks a wolf what it believes.
+
+@ trigger=idle side=alliance
+The Alliance let Lordaeron burn and called it prudence. I serve you today, %summoner, because the Light asks it. Do not confuse that with forgiveness.
+
+@ trigger=idle with=jaina
+Lady Proudmoore. A daughter who turned on her own father for orcs. I know another child who might be tempted to choose a father over his faith. I watch him too.
+> jaina: You mean Taelan Fordring. Leave him be, Inquisitor. Choosing mercy isn't a crime.
+
+@ trigger=idle with=sylvanas
+Banshee. I wonder what you would confess, under the right circumstances.
+> sylvanas: Under the right circumstances, Inquisitor, you would confess first. I have done this far longer than you.
+
+@ trigger=idle with=moira
+A Bronzebeard who married a Dark Iron. The Inquisition would have questions.
+> moira: The Inquisition can put them in writing and send them to Shadowforge City. My husband's guards keep a very hot fire.
+
+@ trigger=idle with=tyrande
+Moon priestess. Your goddess is silent. Mine speaks through me.
+> tyrande: Through you, Inquisitor? Then she must say very cruel things, and very quietly.
+
+@ trigger=idle with=thrall
+Orc. Fordring lost everything for one of you. I have always wondered what was worth it.
+> thrall: Eitrigg was worth it, Inquisitor. He tells me Fordring thought so too. I suspect you will never understand why.
+
+@ trigger=idle with=whitemane
+High Inquisitor. Your methods at the Monastery are getting soft.
+> whitemane: My methods produce converts, Grand Inquisitor. Yours produce corpses. One of us is building a Crusade.
+
+@ trigger=idle with=tirion
+Fordring. You are holding that hammer very tightly.
+> tirion: I'm holding it so I don't do something I'll regret, Isillien. Walk on. Please. Just walk on.
+
+@ trigger=idle with=tirion
+Your son asked me once what his father was like. I told him the truth, Fordring. That you were dead.
+> tirion: ...You'll not say his name to me. Not today. Not ever.
+
+@ trigger=idle with=brigitte
+Abbendis. Tyr's Hand holds, I hear. You run a tidy city. I have so few complaints in your file.
+> brigitte: Few? Name them, Isillien, to my face and with evidence. Otherwise keep your files in Hearthglen.
+
+@ trigger=idle with=renault
+Commander Mograine. I have reopened the file on your father's death.
+> renault: Close it, Isillien. Close it, or I will close it for you.
+
+@ trigger=quest_accept
+"%quest". Very well. Let us see who is lying.
+A task. I will observe.
+"%quest". Lead on. I will take notes.
+Someone wants something done. They always do.
+"%quest". If there is a heretic at the end of it, leave him to me.
+
+@ trigger=quest_complete
+Done. Everyone's secrets kept, for now.
+Satisfactory.
+It is finished. I will add it to your file.
+Well done. The Inquisition is pleased. Briefly.
+
+@ trigger=combat_start rank=normal
+Confess!
+You will be purified.
+The Light demands your death.
+Kneel.
+Purge them.
+
+@ trigger=combat_start rank=notable
+%target. Let us see what you are hiding.
+Stand aside. This one will answer to me.
+Strong. Strong ones break the loudest.
+
+@ trigger=combat_start ctype=undead
+The dead. You have no secrets left. That makes you very boring.
+Scourge. Back to the dark, and then to the fire.
+
+@ trigger=combat_start ctype=demon
+Demon. I have so many questions for you.
+
+@ trigger=combat_start ctype=humanoid where=scarlet_monastery,hearthglen,tyrs_hand
+Brother, you have been found wanting. Do not take it personally. I take nothing personally.
+
+@ trigger=combat_start foe=highlord_taelan_fordring
+Taelan. So the father's blood has told at last. I always said it would. I said it every week.
+
+@ trigger=combat_start foe=tirion_fordring
+Fordring. Out of your hut at last. I have waited years to hear your confession.
+
+@ trigger=combat_start foe=grand_crusader_dathrohan
+The Grand Crusader? %summoner, you will answer for this. ...Unless. No. Let the Light judge between us, then.
+
+@ trigger=combat_start foe=balnazzar
+A dreadlord, where Dathrohan stood. How long? How many of my reports did you read, demon, and smile?
+
+@ trigger=combat_start foe=high_inquisitor_whitemane
+Sally. I taught you everything you know. Not, it seems, everything I know.
+
+@ trigger=combat_start foe=scarlet_commander_mograine
+Mograine. I put you in that armour. I can take you out of it.
+
+@ trigger=combat_start foe=high_general_abbendis
+Abbendis. Tyr's Hand will need a new general. I have a short list.
+
+@ trigger=combat_start foe=high_inquisitor_fairbanks
+Fairbanks. Still muttering about Stratholme? Let us make it a full confession.
+
+@ trigger=combat_start foe=interrogator_vishas
+Vishas. My pupil. You never did learn patience.
+
+@ trigger=combat_start foe=magistrate_barthilas
+Barthilas. You sold us Fordring's secret and then sold yourself to the Scourge. A man of commerce to the end.
+
+@ trigger=combat_start foe=baron_rivendare
+Rivendare. You traded Lordaeron for a title in the plague-lord's court. Let us see what it is worth today.
+
+@ trigger=combat_start foe=kel'thuzad
+Kel'Thuzad. Magister. You poisoned a kingdom's bread. I have kept your file open for a very long time.
+
+@ trigger=combat_start foe=darkmaster_gandling
+Headmaster. I have come to inspect your school.
+
+@ trigger=combat_start foe=eitrigg
+Eitrigg. Fordring's whole ruin, in one green hide. I have wanted to meet you for years.
+
+@ trigger=combat_start foe=emperor_dagran_thaurissan
+Thaurissan. A fire-worshipper who steals princesses. Two charges. One sentence.
+
+@ trigger=combat_start foe=lady_katrana_prestor,onyxia
+Lady Prestor. I always wondered who vetted you.
+
+@ trigger=kill rank=normal
+Confessed.
+Purified.
+The Light has judged.
+
+@ trigger=kill rank=notable
+%target is dead. A full confession.
+It is done. I will remember the details.
+Another file closed.
+
+@ trigger=kill ctype=undead
+Silence suits you.
+Burn it. Then burn what is left.
+
+@ trigger=kill ctype=humanoid where=scarlet_monastery,hearthglen,tyrs_hand
+His sins died with him. I had them written down already.
+
+@ trigger=kill foe=balnazzar
+I sent my reports to that. Every week, for years. Someone will answer for it. I am beginning to fear it will be me.
+
+@ trigger=kill foe=kel'thuzad
+The magister is dead. Lordaeron's bread is avenged. I find the moment smaller than I had imagined.
+
+@ trigger=kill foe=magistrate_barthilas
+Barthilas. Purchased twice, paid for once.
+
+@ trigger=kill foe=eitrigg
+There, Fordring. That is what your keep was worth.
+
+@ trigger=death
+Dathrohan... will hear of this...
+The Light... does not reward...
+I was... right...
+
+@ trigger=revived
+Back. Interesting. I will want to know how that was done.
+I live. Someone will answer for that.
+The Light preserves its servants. As it should.
+
+@ trigger=ally_down
+%other is down. Someone cover them.
+Up, %other. I am not finished with you.
+%other falls. Someone will answer for that.
+
+@ trigger=grow_stronger
+My reach grows longer. Good.
+The shadows deepen. The Light grows brighter. Both answer me.
+Stronger. More questions I can ask.
+I feel it. Power. It always comes to those who are certain.

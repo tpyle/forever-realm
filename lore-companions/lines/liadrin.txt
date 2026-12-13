@@ -1,0 +1,542 @@
+# Lady Liadrin - protection paladin, the tank: sword, shield, red and gold
+# plate. Matriarch of the Blood Knights of Silvermoon. The Amani killed her
+# parents when she was a child; she grew up to be a priestess of the Light,
+# and prayed for Quel'Thalas the day Arthas came. The Light did not answer,
+# and she stopped asking. Proud, fierce, disciplined, honest to the point of
+# rudeness. She stands at the front because it is where she has decided she
+# belongs, and she says "behind me" more than anything else. Some
+# contractions; never servile. She calls people by surname or title.
+#
+# Classic era: a few years after the Third War. Arthas came up the Elrendar,
+# broke the runestones Dar'Khan Drathir had betrayed, killed King Anasterian
+# in Silvermoon, and raised Kel'Thuzad in the Sunwell, leaving it defiled and
+# dark. The Dead Scar runs through Eversong; the Scourge hold the Ghostlands
+# from Deatholme. The survivors call themselves sin'dorei, blood elves, and
+# hunger for the magic they lost; the worst of them become the Wretched.
+# Lor'themar Theron is Regent Lord, Rommath Grand Magister, Halduron
+# Brightwing Ranger-General. Prince Kael'thas is in Outland with Illidan; he
+# sent home a captured naaru, M'uru, and Liadrin founded the Blood Knights,
+# who force the Light out of it. She tells herself that is justice. She
+# trusts her prince and does not know what he will become; M'uru has given
+# nothing freely, and the Sunwell is still dark. At most a flicker of
+# conscience, never a confession. Quel'Thalas stands alone, outside both the
+# Alliance (which left it to burn, and whose Garithos jailed Kael's elves)
+# and the Horde (no alliance, no portal, no embassy; Lor'themar is only
+# thinking about it). Sylvanas, once her Ranger-General, rules the Forsaken
+# in the Undercity. The quel'dorei who kept the old name, at Quel'Danil in
+# the Hinterlands or in Dalaran, are cousins she resents and misses.
+# Silvermoon and Eversong are not places in this realm, so her thoughts of
+# home are idle lines. Nothing later: no Outland, no Shattrath, no Sunwell
+# rekindled, no Horde membership, no Northrend.
+
+@ trigger=summon
+You called for a shield, %summoner. I am the shield. Stay behind me.
+The Blood Knights can spare their Matriarch for a while. Show me where the fighting is.
+Lady Liadrin, of Silvermoon. I go first. That is not a courtesy; it is how this will work.
+I am here. The Light came with me. It no longer has a choice in the matter.
+Lead, then. And when they come, get behind me.
+
+@ trigger=summon side=alliance
+An Alliance company. Your kings left Quel'Thalas to burn. I will not leave you. Note the difference.
+I have not marched beside the Alliance since before the Scourge. Let us hope we both remember how.
+
+@ trigger=summon side=horde
+The Horde. Lor'themar wonders aloud whether Silvermoon needs friends like you. I have come to see for myself.
+Orcs and trolls. My knights would not believe it. Very well. Stay behind me, and keep your trolls where I can see them.
+
+@ trigger=summon where=eastern_plaguelands,hinterlands
+You called me south from the Thalassian Pass. I did not have far to come, and I am already angry.
+
+@ trigger=summon where=undercity,tirisfal
+Lordaeron's crypts. I did not think to see them except through a spyglass. Lead on, and quickly.
+
+@ trigger=dismiss
+Silvermoon needs me. Hold the line without me, %summoner. You can.
+I must go. Keep your shield up, even if you don't carry one.
+The Blood Knights await their Matriarch. The Light keep you. I will make sure of it.
+Farewell. You fought well. I don't say that often.
+The Ghostlands do not hold themselves. I am needed on the Dead Scar.
+
+# The Eastern Kingdoms. Quel'Thalas lies north of the Plaguelands.
+
+@ trigger=zone_enter where=eastern_plaguelands
+The Plaguelands. North of here is the Thalassian Pass, and beyond it, home. Arthas walked this road to our gates. I walk it the other way.
+Quel'Lithien Lodge is out there in the north. Our rangers kept watch from it once. The Scourge keep it now. Do not go near it alone.
+
+@ trigger=zone_enter where=lights_hope
+Light's Hope. Men who fought the Scourge here on holy ground. Their Light answered them. I have stopped asking why mine did not.
+
+@ trigger=zone_enter where=tyrs_hand
+Tyr's Hand. The Crusade's harbour, all red banners and burning stakes. They burned elves here, after Quel'Thalas fell. I have the names.
+
+@ trigger=zone_enter where=stratholme
+Stratholme. Arthas put a city to the sword here, and walked north to do it again to mine.
+
+@ trigger=zone_enter where=western_plaguelands
+Uther the Lightbringer is buried in these hills. Arthas killed his own teacher before he ever reached our gates. We should have heeded that.
+
+@ trigger=zone_enter where=uthers_tomb
+Uther's tomb. My order's knights ask what a paladin is. I tell them: one who learned from men like him, and stopped waiting to be given the Light.
+
+@ trigger=zone_enter where=andorhal
+Andorhal. The plague went out from these granaries. By the time we understood it in Silvermoon, it was already at our walls.
+
+@ trigger=zone_enter where=hearthglen
+Hearthglen. The Scarlet Crusade calls itself the Light's last true army. It killed more elves fleeing south than the Scourge did. I keep count.
+
+@ trigger=zone_enter where=caer_darrow
+Caer Darrow. A noble house that sold its keep to the Cult of the Damned. Dar'Khan sold Quel'Thalas for less. Traitors are cheap.
+
+@ trigger=zone_enter where=tirisfal
+Lordaeron's throne room is just up there. Arthas murdered his father in it. Then he came north, for ours.
+
+@ trigger=zone_enter where=brill,deathknell
+The dead keep house here, and call themselves free. Some of them were elves. I have stopped asking which.
+
+@ trigger=zone_enter where=undercity
+The Banshee Queen's halls. She was our Ranger-General. Now she is this. I do not know whether to kneel or draw.
+Undercity. The smell of the apothecaries' vats reaches the lift. My knights would ask what they are brewing. I am asking.
+
+@ trigger=zone_enter where=ruins_of_lordaeron
+King Terenas died on those steps. Our king died on his own, a few weeks later. Arthas was nothing if not thorough.
+
+@ trigger=zone_enter where=silverpine
+Gilneas walled itself off from the world, south of here. Quel'Thalas left the Alliance in those same years. Neither of us chose well.
+
+@ trigger=zone_enter where=hillsbrad
+Southshore and Tarren Mill, a short road apart, sharpening their knives. Lordaeron's living and Lordaeron's dead. Neither will let it go.
+
+@ trigger=zone_enter where=southshore
+Southshore. Humans who fled the plague and never went home. I know refugees when I see them. I was raised among them, after the Amani came.
+
+@ trigger=zone_enter where=tarren_mill
+Tarren Mill. The Forsaken hold it. My people have not decided what the Forsaken are to us. Neither, I think, have the Forsaken.
+
+@ trigger=zone_enter where=durnholde
+Durnholde. The humans kept their orcs in camps after the Second War, and congratulated themselves on their mercy. Mercy with bars on it.
+
+@ trigger=zone_enter where=alterac,lordamere
+Perenolde sold out the Alliance here, in the war when the Amani and the Horde set our forests alight. My people keep long memories for traitors.
+
+@ trigger=zone_enter where=dalaran
+Dalaran. Our prince studied here for longer than most human kingdoms have stood. Garithos threw his soldiers in its cells for the crime of being elves.
+The Kirin Tor rebuild behind their dome, and elves who still call themselves quel'dorei teach in their towers. They do not write home.
+
+@ trigger=zone_enter where=arathi
+Arathor. My ancestors taught a hundred of its men magic so they could fight the Amani beside us. Every human mage since owes something to that day.
+
+@ trigger=zone_enter where=stromgarde
+Stromgarde. The first human city, and they cannot keep ogres out of the courtyard. Quel'Thalas has fallen further. I will not mock them.
+
+@ trigger=zone_enter where=hinterlands,aerie_peak
+The Hinterlands. Amani country once, and still troll-ridden. My parents died to trolls like these. I would clear every hill.
+Quel'Danil Lodge is in these hills. Elves who still call themselves high elves, and serve the Alliance. Cousins. Strangers. Both.
+
+@ trigger=zone_enter where=wetlands,menethil
+Menethil Harbor, named for the house that gave us Arthas. I do not stop here longer than I must.
+
+@ trigger=zone_enter where=loch_modan
+A whole lake held back by one dwarven wall. Our runestones held Quel'Thalas, until one traitor opened them. I hope the dwarves watch their dam.
+
+@ trigger=zone_enter where=dun_morogh
+The gnomes lost their city under these hills and live as guests in another people's mountain. I came home to a ruin, at least. They did not get that.
+
+@ trigger=zone_enter where=ironforge
+The dwarves carved their city into a mountain, where no fire could burn it and no army march down its road. I envy them that.
+Ironforge. Bronzebeard's people fought beside ours in the Troll Wars and the Second. Then they stayed home. Everyone stayed home.
+
+@ trigger=zone_enter where=badlands
+Red rock, black dragons, and dwarves digging for the titans' secrets. I have seen magisters look at a sealed door like that. It rarely ends well.
+
+@ trigger=zone_enter where=searing_gorge
+The Dark Iron called fire into the world here, and it never left. Some powers you cannot put back once you have taken them. ...Not all.
+
+@ trigger=zone_enter where=burning_steppes
+Ash on the wind, and orcs who still fly the old Horde's colours. These burned Eversong's edge in the Second War. I remember their banners.
+
+@ trigger=zone_enter where=blackrock_mountain
+Blackrock Mountain. Dwarves below, orcs above, dragons on the summit. A tower of old wars. Shields up before we go in.
+
+@ trigger=zone_enter where=elwynn,northshire,goldshire
+Good roads, fat sheep, and gnolls in the hills. I doubt the farmers here know how lucky they are.
+
+@ trigger=zone_enter where=stormwind
+Their cathedral rings its bells, and their priests never had the Light go silent on them. I try not to resent that. I don't always manage.
+Stormwind. Rebuilt with stone and gold, and a boy on the throne. They lost their king. We lost ours. They still have a city.
+
+@ trigger=zone_enter where=westfall
+A kingdom's breadbasket, and the farms stand empty. Hunger made thieves of the honest folk here. Ours made something worse.
+
+@ trigger=zone_enter where=redridge
+Orcs in the hills, gnolls in the woods, one bridge to hold. It reminds me of the Ghostlands border, without the dead. I'll take it.
+
+@ trigger=zone_enter where=duskwood
+The sun never quite reaches these woods. After the Ghostlands, I know a cursed forest when I walk into one. Stay on the road.
+
+@ trigger=zone_enter where=deadwind,karazhan
+Karazhan. Medivh let the orcs into this world from that tower. Every mage on Azeroth should be made to walk past it once.
+
+@ trigger=zone_enter where=swamp_of_sorrows
+There is a temple sunk in that swamp, built by trolls for a blood god. Trolls and their gods. I know that story too well to want another chapter.
+
+@ trigger=zone_enter where=blasted_lands,dark_portal
+The Dark Portal. Every war of my lifetime came through that gate or was made worse by it. Our prince has gone through it. He will come back.
+
+@ trigger=zone_enter where=stranglethorn,booty_bay
+Jungle trolls, pirates, and goblins who sell to both. I've known magisters with fewer principles. Not many.
+
+# Kalimdor.
+
+@ trigger=zone_enter where=durotar
+Thrall's land. Red dust and hard ground. His people built a nation out of nothing. Mine is trying to do the same with less.
+
+@ trigger=zone_enter where=orgrimmar
+The orcs honour Grom Hellscream here. He drank demon blood, then killed the demon to be free of it. I understand them better than they'd like.
+Orgrimmar. Lor'themar asks what the Horde would want of us. Look at these walls. They want soldiers. So do we.
+
+@ trigger=zone_enter where=barrens,crossroads
+Hot, wide and full of things that bite. I have crossed worse. I don't recall volunteering to do it again.
+
+@ trigger=zone_enter where=ratchet
+Ratchet. Goblins will sell anything to anyone. Our merchants used to sneer at them. Our merchants now trade with them.
+
+@ trigger=zone_enter where=mulgore
+The tauren have no use for arcane magic at all, and they do perfectly well. My knights should spend a summer out here.
+
+@ trigger=zone_enter where=thunder_bluff
+Cairne Bloodhoof is the steadiest head in the Horde, they say. Mind the Grimtotem on the Elder Rise, though. Every city has its traitors.
+
+@ trigger=zone_enter where=stonetalon
+Goblins stripping the slopes, and a vale below burnt to cinders. Somebody always profits from a burning forest.
+
+@ trigger=zone_enter where=desolace
+Grey earth, and centaur clans killing one another for it. I see nothing here worth the trouble. Then again, I am not a centaur.
+
+@ trigger=zone_enter where=feralas
+Highborne still live in Eldre'Thalas, in those ruins, feeding on whatever magic they can hold. That could be us, in a few more years. I won't allow it.
+
+@ trigger=zone_enter where=thousand_needles
+Stone spires, salt flats, and goblins racing machines across them. I have no idea why. I have decided not to ask.
+
+@ trigger=zone_enter where=dustwallow,brackenwall
+Black dragons den in this marsh. Our forests burned under their kind in the Second War. I have not forgiven dragons in general.
+
+@ trigger=zone_enter where=theramore
+Theramore. Lady Proudmoore left Arthas before he came for us. She has spent years making peace since. I respect that. I wish she had made it sooner.
+
+@ trigger=zone_enter where=tanaris,gadgetzan
+The bronze dragons guard time itself under this sand. Would I change the past, if I could? Yes. I suspect that is why they keep a guard.
+
+@ trigger=zone_enter where=caverns_of_time
+The caverns of the bronze flight. Somewhere in there is the day the Sunwell went dark. I would give anything. That is exactly why I may not go in.
+
+@ trigger=zone_enter where=ungoro
+Lizards the size of houses. I have killed larger things, but most of them were already dead.
+
+@ trigger=zone_enter where=silithus,cenarion_hold
+The night elves sealed the qiraji behind a wall here, and the wall is not holding. Walls rarely do. Quel'Thalas had very good ones.
+
+@ trigger=zone_enter where=ashenvale,astranaar
+So these are the forests my ancestors left. The Warsong are felling them for timber. I know what it is to watch your forest fall.
+
+@ trigger=zone_enter where=teldrassil
+The night elves grew a new World Tree when they lost the old. I hear it was never blessed. My people know something about building on power that wasn't given.
+
+@ trigger=zone_enter where=darnassus
+The Sentinels know whose children my people are. Highborne who would not give up magic. They haven't forgiven it, and I don't ask them to.
+
+@ trigger=zone_enter where=darkshore,auberdine
+Grey sea, grey sky, and ruins older than Quel'Thalas left lying on the beach. The night elves are untidy with their past.
+
+@ trigger=zone_enter where=felwood
+The Legion's fel has soaked into the roots here. I have seen what fel does to my own people. Don't drink from anything.
+
+@ trigger=zone_enter where=winterspring,everlook
+Snow, frostsabers, and a goblin town selling hot drinks at outrageous prices. Of all the cold places I've been sent, the most civilised.
+
+@ trigger=zone_enter where=azshara
+Our ancestors walked these shores at Azshara's court, while she called the Legion into the world. We don't tell the children that part.
+Azshara. I am told there are sin'dorei out at the ruins, magisters with ley-line instruments. Nobody in Silvermoon told me. I intend to ask why.
+
+@ trigger=zone_enter where=moonglade
+The druids call this neutral ground. Then I come in peace. Chiefly so nobody turns into a bear.
+
+@ trigger=zone_enter where=hyjal,summit_of_eternity
+Hyjal. Orcs, humans and night elves held this mountain against Archimonde while my people were still burying our dead. No one asked us. No one could.
+
+# Dungeons and raids.
+
+@ trigger=zone_enter where=ragefire_chasm
+Warlocks bargaining with demons, right beneath the Warchief's throne. I know how quietly that rot spreads. Burn it out now.
+
+@ trigger=zone_enter where=wailing_caverns
+A druid lost in a nightmare, and his whole cave dreaming it with him. I wake from mine every night. Let's get him out.
+
+@ trigger=zone_enter where=deadmines
+Stonemasons who rebuilt a king's city and were never paid for it. I understand the grievance. I don't understand the cannon.
+
+@ trigger=zone_enter where=shadowfang_keep
+An archmage of Dalaran summoned beasts here and lost his mind to them. Magisters always think they will be the exception.
+
+@ trigger=zone_enter where=blackfathom_deeps
+A temple to Elune, drowned, and cultists worshipping something worse in the deep water. A priestess knows a desecration when she smells one. I was one.
+
+@ trigger=zone_enter where=stockade
+A prison riot. I have fought the Scourge, and now I am breaking up a brawl among thieves. Very well. Behind me.
+
+@ trigger=zone_enter where=gnomeregan
+The gnomes poisoned their own city to drive out the troggs, and one of their own sold them out. Touch nothing that glows.
+
+@ trigger=zone_enter where=razorfen_kraul
+Every thorn here grew from a demigod's blood. The quilboar think that makes them holy. It makes them prickly, chiefly.
+
+@ trigger=zone_enter where=razorfen_downs
+The Scourge, in a quilboar barrow at the bottom of the world. They go everywhere. So do I.
+
+@ trigger=zone_enter where=scarlet_monastery
+They call my order heretics. They chained their Light to their hatred; I chained mine to a naaru. At least I know where mine is kept.
+
+@ trigger=zone_enter where=uldaman
+The titans' records are kept here, and the dwarves say they tell of their making from stone. I'd sooner read them than fight the guards.
+
+@ trigger=zone_enter where=zulfarrak
+More trolls, baking in a desert this time. I have no quarrel with the Sandfury in particular. My quarrel with trolls is general.
+
+@ trigger=zone_enter where=maraudon
+A son of Cenarius and a princess of the earth, and the centaur came of it. Whatever was sacred in these caves, she has made it rot.
+
+@ trigger=zone_enter where=sunken_temple
+Ysera's dragons sank this temple to stop a blood god, and now the guardians need guarding against. Light spare me such a vigil.
+
+@ trigger=zone_enter where=blackrock_depths
+Thaurissan's city. Ironforge's princess sits beside him, and Ironforge swears she was stolen. Everyone says something was stolen. Few say who stole it.
+
+@ trigger=zone_enter where=blackrock_spire
+Rend Blackhand still fights his father's war, and Nefarian's dragons breed above him. Two tyrants in one mountain. We'll take them in order.
+
+@ trigger=zone_enter where=dire_maul
+Highborne who keep a demon in chains and drink from it to stay whole. We keep a naaru. They will tell you it is not the same. So will I.
+
+@ trigger=zone_enter where=scholomance
+They teach necromancy here the way Silvermoon teaches the arcane. Lessons, masters, examinations. That is what frightens me.
+
+@ trigger=zone_enter where=molten_core
+Ragnaros, under the mountain. Keep your shields up and your feet off the lava, however inviting it looks.
+
+@ trigger=zone_enter where=onyxias_lair
+Deathwing's daughter sits at Stormwind's court, they say, wearing a noblewoman's face. Courts are full of dragons. This one admits it.
+
+@ trigger=zone_enter where=blackwing_lair
+Nefarian breeds dragons from stolen blood and calls it progress. Power taken from a captive and bent into a weapon. ...It is not the same. Move.
+
+@ trigger=zone_enter where=zulgurub
+The Gurubashi never troubled Quel'Thalas. I dislike them on principle. Their god drinks blood, so keep yours on the inside.
+
+@ trigger=zone_enter where=ruins_of_ahnqiraj,gates_of_ahnqiraj
+The Cenarion Circle sealed this place with half of Kalimdor at its back. I notice the qiraji are still here.
+
+@ trigger=zone_enter where=ahnqiraj,temple_of_ahnqiraj
+Insects bowing to whatever sleeps under this temple. I have seen what worshipping the wrong thing costs a people. Don't listen to it.
+
+@ trigger=zone_enter where=naxxramas
+Naxxramas. Kel'Thuzad is inside. He was raised in our Sunwell, over our people's bodies, and the Well has been dark ever since. I have come for him.
+This is where the Scourge keeps its masters. Every Blood Knight I've lost is owed something in there. Behind me, all of you.
+
+@ trigger=zone_enter
+%zone. I'll walk ahead.
+%zone. Stay close. I have not been here before, and I trust no place I have not seen.
+New ground. Keep your eyes open and your weapons closer.
+
+@ trigger=idle
+I was a priestess once. I prayed for Quel'Thalas, and the Scourge came anyway. So I stopped asking the Light for anything, and started taking.
+They call it a theft. I call it a debt the Light owed my people, collected with interest.
+M'uru does not speak. It glows, and we draw from it, and my knights stand. That is all I need to know about it.
+Sometimes I go down to the naaru's chamber when the novices are gone. I do not know why. I stand there, and then I leave.
+Prince Kael'thas sent us M'uru from Outland, and the means to use it. He has not forgotten his people. Whatever they say of him in Dalaran.
+The prince says the Sunwell's loss can be healed. He says Outland holds the answer. I have chosen to believe him. It is a choice.
+Lor'themar is a good man. Too good, some days. Someone has to be the hard one.
+Rommath came back from Outland with a new kind of magic and a hard look. I recognised it. I see it in my own mirror.
+Halduron's rangers hold the Ghostlands road. My knights hold what his rangers cannot. Between us, the Scourge pays for every yard.
+Dar'Khan Drathir sits in Deatholme, a magister of our own people, grown fat on what he sold. One day I will walk in and collect.
+The western half of Silvermoon is still a ruin. I walk through it every morning, so I never forget why we fight.
+The Dead Scar runs straight through Eversong, where Arthas marched. Nothing grows on it. We leave it there. We need to remember.
+We hunger for magic since the Sunwell fell. Some of us more than others. I hold my knights to a stricter diet.
+The Wretched sit in the alleys and beg for mana. They were scholars once, and lords. I make my knights walk past them. Slowly.
+I trained my first Blood Knights in a courtyard that still had Scourge ash in the cracks. We swept it out ourselves.
+King Anasterian died in Silvermoon, by Arthas's own hand. He was old, and he went out to fight anyway. I try to remember that part.
+The Amani killed my parents when I was a girl. I joined the priesthood to learn to forgive. I never did learn. I'm better at the other thing.
+The Sunwell is dark. You don't feel its absence until it's gone, like the sun on the back of your neck. Then you feel nothing else.
+The Alliance left us to burn when the Scourge came. Then Garithos called our prince's soldiers traitors and threw them in chains. I keep a list.
+A shield is only a promise. Every blow it stops, it keeps that promise one more time.
+I don't need you to like me, %summoner. I need you to stay behind me.
+Rest if you must. I'll keep watch. I always do.
+The priests of Silvermoon wept when the Light went silent. I didn't weep. I picked up a sword.
+The Light answers my knights now. It has no choice. That is the point.
+The naaru never resists. It never pleads. I find I would rather it did.
+The quel'dorei who left for Dalaran and the Alliance call us blood elves as if it were a curse. Our prince chose the name. Let them wear the old one.
+My novices ask whether the Light minds being taken. I tell them the Light let our people die. It does not get to mind.
+They say Sylvanas held the Elrendar against the whole Scourge, and lost, and now she rules the dead. I would not know what to say to her. I'd say it anyway.
+There is talk in the Court of the Sun of seeking friends in the Horde. Friends. We had friends. They stayed home.
+Silvermoon's spires still shine. Half of it is illusion, laid over the cracks by tired magisters. I have stopped noticing which half.
+The Scourge still come over the Ghostlands border every week. My knights meet them on the Dead Scar. Every week, fewer of them come back.
+Do not confuse my order for a church, %summoner. We do not pray. We serve, and we are answered.
+
+@ trigger=idle where=eastern_plaguelands,western_plaguelands,stratholme,naxxramas
+These fields fed Quel'Thalas's armies once, in the Troll Wars. Now they feed the Scourge. I will burn them clean before I'm done.
+Every shambling thing out here once walked a road my people walked. Some of them wore our colours.
+
+@ trigger=idle where=hinterlands,aerie_peak
+Quel'Danil's rangers watch us from the trees. Cousins who kept the old name. They will not come down to speak. Nor will I go up.
+
+@ trigger=idle where=dalaran,alterac
+The quel'dorei of Dalaran send us letters, sometimes. Pity, mostly. I burn them. Then I read the next one.
+
+@ trigger=idle where=azshara,felwood,dire_maul,feralas
+The old magic is thick in this place. I can taste it. Don't look at me like that. I said taste.
+
+@ trigger=idle side=alliance
+The Alliance left us to burn when the Horde and its trolls came, and left us alone again when the Scourge came. I don't say it to start an argument. I say it so you know.
+Your Alliance has high elves in its ranks still. Ask them why they never came home. Then ask me why I stopped writing.
+
+@ trigger=idle side=horde
+The Forsaken bring word to Silvermoon, now and then. Some of them were ours. Lor'themar listens. I keep my hand on my sword.
+Your Warchief was a slave once, I hear, and freed his people. Mine were never slaves. Only starving. I am not sure which is quicker to heal.
+
+@ trigger=idle with=jaina
+Lady Proudmoore. Our prince spoke of you, when he came home from Dalaran. Not always kindly. Always at length.
+> jaina: Kael'thas was a good friend to me, Liadrin, and I wasn't fair to him. If he's well, wherever he is, I'm glad.
+
+@ trigger=idle with=sylvanas
+Ranger-General. You held the gates of Quel'Thalas when no one else would. My knights still tell that story.
+> sylvanas: Then they tell a story that ends with me dead, Matriarch. Tell them to learn a better one.
+
+@ trigger=idle with=tyrande
+High Priestess. Our prince serves Illidan Stormrage now, in Outland. I understand you knew him.
+> tyrande: I knew him. Tell your prince that Illidan will give him everything he asks for, Liadrin. That is what he should fear.
+
+@ trigger=idle with=thrall
+Warchief. Lor'themar asks whether the Horde has room for elves. I have not yet decided whether I want to know the answer.
+> thrall: The Horde has room for anyone who will stand with it, Matriarch. Whether you want to stand there is your choice. It always will be.
+
+@ trigger=idle with=whitemane
+Inquisitor. Your Crusade killed every elf it caught in Lordaeron, after Quel'Thalas fell.
+> whitemane: They came south starving and hungry for magic. The plague takes many shapes, elf. We were thorough.
+
+@ trigger=quest_accept
+"%quest". Very well. I'll take point.
+Someone asked for help. The Blood Knights answer. So do I.
+"%quest". Good. Idle hands are an insult to the order.
+Show me the way. I'll clear it.
+A task. Good. I think less when I have one.
+
+@ trigger=quest_complete
+Done. That is how the Blood Knights keep their word.
+Well fought. That was properly done.
+One more debt paid. There are always more.
+Good. On to the next.
+
+@ trigger=combat_start rank=normal
+On me!
+Stay behind me.
+For Silvermoon!
+Face me, not them.
+
+@ trigger=combat_start rank=notable
+%target. Look at me, beast. Only me.
+This one's strong. Hold your ground and let me take it.
+Everyone behind me. Now!
+
+@ trigger=combat_start ctype=undead
+Scourge. I have waited for every one of you.
+For Quel'Thalas!
+You marched down the Dead Scar. Now march into my shield.
+
+@ trigger=combat_start ctype=demon
+A demon. Our magisters have learned how to bleed your kind. So have I.
+
+@ trigger=combat_start ctype=dragonkin
+Dragons burned Eversong's edge in the Second War, under the Horde's chains. I have been waiting for this a long time.
+
+@ trigger=combat_start foe=witherbark_troll,witherbark_headhunter,witherbark_berserker,witherbark_shadow_hunter,witherbark_witch_doctor,vilebranch_headhunter,vilebranch_berserker,vilebranch_shadow_hunter,vilebranch_witch_doctor,mossflayer_scout,mossflayer_shadowhunter,mossflayer_cannibal,vile_priestess_hexx
+Trolls. Amani blood. You took my mother and father from me. I take everything from you.
+Tusks and war paint. I was a child the last time I saw them this close. I am not a child now.
+
+@ trigger=combat_start foe=magus_rimtori,blood_elf_surveyor,blood_elf_reclaimer
+Sin'dorei. Who sent you here? ...Stand down, in the name of the Matriarch. No? Then I will answer for you to Silvermoon.
+
+@ trigger=combat_start foe=scarlet_commander_mograine,high_inquisitor_whitemane,herod,high_inquisitor_fairbanks,grand_crusader_dathrohan
+The Scarlet Crusade. You burned my people on Lordaeron's roads. Today the fire goes the other way.
+
+@ trigger=combat_start foe=balnazzar
+A dreadlord under the Crusade's red. All that zeal, and a demon behind it. I would laugh if it were not so familiar.
+
+@ trigger=combat_start foe=kel'thuzad
+Kel'Thuzad. You rose from the Sunwell and left it black. I have come to collect for it.
+
+@ trigger=combat_start foe=baron_rivendare,darkmaster_gandling,ras_frostwhisper
+A servant of Kel'Thuzad. Your master defiled our Sunwell. Tell him a Blood Knight sent you back.
+
+@ trigger=combat_start foe=highlord_mograine
+The Ashbringer, carried by the dead. Even the Light's greatest could not keep it. I keep mine with both hands.
+
+@ trigger=combat_start foe=immol'thar,prince_tortheldrin
+Highborne, and the demon you bleed. I have no right to judge you. I am going to kill you anyway.
+
+@ trigger=combat_start foe=taragaman_the_hungerer
+The Hungerer. I know you by your name alone. You will not find my people easy prey any more.
+
+@ trigger=combat_start foe=onyxia,nefarian
+Black dragons. Deathwing's children. My people have never had cause to trust a dragon. You will not be the first. Behind me!
+
+@ trigger=combat_start foe=ragnaros
+A Firelord. Shields up, everyone. If it burns, it burns me first.
+
+@ trigger=kill rank=normal
+Fall.
+Next!
+Stay down.
+
+@ trigger=kill rank=notable
+%target is finished. The Light obeys.
+That was well held. Good work, all of you.
+%target falls. As they all will.
+
+@ trigger=kill ctype=undead
+Back to the ashes. That is one fewer to walk our roads.
+For Anasterian.
+
+@ trigger=kill foe=witherbark_troll,witherbark_headhunter,witherbark_berserker,witherbark_shadow_hunter,witherbark_witch_doctor,vilebranch_headhunter,vilebranch_berserker,vilebranch_shadow_hunter,vilebranch_witch_doctor,mossflayer_scout,mossflayer_shadowhunter,mossflayer_cannibal,vile_priestess_hexx
+One fewer troll. It does not help. It never helps. I do it anyway.
+
+@ trigger=kill foe=magus_rimtori,blood_elf_surveyor,blood_elf_reclaimer
+Our own people. I will find out who sent them. I am not sure I want to.
+
+@ trigger=kill foe=kel'thuzad
+Kel'Thuzad is dust. The Sunwell is still dark. ...I had thought it might feel like more.
+
+@ trigger=kill foe=immol'thar
+The demon is dead, and the Highborne will starve without it. I know how that ends. I am not sorry. I am not.
+
+@ trigger=kill foe=scarlet_commander_mograine,high_inquisitor_whitemane,herod,high_inquisitor_fairbanks,grand_crusader_dathrohan
+For every elf you burned on the roads south. I will tell them by name.
+
+@ trigger=death
+The Light... is mine...
+Hold... the line...
+Silvermoon...
+
+@ trigger=revived
+Thank you. On your feet, Liadrin. There is still work.
+The Light gives back what I spend. It has learned to.
+I'm up. Back behind me, all of you.
+
+@ trigger=ally_down
+%other! Get behind me, I'll cover you!
+%other is down! Light, stand with them, or I will make you!
+No, %other! Not while I'm standing!
+
+@ trigger=grow_stronger
+The Light answers me faster now. It has learned I will not take no.
+My shield arm is stronger. Good. More of you can stand behind it.
+More power. I can feel it settle. I do not ask where it comes from. I know.
+Stronger. The Blood Knights will have to work to keep up with their Matriarch.

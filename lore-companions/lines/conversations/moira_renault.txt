@@ -1,0 +1,49 @@
+# Princess Moira Bronzebeard and Scarlet Commander Renault Mograine, in the
+# Classic era. A Dark Iron's wife and a Scarlet zealot: to him she is a
+# shadow-witch wed to a fire-cult; to her he is a man with a buried secret,
+# which she can smell on him without knowing what it is. She does not know
+# about his father, and he will never tell her.
+
+@ trigger=zone_enter where=blackrock_depths
+moira: Shadowforge City. Wipe your boots, Mograine, and keep that mace low near the Imperial Seat.
+> renault: A city of fire-worshippers. The Inquisition would burn it to the stone.
+> moira: It's already burning. That's rather the point. Try the ale before you light anything.
+> renault: I will not drink with heretics.
+> moira: You'll be the first man in the Guzzler who didn't, then. They'll put up a plaque.
+
+@ trigger=idle
+moira: You don't drink, do you, Mograine?
+> renault: The Crusade frowns on it.
+> moira: The Crusade frowns on everything. I've a flask of Dark Iron ale that'd take the frown off a gargoyle.
+> renault: One cup. For the cold.
+> moira: For the cold. Aye. That's what my father says too. Every night.
+
+@ trigger=idle
+moira: Half of Ironforge thinks I was bewitched into marrying. Your lot would agree, I expect.
+> renault: The Inquisition would test you for it.
+> moira: And what would you do?
+> renault: Believe you. Nobody chooses the Dark Irons by accident. Nor anything else worth regretting.
+> moira: I don't regret him, Mograine. Sounds like you've got something you do.
+> renault: Walk on, Princess.
+
+@ trigger=idle
+renault: Your shadow. It is the same craft as the Cult of the Damned.
+> moira: It's the same craft as a knife, Mograine. Depends who's holding it.
+> renault: The Light does not need a knife.
+> moira: The Light lets your Inquisitor hang farmers in Hearthglen. I'll keep my knife, thank you.
+> renault: Careful, dwarf.
+> moira: Always. That's what the knife's for.
+
+@ trigger=idle
+moira: Who's your father, Mograine? Every man has one he's either living up to or running from.
+> renault: He is dead.
+> moira: That's not what I asked.
+> renault: He died at Stratholme. A hero. That is all anyone needs to know.
+> moira: ...Aye. Well. I know a closed door when I hear one slam.
+
+@ trigger=zone_enter where=scarlet_monastery
+renault: My cathedral. You will keep your shadow to yourself in here, Bronzebeard.
+> moira: Your cathedral's full of men who'd burn me on sight. I'll keep my shadow wherever I please.
+> renault: Then stay behind me.
+> moira: Behind you? Mograine, I've watched you fight. You're usually the one behind somebody.
+> renault: ...Walk.

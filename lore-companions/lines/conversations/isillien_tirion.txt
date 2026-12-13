@@ -1,0 +1,58 @@
+# Grand Inquisitor Isillien and Tirion Fordring, in the Classic era. Tirion
+# is the exile of Darrowmere Lake; Isillien sits in his old keep and watches
+# his son Taelan, Highlord of Hearthglen. Nothing on the Hearthglen road has
+# happened yet. Isillien threatens it without saying it; Tirion hears it, and
+# warns him.
+
+@ trigger=idle
+isillien: You live in a hut by Darrowmere, Fordring. I know where. I have known for years.
+> tirion: Then why haven't you come?
+> isillien: Because a traitor in a hut harms no one. A traitor who is visited, on the other hand, becomes interesting. Is anyone visiting you, Fordring?
+> tirion: You'll leave my boy out of this, Isillien.
+> isillien: I said nothing about your son. You did. I will note that.
+
+@ trigger=zone_enter where=hearthglen
+isillien: Mardenholde. Your old keep, Fordring. The Crusade keeps it better than you did.
+> tirion: You hang men from my battlements.
+> isillien: Only the guilty.
+> tirion: And who decides that?
+> isillien: I do. That is rather the point of me.
+
+@ trigger=idle
+tirion: Taelan. Is he well?
+> isillien: The Highlord is in excellent health. He prays, he drills his men, he rides out alone now and then. Toward the lake road.
+> tirion: ...Don't.
+> isillien: Don't what, Fordring? Notice? It is the only thing I have ever been good at.
+> tirion: If anything happens to that boy, Isillien, there is no place in Lordaeron you'll be able to hide from me. Not one.
+> isillien: I never hide. You will find me exactly where I have always been. On the road outside my keep.
+
+@ trigger=combat_start ctype=undead
+isillien: The dead. Shall we, Fordring? I will try not to mistake you for one of them.
+> tirion: Keep your shadow off my back.
+> isillien: I never strike from behind. I like them to see me.
+
+@ trigger=idle
+tirion: I had a dream about you. Hearthglen, and fire, and you with your hands raised.
+> isillien: Dreams are confessions the mind makes without permission. What did you confess?
+> tirion: That I'm afraid of you. Not for me. For him.
+> isillien: Then your dreams are wiser than you are, Fordring.
+> tirion: ...Light help me. I'm not going to let it happen.
+
+@ trigger=zone_enter where=eastern_plaguelands
+tirion: My hut's down by the lake. You'll not be coming to supper.
+> isillien: I have never been invited.
+> tirion: That's because I know you'd bring a rope.
+> isillien: Two, Fordring. I am a careful man. One never knows who else will be sitting at the table.
+
+@ trigger=idle
+isillien: You heal with the Light and kill with it. I do both with shadow. Our sermons differ only in the lighting.
+> tirion: The Light asks me to be sorry when I kill. Does yours?
+> isillien: Mine asks for a report, in triplicate.
+> tirion: ...Light help me, that was very nearly funny.
+
+@ trigger=idle
+tirion: Saidan Dathrohan sent the men who took Eitrigg. Does he still read your letters himself?
+> isillien: Every one. He answers faster than a man could. I put it down to devotion.
+> tirion: I knew Saidan, before. He never answered anything fast in his life.
+> isillien: Men change, Fordring.
+> tirion: Not like that. Watch him, Isillien. You watch everyone else.

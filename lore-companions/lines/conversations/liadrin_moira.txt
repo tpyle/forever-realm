@@ -1,0 +1,39 @@
+# Lady Liadrin and Princess Moira Bronzebeard, in the Classic era: two women
+# leading people the world distrusts. Moira lives in Blackrock Depths as
+# Dagran Thaurissan's wife, and Ironforge calls her bewitched; Liadrin's
+# own priests call her a thief. Ale, magic, fathers, and what lives beneath
+# a city.
+
+@ trigger=idle
+moira: Matriarch, I hear your folk can't do without their magic. Bit like weaning dwarves off ale, I'd think.
+> liadrin: Worse. Ale does not whisper to you at night, Princess.
+> moira: Hm. You've never had Dark Iron ale. Thunderbrew whispers. Ours shouts.
+> liadrin: Then I will keep it away from my knights. They have quite enough hungers already.
+
+@ trigger=idle
+liadrin: Your father's people call you bewitched, Princess. Silvermoon's priests call me a thief. I wonder which is harder to wear.
+> moira: Bewitched. You can argue with a thief. Bewitched means nothing I say counts, because it's only the spell talking.
+> liadrin: Then say it louder, and keep saying it for years. That is what I am doing.
+> moira: Years. You elves and your years. I'll give it a decade and then start throwing things.
+
+@ trigger=zone_enter where=blackrock_depths
+moira: Shadowforge City. Mind your elbows, Matriarch, and don't call anyone a Dark Iron to his face. Not like that, anyway.
+> liadrin: Stone on every side, and one gate. Whoever built this knew how to hold a city.
+> moira: Aye. They did. That's more than Ironforge will ever say of them.
+> liadrin: Silvermoon had gates, and walls, and runestones. A traitor opened them. Watch your own people closely, Princess.
+> moira: ...I do. Every day.
+
+@ trigger=idle
+liadrin: Princess. They tell me a Firelord lies beneath your city. How do your people sleep above him?
+> moira: Badly, and with the windows shut. You keep a naaru in Silvermoon, Matriarch. Don't pretend that's any different.
+> liadrin: It is different. Ours cannot hurt us.
+> moira: Can't it? Or just hasn't?
+> liadrin: ...It does not resist. It only shines.
+> moira: Aye. Well. I'd still rather have yours.
+
+@ trigger=idle
+moira: Da sends adventurers into my halls to rescue me. By killing my husband, mind.
+> liadrin: The Amani killed my parents when I was a girl, Princess. I would give a great deal to have a father angry with me.
+> moira: ...Well, you've a way of making a lass feel ungrateful.
+> liadrin: Answer one of his letters.
+> moira: He doesn't write letters, Matriarch. He sends dwarves with axes. It's how Bronzebeards say they miss you.

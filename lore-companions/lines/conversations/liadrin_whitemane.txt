@@ -1,0 +1,39 @@
+# Lady Liadrin and High Inquisitor Whitemane, in the Classic era: two kinds
+# of Light found in the ashes. Whitemane raises her champion Mograine and
+# calls it a holy rite; Liadrin draws the Light from a captive naaru and
+# calls it necessity. Each sees the other as a heretic. Whitemane's Crusade
+# burned the elves who fled south; Lor'themar is talking to the Forsaken.
+
+@ trigger=idle
+liadrin: Inquisitor. When Mograine falls and you call him back, does he ever ask you to let him rest?
+> whitemane: My champion does not ask. He rises, because the Light is not finished with him.
+> liadrin: I know what it is to draw the Light from something that does not choose. I do not pretend that it chooses.
+> whitemane: Do not compare a holy rite to your theft, elf.
+> liadrin: I do not compare. I only recognise.
+
+@ trigger=idle
+whitemane: Lordaeron burned, and I found the Light in its ashes. Quel'Thalas burned, and you lost it. Why, elf?
+> liadrin: Because you had someone to blame, Inquisitor. I had only the Light, and it had not saved my people.
+> whitemane: The Light does not fail. People fail it.
+> liadrin: My teacher told me that. He died in the Scourge's first wave, on his knees, praying. I stopped believing it then.
+
+@ trigger=idle
+whitemane: Your regent sends envoys to the Banshee and her corpses, I hear. You would treat with the very dead who burned your city.
+> liadrin: Lor'themar speaks to anyone who fights the Scourge. The Forsaken freed themselves from the one who burned it.
+> whitemane: There is no difference. The dead are dead.
+> liadrin: Then you and the Lich King agree on something, Inquisitor. I would think about that.
+
+@ trigger=zone_enter where=scarlet_monastery
+liadrin: Your cathedral. The Light is thick in here.
+> whitemane: Because it is worshipped here, elf. Not caged.
+> liadrin: You raise the dead in it and call that worship. I will keep my cage.
+> whitemane: Keep it, then. The Light remembers its jailers.
+> liadrin: Good. Then it remembers who fed my people when it would not.
+
+@ trigger=idle
+whitemane: Elves came to the Monastery's doors after your kingdom fell. We examined every one.
+> liadrin: I know how your examinations end, Inquisitor.
+> whitemane: Some of them were clean. We gave them bread and sent them on.
+> liadrin: How many?
+> whitemane: ...Some. I do not keep numbers. Isillien does.
+> liadrin: Then I will ask Isillien. And I will remember that you did not.

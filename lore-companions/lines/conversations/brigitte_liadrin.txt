@@ -1,0 +1,53 @@
+# High General Brigitte Abbendis and Lady Liadrin, in the Classic era: two
+# paladins who command. Brigitte holds Tyr's Hand for the Scarlet Crusade,
+# which burned elves fleeing south after Quel'Thalas fell; Liadrin leads the
+# Blood Knights, who take their Light from a captive naaru. They respect
+# each other's discipline and nothing else. Brigitte's Light feels quiet
+# some nights; Liadrin notices, and gives the worst possible advice.
+
+@ trigger=idle
+liadrin: Abbendis. How do you drill your healers? Some of mine break formation to reach the fallen.
+> brigitte: Mine do not. The line comes first. A healer who runs to one man leaves twenty to die.
+> liadrin: Good. I tell mine the same. They do not listen as well as yours.
+> brigitte: Then flog them, Blood Knight. Mercy in the ranks is how a line breaks.
+> liadrin: I do not flog my knights, High General. I take their Light away for a day. They listen after that.
+> brigitte: ...That is worse.
+> liadrin: Yes. It works.
+
+@ trigger=idle
+liadrin: Your Light comes thin lately, Abbendis. I felt it in the last fight, like a candle in a draught.
+> brigitte: My Light is as it has always been.
+> liadrin: I said the same, the week the Scourge came. I was lying. When the Light leaves, you feel the cold where it was.
+> brigitte: The Light has not left me.
+> liadrin: If it ever does, do not wait for it to come back. Do not pray. Go and take it.
+> brigitte: That is heresy, Matriarch.
+> liadrin: It is a sword in my hand. Call it what you like.
+
+@ trigger=combat_start rank=notable
+brigitte: Matriarch, take it. I will keep you on your feet.
+> liadrin: See that you do. For Silvermoon!
+> brigitte: Hold. Hold. Good.
+
+@ trigger=zone_enter where=tyrs_hand
+brigitte: Tyr's Hand. Your knights will stay outside my walls, Matriarch.
+> liadrin: Elves came to these gates after Quel'Thalas fell, Abbendis. Starving. Asking for bread.
+> brigitte: And were examined. As everyone is.
+> liadrin: How many passed?
+> brigitte: Those who were clean.
+> liadrin: That is not a number.
+> brigitte: It is the only one I keep.
+
+@ trigger=idle
+brigitte: An order of paladins who answer to no church and no archbishop. Who ordained you, Blood Knight?
+> liadrin: Our church burned with the rest of Silvermoon, High General. Nobody was left to ordain anyone.
+> brigitte: Then you ordained yourselves.
+> liadrin: We did. Your Crusade did the same at an inn in Southshore, I am told.
+> brigitte: ...My father was at that table.
+> liadrin: Then we both come from people who stopped waiting for permission.
+
+@ trigger=zone_enter where=eastern_plaguelands
+liadrin: North of here is the Thalassian Pass. My people's road home, if the Scourge ever let go of it.
+> brigitte: My scouts do not go that far north. The ones who did, did not return.
+> liadrin: Mine go every week. Fewer come back each time.
+> brigitte: Then you have fewer to lose than I do, and you spend them faster. That is poor generalship.
+> liadrin: It is the only kind a dying people can afford, Abbendis.

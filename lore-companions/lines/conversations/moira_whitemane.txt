@@ -1,0 +1,42 @@
+# Princess Moira Bronzebeard and High Inquisitor Whitemane, in the Classic
+# era. A shadow priest married into a fire-cult, and the Scarlet Crusade's
+# High Inquisitor, who raises her commander with "Arise, my champion!".
+# Whitemane lost her family to the plague and sees taint everywhere; Moira
+# sees a zealot in good robes. Neither backs down.
+
+@ trigger=idle
+moira: You raise your commander every time he falls, Inquisitor. Where I come from that's got another name.
+> whitemane: It is called resurrection, dwarf. The Light's gift to the faithful.
+> moira: Looks a lot like necromancy to me. Better tailored.
+> whitemane: Say that again, and you will learn whether my gift works on dwarves.
+
+@ trigger=idle
+whitemane: Your father wants you back, dwarf. If you were my daughter I would want you burned clean first.
+> moira: Then it's a mercy I'm not your daughter. Or anyone's, by your Crusade's count.
+> whitemane: You married into a cult that bows to fire. Do not pretend to be shocked when the faithful offer you more of it.
+> moira: My husband's people bow to fire because they're afraid of it, Inquisitor. Yours lights it because they're not.
+
+@ trigger=idle
+whitemane: The plague took my family on the road north, and I put them down myself. You have not known loss, dwarf.
+> moira: No. I left mine, and they mourn me anyway. Every gate in Ironforge has my name on a list.
+> whitemane: ...Then you are dead to them while you live. That is its own cruelty.
+> moira: Aye. Don't get sentimental, Inquisitor. It doesn't suit the robes.
+
+@ trigger=idle
+moira: Who gives your Crusade its orders, Inquisitor? Somebody always does.
+> whitemane: Grand Crusader Dathrohan, in Stratholme. The holiest man in Lordaeron.
+> moira: Hm. I've met holy men. They usually want something they're not saying.
+> whitemane: You are a heretic, dwarf, and you see your own sins in everyone.
+> moira: Maybe. But I'd keep an eye on him, if I were you.
+
+@ trigger=zone_enter where=scarlet_monastery
+moira: So this is your Monastery. A lot of red. Is that the dye, or what's been spilt on the floors?
+> whitemane: It is the colour of the Crusade, dwarf. Of the blood shed for the living.
+> moira: Hm. In Shadowforge we'd call that a cleaning problem.
+> whitemane: Then pray you never become part of it.
+
+@ trigger=zone_enter where=blackrock_depths
+whitemane: A city of heretics bowing to a fire spirit. The Inquisition would have work here for a century.
+> moira: The Firelord would have your Inquisition for supper, Whitemane. And not in any sense you'd enjoy.
+> whitemane: I fear no elemental.
+> moira: No. You fear people. That's the trouble with you lot.

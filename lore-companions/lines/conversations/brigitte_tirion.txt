@@ -1,0 +1,63 @@
+# High General Brigitte Abbendis and Tirion Fordring, in the Classic era.
+# Tirion served with her father in the Silver Hand before his exile; to her
+# he is the man who threw everything away for an orc, and she says so. He is
+# patient and kind to her for her father's sake, and worried for his son
+# Taelan in Hearthglen, whom she knows and he does not.
+
+@ trigger=idle
+tirion: I served with your father, Brigitte. In the Silver Hand, before my exile.
+> brigitte: Then you know what he thought of orcs.
+> tirion: I do. We argued about it for years. He never once let me win.
+> brigitte: He never let anyone win. He called that love.
+> tirion: He called you Brig. I heard him, at a muster once. He was beaming.
+> brigitte: ...Do not do that, Fordring. Not in front of the soldiers.
+
+@ trigger=idle
+brigitte: When the prince sailed north, I begged my father to let me hunt him. He said no.
+> tirion: He was right to. You'd have died on that northern shore with the rest of his men.
+> brigitte: Perhaps. And perhaps Lordaeron would still stand.
+> tirion: I've played that game too, Brigitte. Every road I try ends in the same place.
+> brigitte: Then we hold what is left. It is the one road remaining.
+> tirion: That we agree on.
+
+@ trigger=idle
+tirion: You'll have met my son. Taelan. At Hearthglen.
+> brigitte: The Highlord. Yes.
+> tirion: Is he... how does he seem?
+> brigitte: Disciplined. Well loved by his men. He hesitates before a burning, a moment longer than he should.
+> tirion: That's his mother in him. Or me. Don't tell Isillien.
+> brigitte: Isillien does not need telling, Fordring. He counts. If you love your son, keep away from Hearthglen. You are the worst thing that could happen to his career.
+
+@ trigger=zone_enter where=hearthglen
+brigitte: Hearthglen. My father died on those walls. In my arms.
+> tirion: I governed this town once. I'm sorry, Brigitte. I didn't know it happened here.
+> brigitte: By the gate. He asked whether we had held. We had.
+> tirion: Then he went knowing. That's more than most of us get.
+> brigitte: Your keep held, Fordring. Without you. Remember that.
+
+@ trigger=zone_enter where=tyrs_hand
+tirion: Tyr's Hand. You run a tight fortress, Brigitte. Too tight, some say.
+> brigitte: Some say. The Scourge have not breached it.
+> tirion: The Argent Dawn tell me your patrols turned away a family off the south road last spring. A mother and two little ones.
+> brigitte: They were coughing.
+> tirion: They were cold. There's a difference. I hope you never have to learn it the way I did.
+> brigitte: I hope you never have to learn the other way, Fordring.
+
+@ trigger=zone_enter where=lights_hope
+brigitte: Light's Hope. Your friends, Fordring.
+> tirion: Good people. They'd take you in, too, if you ever wanted it.
+> brigitte: They take everyone in. That is precisely the trouble.
+> tirion: That's precisely the point.
+
+@ trigger=idle
+brigitte: The Light answered you, they say. After Uther stripped you. When you freed the orc.
+> tirion: It did.
+> brigitte: That should not be possible.
+> tirion: No. It shouldn't. I've had years by that lake to think on what it means.
+> brigitte: And?
+> tirion: And it means the Light cares less about our rules than we do, Brigitte. That should frighten your Crusade a great deal more than it does.
+
+@ trigger=combat_start ctype=undead
+tirion: Brigitte, I'll take the front. Keep me on my feet.
+> brigitte: I keep everyone on their feet. Even orc-lovers.
+> tirion: Then we'll get along fine.

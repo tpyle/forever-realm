@@ -1001,6 +1001,10 @@ realm's mod-lorecompanions to the bot module. It is only on `bots`.
 | Lady Sylvanas Windrunner | High Order Skyborne marksmanship hunter, damage | 11657, Undercity (creature 10181); Forever draws her on the Skyborne model, so her character is one |
 | Tirion Fordring | human retribution paladin, damage | 9477, the hermit in the Eastern Plaguelands (creature 1855) |
 | Scarlet Commander Mograine | human protection paladin, tank | 2042, the Scarlet Monastery (creature 3976) |
+| High General Brigitte Abbendis | human holy paladin, healer | 10431, Tyr's Hand (creature 10828); the display is drawn at 1.2 |
+| Grand Inquisitor Isillien | human shadow priest, damage | 10339, Hearthglen (creature 1840) |
+| Princess Moira Bronzebeard | dwarf shadow priest, damage | 8705, Blackrock Depths (creature 8929); her outfit has 3 pieces |
+| Lady Liadrin, Blood Knight Matriarch | blood elf protection paladin, tank | none: her models are not in this client, so her race model with a look built by hand (red ponytail, fel-green eyes, Judgement plate) |
 
 **Code.** `TrinityCore/src/modules/LoreCompanions/`, a module of its own. It is
 built only with `-DBUILD_PLAYERBOT_V2=1`, and uses the bot module's services.
@@ -1038,6 +1042,8 @@ display (`tools/lore_companion_looks.py`):
   `lore_companion_look` (099) lists both.
 - **Weapons:** `MainHand`/`OffHand`/`Ranged` in `lore_companion`, the
   creature's `creature_equip_template`.
+- **Built by hand:** a companion with no lore display (Liadrin) gets the
+  choices and real items listed in `HAND_BUILT` in the same tool instead.
 - Her native display is still the creature's (it sets her size). Every second
   the display, choices and slots are checked and put back if something (a
   regear, a polymorph ending) changed them.

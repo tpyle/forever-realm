@@ -1,0 +1,39 @@
+# Grand Inquisitor Isillien and Princess Moira Bronzebeard, in the Classic
+# era, both shadow priests. She married Emperor Dagran Thaurissan and sits
+# beside him in Blackrock Depths; Ironforge says she was kidnapped and
+# enthralled, and she insists she chose him. To Isillien she is a heretic's
+# consort among fire-worshippers; to her he is a tall human with a long
+# list.
+
+@ trigger=zone_enter where=blackrock_depths
+isillien: Real cells, Princess. Iron doors, deep under a mountain. I am almost moved.
+> moira: Don't get comfortable. There's a free one at the end, and the warden owes me a favour.
+> isillien: You would imprison the Grand Inquisitor?
+> moira: I'd charge you rent. Dark Iron hospitality has its limits.
+
+@ trigger=idle
+isillien: You and I share a discipline, Princess. The shadow, put to the Light's ends.
+> moira: We share nothing. Mine's Dark Iron craft, and my husband's the only end I put it to.
+> isillien: Every heretic I ever questioned said much the same. They loved someone, and so the rules were for others.
+> moira: And who do you love, Inquisitor?
+> isillien: The Crusade.
+> moira: Hm. Poor Crusade.
+
+@ trigger=idle
+isillien: Ironforge says you were taken, Princess. Enthralled. A sorcerer's puppet on a fire-god's throne.
+> moira: Ironforge says a lot of things about me. Mostly in my father's voice.
+> isillien: And what do you say?
+> moira: That I walked down into Shadowforge on my own two feet, and Dagran had the sense to marry me.
+> isillien: Every heretic believes it was her own idea. That is precisely what makes it heresy.
+> moira: And every human believes the world needs his permission. That's what makes him a human.
+
+@ trigger=zone_enter where=ironforge
+moira: Ironforge. Keep your voice down, Inquisitor. My father's guards have orders to "rescue" me on sight.
+> isillien: Then perhaps I should hand you over. A reward would fund a great many questions.
+> moira: You could try. Then you can explain to the King of Ironforge why his daughter put a human on the floor of his throne room.
+> isillien: A family matter. I never interfere in those. I merely take notes.
+
+@ trigger=combat_start foe=emperor_dagran_thaurissan
+isillien: Your husband, Princess. Shall I hold my hand?
+> moira: Dagran! Dagran, it's me! ...He's not listening. He never listens when the fire's in him.
+> isillien: Then it falls to me to make him listen. I am very good at it.

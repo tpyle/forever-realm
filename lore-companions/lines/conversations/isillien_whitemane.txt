@@ -1,0 +1,57 @@
+# Grand Inquisitor Isillien and High Inquisitor Whitemane, in the Classic
+# era. He taught her much of what she knows, and they compete over whose
+# methods serve the Crusade best. Both serve Grand Crusader Dathrohan; she
+# calls any doubt about him demon lies, and Isillien has begun, very quietly,
+# to wonder.
+
+@ trigger=idle
+isillien: Fairbanks. Your predecessor. Do you visit him, down in his little room?
+> whitemane: That chamber is sealed, Grand Inquisitor.
+> isillien: Sealed is not empty. He saw something near Stratholme that he would not keep quiet about. Did you ever ask him what?
+> whitemane: He was a blasphemer. I do not take questions from blasphemers.
+> isillien: How restful that must be. I take questions from everyone.
+
+@ trigger=idle
+isillien: I inducted your champion, you know. I kept a file on him. Everyone has a file.
+> whitemane: Then burn Mograine's.
+> isillien: You have not even asked what is in it.
+> whitemane: I do not need to. I know the man.
+> isillien: That, High Inquisitor, is what everyone says before they read the file.
+
+@ trigger=idle
+whitemane: Fordring's son holds your walls, Isillien. They say you watch him like a hawk.
+> isillien: I watch everyone like a hawk. With Taelan I am merely closer.
+> whitemane: He is a Highlord of the Crusade. He has never given cause.
+> isillien: Not yet. You saw the tabard, High Inquisitor. I see the man inside it, and his father's face.
+> whitemane: And if he gives cause?
+> isillien: Then Hearthglen will hear a sermon it will not forget.
+
+@ trigger=idle
+whitemane: You use shadow, Isillien. In the Light's name. I can smell it on you.
+> isillien: A scalpel does not care whose hand holds it.
+> whitemane: The Light is not a scalpel.
+> isillien: No. The Light is the candle I read the confession by. The shadow is how I obtain it.
+> whitemane: One day someone will question you, Grand Inquisitor.
+> isillien: I look forward to it. I should like to meet the man who can.
+
+@ trigger=idle
+isillien: The Grand Crusader has been answering my letters very quickly, Whitemane. Before the ink is dry.
+> whitemane: He is diligent. He is the Light's sword.
+> isillien: Swords do not read so fast.
+> whitemane: Do not. Whatever you are thinking, Grand Inquisitor, do not think it aloud.
+> isillien: I never do. I only wanted to see your face when I almost did.
+
+@ trigger=zone_enter where=hearthglen
+isillien: Hearthglen. My town. You defended these walls once, when there was nothing else left.
+> whitemane: I did. It held without you that winter. That should trouble you.
+> isillien: Nothing that holds troubles me, High Inquisitor. Only what gives way.
+
+@ trigger=combat_start foe=grand_crusader_dathrohan
+whitemane: That is the Grand Crusader. Stay your hands!
+> isillien: Look closer, High Inquisitor. His shadow has wings.
+> whitemane: Then it is a demon wearing his face. Purge it!
+
+@ trigger=kill foe=balnazzar
+isillien: I sent my reports to that. For years.
+> whitemane: You sent them to the Grand Crusader. That thing wore his face.
+> isillien: Whitemane. Which of them do you suppose was the mask?

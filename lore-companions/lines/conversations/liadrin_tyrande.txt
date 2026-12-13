@@ -1,0 +1,46 @@
+# Lady Liadrin and Tyrande Whisperwind, in the Classic era: the exiles'
+# daughter and the priestess who watched them leave. Tyrande freed Illidan
+# and saw him take the Skull of Gul'dan; Liadrin's prince now serves him in
+# Outland. Two priestesses whose gods went silent, and who answered silence
+# in opposite ways.
+
+@ trigger=idle
+liadrin: The Amani took my parents when I was a child. Did your people ever fight trolls, High Priestess?
+> tyrande: Long before my birth, my people drove the troll empires out of these lands. The old soldiers still spoke of it when I was young.
+> liadrin: And how did it end?
+> tyrande: It did not end, Liadrin. It changed shape. Make sure your knights know that, so they are never surprised.
+
+@ trigger=zone_enter where=ashenvale
+liadrin: So these are the forests my ancestors left. They are greener than I imagined.
+> tyrande: They were greener still, before the Horde's axes.
+> liadrin: The Horde is not mine, High Priestess. I have no axe in this.
+> tyrande: Your regent writes to Orgrimmar, I am told. One day you may.
+> liadrin: Then I will not cut a tree here, and neither will my knights. That much I can promise.
+> tyrande: It is a small promise. I will hold you to it all the same.
+
+@ trigger=combat_start rank=notable
+tyrande: Hold their eyes, Matriarch. Elune and I will keep you standing.
+> liadrin: Then I will give them a great deal to look at.
+> tyrande: Not too much. Even the goddess has her limits.
+
+@ trigger=idle
+liadrin: Your goddess never abandoned you, Whisperwind?
+> tyrande: Elune has been silent with me, Liadrin. Many times. Silence is not the same as absence. It took me a long time to learn that.
+> liadrin: I did not wait to find out.
+> tyrande: No. You took. I have seen where that road leads. I watched an empire walk it, and drown at the end.
+> liadrin: My people are not Azshara's.
+> tyrande: Every people says so, child. Until the water rises.
+
+@ trigger=idle
+tyrande: Your prince has gone to Illidan, Matriarch. Does he know what Illidan is?
+> liadrin: He knows Illidan offered help when no one else would.
+> tyrande: That is precisely what Illidan does best. I freed him because I believed we needed him.
+> liadrin: And did you?
+> tyrande: ...Yes. That is the trouble. Tell your prince to watch the price, Liadrin. Illidan never names it until it is paid.
+
+@ trigger=zone_enter where=darnassus
+tyrande: Darnassus. Highborne once lived beneath these boughs, before they took ship east and founded your kingdom.
+> liadrin: Exiles. Because they would not give up their magic.
+> tyrande: Because they would not give up what was destroying them. The Well had nearly ended the world.
+> liadrin: And now we have lost our Well too. You must find that fitting.
+> tyrande: I find it sad, Liadrin. I have never once found it fitting.
