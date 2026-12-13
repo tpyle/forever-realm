@@ -1019,9 +1019,23 @@ kept in `characters.lore_companion_character` (096).
   If her summoner logs out, she stays in the party, and the bot module logs her
   back in with them.
 
-**Model.** Her native display is set to the lore creature's every second it
-differs, so anything that restores a player's appearance restores the lore
-model.
+**Look.** The client draws a player from her customization choices and her
+visible item slots, never from a creature model's baked outfit: given only
+Jaina's display, she was a plain human woman (at the model's size, 1.2) in her
+bot gear. So her look is rebuilt from the client's own data for the lore
+display (`tools/lore_companion_looks.py`):
+- **Face, hair, skin:** the creature's `CreatureDisplayInfoOption` choices,
+  set on her character (saved, so only the first time changes anything).
+- **Outfit:** each `NPCModelItemSlotDisplayInfo` piece is a creature-only item
+  display, so each became a look-only hotfix item (098, items 8104125 up, with
+  its own ItemAppearance and ItemModifiedAppearance), drawn in her slot
+  (`Player::SetVisibleItemSlotOverride`, the picture only). World table
+  `lore_companion_look` (099) lists both.
+- **Weapons:** `MainHand`/`OffHand`/`Ranged` in `lore_companion`, the
+  creature's `creature_equip_template`.
+- Her native display is still the creature's (it sets her size). Every second
+  the display, choices and slots are checked and put back if something (a
+  regear, a polymorph ending) changed them.
 
 **Level.** She is always her summoner's level, up and down; the bot module
 only raises a companion, at its setup.
