@@ -34,7 +34,7 @@ INSERT INTO `lore_companion` (`Id`, `Name`, `Surname`, `Title`, `Race`, `Class`,
 ('brigitte', 'Brigitte', 'Abbendis', 'High General Brigitte Abbendis', 1, 2, 1, 10431, 1.0, 'healer', 65, 8, 13104, 12933, 0),
 ('isillien', 'Isillien', '', 'Grand Inquisitor Isillien', 1, 5, 0, 10339, 1.0, 'dps', 258, 9, 12591, 0, 0),
 ('moira', 'Moira', 'Bronzebeard', 'Princess Moira Bronzebeard', 3, 5, 1, 8705, 1.0, 'dps', 258, 10, 0, 0, 0),
-('liadrin', 'Liadrin', '', 'Lady Liadrin, Blood Knight Matriarch', 10, 2, 1, 0, 1.0, 'tank', 66, 11, 19352, 19349, 0);
+('liadrin', 'Liadrin', '', 'Lady Liadrin, Blood Knight Matriarch', 95, 2, 1, 0, 1.0, 'tank', 66, 11, 19352, 19349, 0);
 
 DROP TABLE IF EXISTS `lore_companion_text`;
 CREATE TABLE `lore_companion_text` (

@@ -48,11 +48,12 @@ NPC_SLOTS = {
 # A companion with no lore display in this client (display 0) gets a look built by hand: ChrCustomizationOption ->
 # ChrCustomizationChoice of her own race's model, and real client items (drawn through their own ItemModifiedAppearance)
 # by equipment slot. Her weapons are in lore_companions.py.
-#   Liadrin: blood elf female (ChrModel 20). Ponytail (1781), deep red hair (1803, swatch #BA1C07), fel-green eyes (6587,
-#   #49FF38); the red-and-gold Judgement plate, bare-headed so the hair shows.
+#   Liadrin: High Order Skyborne female (ChrModel 219; blood elves are NPC-only in this client). Ponytail (60998), deep
+#   red hair (61023, swatch #BA1C07), fel-green eyes (61056, #49FF38), no feathers (63029); the red-and-gold Judgement
+#   plate, bare-headed so the hair shows.
 HAND_BUILT = {
     "liadrin": {
-        "options": {121: 1781, 122: 1803, 572: 6587},
+        "options": {9035: 60998, 9036: 61023, 9038: 61056, 9230: 63029},
         "slots": {2: 16953, 4: 16958, 5: 16952, 6: 16954, 7: 16957, 8: 16951, 9: 16956},
     },
 }
