@@ -1,0 +1,90 @@
+# Lady Jaina Proudmoore and High Inquisitor Whitemane, in the Classic era.
+# Whitemane serves Grand Crusader Dathrohan from the Scarlet Monastery and
+# raises Mograine when he falls; she distrusts mages and Horde-friendly
+# Theramore. Jaina pities the Crusade's grief and fears its certainty.
+# Mutual, wary respect against the Scourge.
+
+@ trigger=zone_enter where=stratholme
+whitemane: Stratholme. You were here, Proudmoore, the day the prince put it to the sword.
+> jaina: I was. I left before he began. I've spent years wondering if I should have stayed and stopped him.
+> whitemane: You could not have stopped him.
+> jaina: That's... surprisingly kind of you, Whitemane.
+> whitemane: It is not kindness. The grain was already in the bread. Someone had to burn it. I only wish it had been someone else.
+
+@ trigger=zone_enter where=stratholme
+jaina: The Crusade holds the Bastion here, I'm told, a few streets from the Scourge.
+> whitemane: The Grand Crusader holds it. Every street we keep is a street the dead do not.
+> jaina: And every street they keep has people in it who used to live here.
+> whitemane: Used to, Proudmoore. That is the whole of it.
+
+@ trigger=idle
+whitemane: Theramore sits beside the orcs, I am told. You trade with them.
+> jaina: We do. Fish, timber, the occasional apology.
+> whitemane: The orcs began all of this. The camps, the portal, the demons.
+> jaina: And Thrall's people bled beside mine at Hyjal against the Legion that started it. History's longer than you'd like it to be.
+> whitemane: History is short where I stand, Proudmoore. It ends at the plague.
+
+@ trigger=idle
+jaina: The Crusade is very certain, Whitemane.
+> whitemane: The Crusade is right. That is a different thing.
+> jaina: You've purged a great many people you weren't sure of.
+> whitemane: I was sure of every one, Proudmoore. That is the burden.
+> jaina: No. That's the danger. Arthas was sure, too.
+
+@ trigger=idle
+whitemane: Dalaran taught the prince's necromancer his first spells. Kel'Thuzad was one of yours.
+> jaina: He was. And Antonidas threw him out for it, years before the plague.
+> whitemane: Too late, and too gently. The Crusade would not have been so patient.
+> jaina: No. The Crusade would have burned the whole library to be sure of him. I'd rather keep the library and watch more carefully.
+
+@ trigger=idle
+jaina: There are rumours about your Grand Crusader, Whitemane. Strange ones, out of Stratholme.
+> whitemane: There are always rumours. The dead tell them, and the faithless repeat them.
+> jaina: I only mean be careful whom you follow. I followed a prince once.
+> whitemane: Dathrohan is no prince, Proudmoore. He is the Light's sword. Do not speak of him again.
+
+@ trigger=zone_enter where=scarlet_monastery
+jaina: Your Monastery, Inquisitor. Am I permitted inside, or shall I wait at the gate?
+> whitemane: You walk beside me. That is permission enough. Touch nothing in the library.
+> jaina: Not even to read?
+> whitemane: Especially not to read.
+
+@ trigger=zone_enter where=scarlet_monastery
+whitemane: Mograine keeps the Cathedral doors. If he falls, I raise him. Do not interfere.
+> jaina: Raise him? Whitemane, that's very close to something we spend our days fighting.
+> whitemane: It is the Light, Proudmoore, freely given. Do not compare my champion to the prince's dead.
+
+@ trigger=zone_enter where=hearthglen
+whitemane: Hearthglen. It stood when the rest of Lordaeron fell. It will stand when the dead are ash.
+> jaina: It's a brave town. I'll give the Crusade that much.
+> whitemane: Give it nothing. It was paid for. Every wall of it.
+
+@ trigger=zone_enter where=andorhal
+jaina: Andorhal. Arthas and I came here chasing Kel'Thuzad. The granaries were already full of plague.
+> whitemane: And you went on to Stratholme and left this place to rot.
+> jaina: We went on to Stratholme because the grain had gone there first.
+> whitemane: Then you understand the purge better than you pretend, Proudmoore.
+
+@ trigger=zone_enter where=theramore
+whitemane: So this is Theramore. Orcs on the road and a mage on the throne.
+> jaina: And no Scourge for a sea's width. Don't scowl at the guards, Inquisitor. They're good people.
+> whitemane: I will judge that for myself.
+> jaina: I'd expect nothing less. Try the fish, at least.
+
+@ trigger=zone_enter where=naxxramas
+jaina: Kel'Thuzad's necropolis. He's in there, Whitemane. The man I watched die.
+> whitemane: Then he will die again. And I will see the ashes swept into the sea this time.
+> jaina: On that, for once, we're in perfect agreement.
+
+@ trigger=zone_enter where=tirisfal,undercity
+whitemane: The Forsaken walk freely in Tirisfal, and Theramore says nothing.
+> jaina: Theramore says a great deal, very carefully, to people who would rather not hear it.
+> whitemane: Words. The dead understand fire.
+> jaina: Some of them were Lordaeron's citizens, Whitemane. Your neighbours. Perhaps your family.
+> whitemane: My family I burned myself, Proudmoore. Do not presume to tell me what the dead were.
+
+@ trigger=zone_enter where=lights_hope,eastern_plaguelands
+jaina: The Argent Dawn hold Light's Hope. They've been asking the Crusade for help for a long time.
+> whitemane: The Argent Dawn take the coin of orcs and trolls and call it fellowship.
+> jaina: They also hold the line. I'd have thought that counted for something with you.
+> whitemane: It counts. It is not enough.

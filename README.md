@@ -981,6 +981,81 @@ Delete `server/etc/worldserver.conf.d/`. Restore the databases from
 stopped, just before the deploy), then drop `playerbot`. Check out `trunk` in
 `TrinityCore/`.
 
+### Lore companions
+
+Lore characters you can take questing as party members, a port of the WotLK
+realm's mod-lorecompanions to the bot module. It is only on `bots`.
+
+    .companion list
+    .companion summon jaina          (or whitemane)
+    .companion dismiss [name]
+    .companion say <name> <trigger>  (GM) speak a line for a trigger now
+    .companion reload                (GM) reload the lines
+
+| | class and role | model |
+| --- | --- | --- |
+| Lady Jaina Proudmoore | frost mage, damage | 2970, Ruler of Theramore (creature 4968) |
+| High Inquisitor Whitemane | holy priest, healer | 2043, the Scarlet Monastery (creature 3977) |
+
+**Code.** `TrinityCore/src/modules/LoreCompanions/`, a module of its own. It is
+built only with `-DBUILD_PLAYERBOT_V2=1`, and uses the bot module's services.
+
+**Characters.** Each companion is a character that the bot module's factory
+creates on its pool account, the first time anyone summons her. Her guid is
+kept in `characters.lore_companion_character` (096).
+
+**Summoning.**
+- A summon does what `.bot call` does: it binds her to the summoner
+  (`OwnerRegistry::SetOwner`), queues the bot module's companion setup, and
+  logs her in.
+- The bot module then brings her over, groups her, and from there she follows,
+  fights, heals and loots like any companion.
+- An owned bot is never a world bot, so nothing else logs her in.
+- She is with one player at a time, and never turns a full party into a raid.
+- `.companion dismiss` speaks a goodbye, takes her out of the party and logs her
+  out. She stays bound to her last summoner, so she shows in their `.bot list`,
+  until someone else summons her.
+- A companion out of her summoner's party for `JoinGraceSeconds` is sent home.
+  If her summoner logs out, she stays in the party, and the bot module logs her
+  back in with them.
+
+**Model.** Her native display is set to the lore creature's every second it
+differs, so anything that restores a player's appearance restores the lore
+model.
+
+**Level.** She is always her summoner's level, up and down; the bot module
+only raises a companion, at its setup.
+- Going down: her class's spells above the new level go first, and her talents
+  are reset.
+- Going up: the bot module's level kit runs.
+- Either way the bot module's level hook and talent rule fill her in, and her
+  gear is picked again. Her own XP gain is off.
+
+**Voice.** Lines come from the world tables `lore_companion`,
+`lore_companion_text` and `lore_companion_reply`. `custom-sql/095` is generated
+by `tools/lore_companions.py` from `lore-companions/lines/`.
+- They are written for the Classic era: Jaina rules Theramore, and Whitemane
+  holds the Monastery under Dathrohan. Every later event is left out.
+- Triggers: summon, dismiss, zone or area entered, the summoner's quests
+  accepted and turned in, her combat, kills (hers or the summoner's), her death
+  and revival, the summoner's death, a level gained, and idle.
+- Lines can be filtered by place, foe, creature type, rank, side and company,
+  and a line may open a conversation between the two.
+- Chances and pacing are the `LoreCompanions.*` settings in `apply_config.py`.
+- The bot module's own chatter is kept out of her mouth by a small module
+  patch, `SetSilentBot` in `Bot/BotPersonality.h`. Her personality is made
+  Silent at login, so she still answers orders but makes no small talk of her
+  own.
+
+**Places.** `PLACES` in the generator lists area ids by name, from the console's
+`lookup area`. The 1.60 client has old and new ids (16xxx) for several zones,
+and a name stands for all of them. The early raids (Barrow Deeps, Hyjal Summit)
+have no lines yet: their zone ids aren't known.
+
+**Adding a companion.** Add a row to `COMPANIONS` in `tools/lore_companions.py`,
+write `lore-companions/lines/<id>.txt`, run the generator, apply 095 and
+restart.
+
 ## Configuration
 
 `tools/apply_config.py` writes `server/etc/*.conf` from the stock `.dist`

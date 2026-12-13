@@ -83,6 +83,30 @@ SETTINGS = {
         "ClassStance.AnyStanceSpells": "75",
         # Recipes also use reagents from the character's bank (bank tab and bank bags), from anywhere, as on retail (Spell.cpp).
         "Crafting.ReagentsFromBank": "1",
+        # Lore companions (TrinityCore src/modules/LoreCompanions, custom-sql 095-096; bots build only): `.companion summon
+        # jaina`. The stock .dist has none of these; they are written here so they can be tuned. Chances are percent per
+        # event; a companion speaks at most once per CooldownSeconds (+-50%), a party hears one line per GroupGapSeconds.
+        "LoreCompanions.Enable": "1",
+        "LoreCompanions.MaxPerPlayer": "4",
+        "LoreCompanions.JoinTimeoutSeconds": "90",
+        "LoreCompanions.JoinGraceSeconds": "20",
+        "LoreCompanions.CooldownSeconds": "45",
+        "LoreCompanions.GroupGapSeconds": "12",
+        "LoreCompanions.IdleMinSeconds": "240",
+        "LoreCompanions.IdleMaxSeconds": "480",
+        "LoreCompanions.ReplyDelayMs": "3500",
+        "LoreCompanions.ReplyDelayPerCharMs": "20",
+        "LoreCompanions.Chance.ZoneEnter": "60",
+        "LoreCompanions.Chance.QuestAccept": "30",
+        "LoreCompanions.Chance.QuestComplete": "45",
+        "LoreCompanions.Chance.Combat": "10",
+        "LoreCompanions.Chance.CombatNotable": "60",
+        "LoreCompanions.Chance.Kill": "6",
+        "LoreCompanions.Chance.KillNotable": "60",
+        "LoreCompanions.Chance.Death": "100",
+        "LoreCompanions.Chance.Revived": "80",
+        "LoreCompanions.Chance.AllyDown": "80",
+        "LoreCompanions.Chance.Idle": "100",
         "WorldScale.Aggro.LevelsBelow": "5",
         # Upstream 0.1.39's dungeon carry block compares the party's highest level with the creature's own vanilla level, not the
         # scaled one: with WorldScale.Dungeons every dungeon below the player would pay no kill experience. Off.
