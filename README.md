@@ -813,6 +813,23 @@ never started a server, so steps 4 and 5 only turned up during the deploy:
 5. Stop it, run `tools/rerun_custom_sql.sh` (it lists the tables that
    changed: those upstream had overwritten), start again.
 
+The 2026-12-13 merge (WoW Forever 0.1.42.1, client build 71346; trunk merge
+`4b3e346338`, bots merges `40326c8760` of upstream `forever-bots` and
+`bbed485dfa` of trunk; 1 auth, 2 characters, 20 hotfixes and 157 world files)
+had one conflict, in `WorldSession::SendAccountDataTimes`. Upstream now sends a
+fresh time for the per-character bindings on 71139+ clients. Ours already does
+that for every account data type, so ours stays, on upstream's `now`. On
+`bots`, `Pet.cpp` also conflicted: upstream's pending Revive Pet sits next to
+our `LearnOwnerBeastTraining` call (both kept). `bots` merged
+`upstream/forever-bots` first and `trunk` after, which avoided conflicts
+between upstream's own two branches in `NOTICE.md`. `rerun_custom_sql.sh`
+changed nothing, and the updater re-ran nothing at the first start. 71346 was
+already in `Realm.AlsoAcceptBuilds`. Upstream's new defaults are kept:
+`Classic.ForeverCreatureHealth` 1 (live mob health),
+`Rate.PetHappiness.Decay` 0, and `Transmog.IgnoreLevelRequirement` 0. The
+characters file removing Blessing of Salvation and Light found no character
+that had them.
+
 The 2026-12-11 merge (WoW Forever 0.1.41, client build 71309, 5 commits,
 merge `60636ed315`; 1 auth, 2 characters, 20 hotfixes and 236 world files)
 had one conflict, in `Player::LearnSkillRewardedSpells`: upstream now skips
