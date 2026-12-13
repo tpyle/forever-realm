@@ -59,7 +59,7 @@ ROLLBACK = ROOT / "custom-sql" / "095_lore_companions.rollback.sql"
 #   spec:    a Classic spec id in the bot module's retail numbering (64 Frost mage, 257 Holy priest)
 COMPANIONS = [
     ("jaina",     "Jaina",     "Proudmoore", "Lady Jaina Proudmoore",      1, 8, 1, 2970, 1.0, "dps",    64,  1),
-    ("whitemane", "Whitemane", "",           "High Inquisitor Whitemane",  1, 5, 1, 2043, 1.0, "healer", 257, 2),
+    ("whitemane", "Sally",     "Whitemane",  "High Inquisitor Whitemane",  1, 5, 1, 2043, 1.0, "healer", 257, 2),
 ]
 
 TRIGGERS = {

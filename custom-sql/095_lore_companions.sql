@@ -22,7 +22,7 @@ CREATE TABLE `lore_companion` (
 
 INSERT INTO `lore_companion` (`Id`, `Name`, `Surname`, `Title`, `Race`, `Class`, `Gender`, `DisplayId`, `Scale`, `Role`, `Spec`, `SortOrder`) VALUES
 ('jaina', 'Jaina', 'Proudmoore', 'Lady Jaina Proudmoore', 1, 8, 1, 2970, 1.0, 'dps', 64, 1),
-('whitemane', 'Whitemane', '', 'High Inquisitor Whitemane', 1, 5, 1, 2043, 1.0, 'healer', 257, 2);
+('whitemane', 'Sally', 'Whitemane', 'High Inquisitor Whitemane', 1, 5, 1, 2043, 1.0, 'healer', 257, 2);
 
 DROP TABLE IF EXISTS `lore_companion_text`;
 CREATE TABLE `lore_companion_text` (
