@@ -57,9 +57,11 @@ ROLLBACK = ROOT / "custom-sql" / "095_lore_companions.rollback.sql"
 #            Theramore (creature 4968); 2043 is High Inquisitor Whitemane in the Scarlet Monastery (creature 3977)
 #   role:    dps | healer | tank, the bot module's companion role
 #   spec:    a Classic spec id in the bot module's retail numbering (64 Frost mage, 257 Holy priest)
+#   weapons: main hand, off hand, ranged: the item ids drawn in her hands, the lore creature's (creature_equip_template), 0 none.
+#            Her armour slots are drawn empty, so the lore model's own outfit shows; her real gear still does the fighting.
 COMPANIONS = [
-    ("jaina",     "Jaina",     "Proudmoore", "Lady Jaina Proudmoore",      1, 8, 1, 2970, 1.0, "dps",    64,  1),
-    ("whitemane", "Sally",     "Whitemane",  "High Inquisitor Whitemane",  1, 5, 1, 2043, 1.0, "healer", 257, 2),
+    ("jaina",     "Jaina",     "Proudmoore", "Lady Jaina Proudmoore",      1, 8, 1, 2970, 1.0, "dps",    64,  1, 2177, 12869, 0),
+    ("whitemane", "Sally",     "Whitemane",  "High Inquisitor Whitemane",  1, 5, 1, 2043, 1.0, "healer", 257, 2, 7826, 0,     0),
 ]
 
 TRIGGERS = {
@@ -380,10 +382,13 @@ def main():
         "  `Spec` INT UNSIGNED NOT NULL DEFAULT 0 COMMENT 'Classic spec id (retail numbering), 0 = the bot module picks',",
         "  `SortOrder` TINYINT UNSIGNED NOT NULL DEFAULT 0,",
         "  `Enabled` TINYINT UNSIGNED NOT NULL DEFAULT 1,",
+        "  `MainHand` INT UNSIGNED NOT NULL DEFAULT 0 COMMENT 'item drawn in her main hand (the lore creature''s), 0 none',",
+        "  `OffHand` INT UNSIGNED NOT NULL DEFAULT 0,",
+        "  `Ranged` INT UNSIGNED NOT NULL DEFAULT 0,",
         "  PRIMARY KEY (`Id`)",
         ") ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;",
         "",
-        "INSERT INTO `lore_companion` (`Id`, `Name`, `Surname`, `Title`, `Race`, `Class`, `Gender`, `DisplayId`, `Scale`, `Role`, `Spec`, `SortOrder`) VALUES",
+        "INSERT INTO `lore_companion` (`Id`, `Name`, `Surname`, `Title`, `Race`, `Class`, `Gender`, `DisplayId`, `Scale`, `Role`, `Spec`, `SortOrder`, `MainHand`, `OffHand`, `Ranged`) VALUES",
         ",\n".join("(" + ", ".join(sql(v) for v in c) + ")" for c in COMPANIONS) + ";",
         "",
         "DROP TABLE IF EXISTS `lore_companion_text`;",

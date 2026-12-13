@@ -17,12 +17,15 @@ CREATE TABLE `lore_companion` (
   `Spec` INT UNSIGNED NOT NULL DEFAULT 0 COMMENT 'Classic spec id (retail numbering), 0 = the bot module picks',
   `SortOrder` TINYINT UNSIGNED NOT NULL DEFAULT 0,
   `Enabled` TINYINT UNSIGNED NOT NULL DEFAULT 1,
+  `MainHand` INT UNSIGNED NOT NULL DEFAULT 0 COMMENT 'item drawn in her main hand (the lore creature''s), 0 none',
+  `OffHand` INT UNSIGNED NOT NULL DEFAULT 0,
+  `Ranged` INT UNSIGNED NOT NULL DEFAULT 0,
   PRIMARY KEY (`Id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-INSERT INTO `lore_companion` (`Id`, `Name`, `Surname`, `Title`, `Race`, `Class`, `Gender`, `DisplayId`, `Scale`, `Role`, `Spec`, `SortOrder`) VALUES
-('jaina', 'Jaina', 'Proudmoore', 'Lady Jaina Proudmoore', 1, 8, 1, 2970, 1.0, 'dps', 64, 1),
-('whitemane', 'Sally', 'Whitemane', 'High Inquisitor Whitemane', 1, 5, 1, 2043, 1.0, 'healer', 257, 2);
+INSERT INTO `lore_companion` (`Id`, `Name`, `Surname`, `Title`, `Race`, `Class`, `Gender`, `DisplayId`, `Scale`, `Role`, `Spec`, `SortOrder`, `MainHand`, `OffHand`, `Ranged`) VALUES
+('jaina', 'Jaina', 'Proudmoore', 'Lady Jaina Proudmoore', 1, 8, 1, 2970, 1.0, 'dps', 64, 1, 2177, 12869, 0),
+('whitemane', 'Sally', 'Whitemane', 'High Inquisitor Whitemane', 1, 5, 1, 2043, 1.0, 'healer', 257, 2, 7826, 0, 0);
 
 DROP TABLE IF EXISTS `lore_companion_text`;
 CREATE TABLE `lore_companion_text` (
