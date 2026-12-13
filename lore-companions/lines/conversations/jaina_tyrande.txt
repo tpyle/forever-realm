@@ -1,0 +1,73 @@
+# Lady Jaina Proudmoore and Tyrande Whisperwind, in the Classic era. Allies
+# of Mount Hyjal and neighbours in Kalimdor, who agree on almost everything
+# except the Horde. Tyrande rules Darnassus while Malfurion sleeps in the
+# Dream; Jaina keeps Theramore's peace with Thrall, and the Warsong keep
+# cutting Ashenvale between them.
+
+@ trigger=idle
+tyrande: The Warsong cut another grove in Ashenvale this month, Jaina. Your friend Thrall says he cannot stop them.
+> jaina: He's trying. The Warsong answer to their own chieftains first, and Thrall is a long way off in Orgrimmar.
+> tyrande: Then Thrall should come to Ashenvale and look at the stumps. Some of those trees were saplings when the Well burned.
+> jaina: I'll tell him. Though I suspect he'd rather hear it from you.
+> tyrande: He shall. Elune willing, before the next grove falls, and not after.
+
+@ trigger=idle
+jaina: Do you sleep, Tyrande? I've never once seen you do it.
+> tyrande: I keep the goddess's hours. I rest by day, when I can. It is seldom.
+> jaina: That explains the night elves I meet in Theramore, wandering about the docks at midnight looking puzzled that the shops are shut.
+> tyrande: Your shops keep very short hours, Jaina. We have noticed.
+
+@ trigger=idle
+tyrande: You were barely more than a girl at Hyjal, Jaina. Leading refugees, holding a line with orcs. I did not expect you to live.
+> jaina: Neither did I, most days.
+> tyrande: I spoke to Elune for you the night before the end. I have never told you that.
+> jaina: ...Then I suppose I owe the goddess a thank-you letter. Or you a very good dinner.
+> tyrande: The dinner. Elune does not read letters.
+
+@ trigger=idle
+jaina: Any word from Malfurion, Tyrande?
+> tyrande: The Dream holds him still. His body lies in Moonglade, and the druids tell me he is only sleeping.
+> jaina: And do you believe them?
+> tyrande: I believe him. He has never yet failed to come back to me. He has only ever been late.
+
+@ trigger=idle
+jaina: The Kirin Tor ask me about Teldrassil. They say the Aspects never blessed it.
+> tyrande: The Kirin Tor are well informed. They are less well mannered.
+> jaina: I told them it was none of their business. Is it all right, Tyrande? The tree?
+> tyrande: Fandral says it is. The timberlings say otherwise. I listen to both, and I pray.
+
+@ trigger=zone_enter where=darnassus
+tyrande: Welcome to Darnassus, Jaina. Mind the edges. It is a long way down.
+> jaina: It's beautiful. And very high. I'm trying not to look.
+> tyrande: You held the slopes of Hyjal while Archimonde climbed them. I think you can manage a branch.
+> jaina: That was different. I was too busy being terrified of him to notice the height.
+
+@ trigger=zone_enter where=hyjal,summit_of_eternity
+jaina: I can still hear the camps burning. The sound of him coming up the mountain.
+> tyrande: I hoped never to hear that sound again. Nordrassil gave everything it had here.
+> jaina: Your people gave it, Tyrande. Your immortality, all of it, to stop him.
+> tyrande: And yours gave their homes and their dead. Hyjal took from everyone. That is why it held.
+
+@ trigger=zone_enter where=theramore
+tyrande: So this is Theramore. Stone walls, a harbour, and orcs on the road who do not draw steel. I had heard of it. I did not quite believe it.
+> jaina: It took a great deal of tea and a great many very dull letters.
+> tyrande: Most peace does. Your father would not have understood it.
+> jaina: No. But I like to think he'd have come round, eventually. He was stubborn, not stupid.
+
+@ trigger=zone_enter where=ashenvale,astranaar
+jaina: I've tried to mediate in Ashenvale, you know. Your Sentinels think I favour the orcs.
+> tyrande: And the orcs think you favour my Sentinels. That is how one knows a mediator is honest.
+> jaina: Or that she's failing on both fronts at once.
+> tyrande: Both can be true, Jaina. Keep trying. It is more than anyone else has done.
+
+@ trigger=zone_enter where=blackfathom_deeps
+jaina: A temple of Elune, and the Twilight's Hammer praying in it. I thought you'd be furious.
+> tyrande: I am furious. It does not show on my people. We had ten thousand years to practise.
+> jaina: Remind me never to make you angry.
+> tyrande: You never have. You only ever made me worry. That is far worse.
+
+@ trigger=zone_enter where=felwood
+jaina: Malfurion's brother came through here, didn't he? Illidan. I never met him.
+> tyrande: He took the Skull of Gul'dan in these woods, and the demon's power with it. I freed him from his prison. I thought we needed him.
+> jaina: Where is he now?
+> tyrande: Malfurion sent him away. I do not know where. I do not ask, and I would be grateful if you did not either.

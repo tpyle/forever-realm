@@ -996,6 +996,7 @@ realm's mod-lorecompanions to the bot module. It is only on `bots`.
 | --- | --- | --- |
 | Lady Jaina Proudmoore | frost mage, damage | 2970, Ruler of Theramore (creature 4968) |
 | High Inquisitor Whitemane | holy priest, healer | 2043, the Scarlet Monastery (creature 3977) |
+| High Priestess Tyrande Whisperwind | holy priest, healer | 7274, Darnassus (creature 7999) |
 
 **Code.** `TrinityCore/src/modules/LoreCompanions/`, a module of its own. It is
 built only with `-DBUILD_PLAYERBOT_V2=1`, and uses the bot module's services.

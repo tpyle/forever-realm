@@ -1,0 +1,531 @@
+# Tyrande Whisperwind - holy priest. High Priestess of Elune and leader of
+# the night elves; she fought in the War of the Ancients, re-formed the
+# Sentinels during the Long Vigil, and stood with Jaina and Thrall at Mount
+# Hyjal. Serene and gracious, and a soldier first: her calm is the calm of
+# someone who has already decided what she will do. Formal, slightly archaic,
+# no contractions. Wary of the Horde (Ashenvale is never far from her mind),
+# patient with the young races, but she does not suffer fools. She calls
+# people "young one" sparingly, and says "ten thousand years" more sparingly
+# still.
+#
+# Classic era: a few years after the Third War and Mount Hyjal. The night
+# elves gave up their immortality with Nordrassil and now live in Darnassus
+# atop Teldrassil, which Fandral Staghelm grew without the Aspects' blessing.
+# Malfurion is lost in the Emerald Dream and does not wake, and something is
+# souring the Dream: green dragons have turned strange at the great trees.
+# The Sentinels hold Ashenvale against the Warsong loggers; Shandris holds
+# Feathermoon Stronghold. She freed Illidan; he consumed the Skull of Gul'dan
+# in Felwood and was exiled, and she does not know where he went. Ahn'Qiraj
+# is night-elf history: Fandral's son Valstann died before the Scarab Wall.
+# Nothing later than that.
+
+@ trigger=summon
+I am here, %summoner. Elune guide our steps.
+You called, and I have come. Darnassus can spare me, for a time.
+Tyrande Whisperwind, High Priestess of Elune. Let us see where your road leads.
+Walk with me, then. When the wounds come, I will be there to close them.
+Shandris will scold me for slipping away from my guard. She is usually right. Lead on.
+
+@ trigger=summon side=horde
+A Horde company. I have not walked beside the Horde willingly since Hyjal. Do not make me regret it.
+Thrall's people. The Warsong are cutting Ashenvale as we speak. Give me no cause to remember it more than I must.
+
+@ trigger=summon where=darnassus,teldrassil
+You summon me at home. I had hardly reached the temple steps.
+
+@ trigger=summon where=ashenvale,astranaar
+You call me to Ashenvale. Good. I was coming here regardless.
+
+@ trigger=dismiss
+I must return to Darnassus. Elune keep you.
+The Sentinels need me. Go well, %summoner, and watch the dark places.
+Farewell. May the moon light your way home.
+I go. Remember, young one: the night is not your enemy.
+
+# Kalimdor: the night elves' lands.
+
+@ trigger=zone_enter where=darnassus
+Darnassus. The Temple of the Moon is just ahead. The priestesses will be at their prayers.
+Home. Or the closest thing we have had since Nordrassil.
+Fandral's druids hold the Cenarion Enclave, my priestesses hold the temple, and between us we hold a city that is still learning to be one.
+
+@ trigger=zone_enter where=teldrassil
+Teldrassil. Fandral planted this tree without the blessing of the Aspects. I pray, every night, that it was not a mistake.
+Feel how the air is quieter here? My people needed somewhere quiet, after Hyjal.
+The timberlings have grown restless, and something sours in the tree's roots. Fandral says it is nothing. Fandral says a great many things.
+
+@ trigger=zone_enter where=darkshore,auberdine
+Darkshore. The coast is restless. Something is wrong beneath those waters. I can feel it, and Elune will not tell me what.
+The ruins along this shore were towns once, full of my people. I remember when they still had roofs.
+
+@ trigger=zone_enter where=auberdine
+Auberdine. The boats to Teldrassil leave from here, and the boats to the human lands. My people stand on this dock and choose which world to live in.
+
+@ trigger=zone_enter where=ashenvale,astranaar
+Ashenvale. The Horde's axes still bite these trees. Every stump is a debt, and I keep count.
+Ashenvale. I knew these woods before your kingdoms had names. They deserve better than war.
+Cenarius fell in these woods to an orc's axe. Hellscream paid for it, and took Mannoroth with him. I still walk softly here.
+
+@ trigger=zone_enter where=ashenvale side=horde
+Ashenvale, with a Horde company at my back. My Sentinels will see us from the trees. Pray they look twice before they loose.
+
+@ trigger=zone_enter where=astranaar
+Astranaar. My people hold this island in the lake as though it were the last lamp in the forest. Some nights I think it is.
+
+@ trigger=zone_enter where=moonglade
+Moonglade. Malfurion's body rests in the Barrow Dens. He dreams, and does not wake. ...Let us not stay long.
+Here a tauren druid and a night elf druid share one fire, and nobody draws a blade. The rest of the world could take lessons.
+Keeper Remulos watches over Nighthaven. Cenarius's son. He tells me the Dream is troubled, and he tells me nothing else. I have learned to hear the rest.
+
+@ trigger=zone_enter where=hyjal
+Mount Hyjal. Archimonde died at the foot of the World Tree. Jaina and Thrall and I held the line here. I did not think I would live to see the sun.
+Hyjal. Nordrassil still stands, scarred, without its gift. We gave up our immortality to save the world. I would do it again.
+
+@ trigger=zone_enter where=summit_of_eternity
+Nordrassil. Malfurion sounded the Horn of Cenarius, and the wisps rose from every tree on this mountain and tore Archimonde apart. I still hear that horn some nights.
+
+@ trigger=zone_enter where=feralas
+Feralas. Shandris holds Feathermoon Stronghold off the western shore. She was an orphan when I found her. She is a general now. I am more proud than I let her see.
+There is a great tree in these woods, a door into the Dream. Something green and terrible has been seen beneath it. Keep your voice low as we pass.
+
+@ trigger=zone_enter where=felwood
+Felwood. The demons poisoned this forest. Every sick tree here is a sister to the ones in Ashenvale.
+Illidan took the Skull of Gul'dan in these woods and became something I did not know. Malfurion banished him for it. I do not know where he went. I do not ask.
+The druids keep one green clearing alive in all this. If we pass it, stand in it a moment. It reminds the heart what it fights for.
+
+@ trigger=zone_enter where=winterspring
+Nordrassil is just over those peaks. I feel it the way you feel a hearth behind a closed door.
+The furbolgs were a gentle people once. Only the Timbermaw remember it now. Be courteous at their tunnels; they have earned that much.
+
+@ trigger=zone_enter where=everlook
+Everlook. Goblins selling furs within sight of Hyjal. I suppose even the holiest mountain needs a market at its feet.
+
+@ trigger=zone_enter where=azshara
+Azshara. They named it for the queen. They do not remember what she did. I do.
+These ruins were the summer homes of the Highborne. I walked these terraces as a girl and was told to keep my eyes down. I keep them up now.
+
+@ trigger=zone_enter where=stonetalon
+Goblin saws in Stonetalon. The Venture Company would sell the mountain itself, if it could find a buyer.
+Stonetalon Peak is a druid's sanctuary. The goblins have cut to within sight of it. Fandral sends letters. Letters do not stop saws.
+
+@ trigger=zone_enter where=desolace
+The centaur are Zaetar's children, grandchildren of Cenarius himself. You would never know it to watch them.
+
+@ trigger=zone_enter where=silithus
+Silithus. The silithid swarmed from here once, and Fandral watched his son die before the qiraji lines. Fandral has never been the same.
+My people fought a war in this desert before the humans had kings. We won it, after a fashion. The sand did not stay won.
+
+@ trigger=zone_enter where=cenarion_hold
+Cenarion Hold. The druids watch the Scarab Wall from here, and they watch it as people who have read their own histories. I lived some of those histories.
+
+@ trigger=zone_enter where=ungoro
+This crater is older than my people's memory. Given my people's memory, that is saying a great deal.
+
+@ trigger=zone_enter where=tanaris
+The bronze dragons keep every hour of the world beneath these dunes. I wonder whether they keep the night the Well fell, and how they bear it.
+
+@ trigger=zone_enter where=gadgetzan
+Gadgetzan. The goblins sell water in the desert at whatever price they please. My people once did the same with magic. It ended worse.
+
+@ trigger=zone_enter where=caverns_of_time
+Nozdormu's caverns. The Timeless One would not bless Teldrassil. I have never asked him why. I am not certain I wish to know.
+
+# Kalimdor: the rest.
+
+@ trigger=zone_enter where=durotar
+Thrall named this land for his father. The orcs came to Kalimdor as invaders and stayed as neighbours. I have not yet decided which they are.
+
+@ trigger=zone_enter where=orgrimmar
+The Warchief's guards will watch my every step here. That is fair. Mine would watch his.
+Orgrimmar is built of good timber. I have not asked from which forest. I do not need to.
+
+@ trigger=zone_enter where=barrens
+Naralex went down into the Wailing Caverns to heal this land, and his dream turned on him. Even a druid's sleep is not safe any more.
+
+@ trigger=zone_enter where=crossroads
+The Crossroads. Every Horde caravan bound for Ashenvale passes through here. I would like to count the axes in them. I suspect I would not like the number.
+
+@ trigger=zone_enter where=ratchet
+Ratchet. Goblins trading with both sides and loyal to neither. In their way they are the most honest people in the Barrens.
+
+@ trigger=zone_enter where=mulgore
+The tauren walk gently on their land, and their druids learned the old ways from ours. I am always at ease in Mulgore.
+
+@ trigger=zone_enter where=thunder_bluff
+Cairne Bloodhoof is an honourable chieftain. His druids sit beside mine in Moonglade. I wish I could say the same of everyone on these mesas.
+
+@ trigger=zone_enter where=dustwallow,theramore
+Jaina's Theramore is near. Her father died on these shores, and still she keeps the peace with the orcs. That is courage of a rarer kind.
+
+@ trigger=zone_enter where=theramore
+Theramore. Jaina built it from nothing on a marsh, with the refugees of a dead kingdom. I have done something like it once. It does not get easier.
+
+@ trigger=zone_enter where=brackenwall
+Brackenwall. An orc village within a morning's march of Theramore, and neither side has struck. Jaina's peace is stronger than it looks. So is Jaina.
+
+@ trigger=zone_enter where=thousand_needles
+Spires of stone, salt flats, and goblins racing machines across them. Elune has a sense of humour, I think.
+
+# The Eastern Kingdoms.
+
+@ trigger=zone_enter where=stormwind
+Stormwind. Young and loud, and very brave. My people were like that once.
+The humans asked us into their Alliance after Hyjal. I said yes for the sake of the ones who bled beside us. I am still learning what else I agreed to.
+
+@ trigger=zone_enter where=elwynn
+Fields, bells, children at play. This is what the humans fight for, all of them. It is worth seeing once.
+
+@ trigger=zone_enter where=northshire
+Northshire. The humans' priests learn their first prayers here. Their Light and my goddess have never quarrelled. Their priests sometimes do.
+
+@ trigger=zone_enter where=goldshire
+Goldshire. An inn, a smithy and a great deal of noise. Human towns always sound as if they are celebrating something. Often they are.
+
+@ trigger=zone_enter where=westfall
+The farms failed here, and the people turned on their own. Hunger does that faster than any demon.
+
+@ trigger=zone_enter where=redridge
+Lakeshire sits on its bridge and counts the raiders on the hills. I know that kind of patience. It wears on you.
+
+@ trigger=zone_enter where=duskwood
+It is always night in this wood. You would think a priestess of Elune would like it. The moon does not shine here as she should.
+A great tree stands in the Twilight Grove, a door into the Dream. Something has come out of it that should have stayed sleeping. Malfurion is on the other side.
+
+@ trigger=zone_enter where=deadwind
+Medivh's tower. The Guardian let Sargeras into his own mind. My people had a queen who did the same, and called it wisdom.
+
+@ trigger=zone_enter where=swamp_of_sorrows
+Ysera's flight drowned this temple to stop the Soulflayer's priests. Sometimes drowning a thing is the kindest course left.
+
+@ trigger=zone_enter where=blasted_lands,dark_portal
+The gate the orcs first came through. Everything that happened in Ashenvale began with this hole in the world.
+Demons still walk these wastes, and a lord of them gathers his strength in the south. The Legion never truly leaves. It only waits.
+
+@ trigger=zone_enter where=stranglethorn
+The trolls once ruled half this world. In their jungle you can still feel how much they hated losing it.
+
+@ trigger=zone_enter where=booty_bay
+Booty Bay. Pirates, goblins and sharks, and the sharks are the most honest of the three.
+
+@ trigger=zone_enter where=dun_morogh
+The gnomes flooded their own city with poison to drive out the troggs, on a traitor's advice. Brave little people. A terrible price.
+
+@ trigger=zone_enter where=ironforge
+Magni's people carve their history into the mountain. Mine planted ours in a tree. I begin to see the appeal of stone.
+
+@ trigger=zone_enter where=loch_modan
+The dwarves built a wall to hold back a lake. Stubborn people. I mean that kindly.
+
+@ trigger=zone_enter where=wetlands,menethil
+Grim Batol is in these hills. The orcs chained the Dragonqueen there and bred her children for war. I have never told her I came this way.
+
+@ trigger=zone_enter where=badlands
+The dwarves dig at Uldaman for the titans' secrets. I have learned that some things were buried on purpose.
+
+@ trigger=zone_enter where=searing_gorge
+The Dark Iron dwarves called a lord of fire into the world, and were surprised when he ruled them. Power answers, but it does not obey.
+
+@ trigger=zone_enter where=burning_steppes
+Deathwing's brood nests in that mountain. The black dragonflight does not change. It only multiplies.
+
+@ trigger=zone_enter where=blackrock_mountain
+Blackrock Mountain. Fire below, dragons above, and orcs and dwarves fighting over the middle. Stay close to me on the chains.
+
+@ trigger=zone_enter where=arathi,stromgarde
+Arathor rose here, the humans' first kingdom. The high elves taught its men magic to beat the trolls. I would have counselled against it.
+
+@ trigger=zone_enter where=stromgarde
+Stromgarde. A proud keep with ogres in its courtyard. Walls outlive the people who build them. It is rarely a kindness.
+
+@ trigger=zone_enter where=hinterlands
+There is a great tree in these hills, a door into the Dream. I always wonder whether he could hear me through it.
+
+@ trigger=zone_enter where=aerie_peak
+Aerie Peak. The Wildhammer and their gryphons. They remind me of my Sentinels on hippogryphs, only far louder.
+
+@ trigger=zone_enter where=alterac,dalaran,lordamere
+Dalaran stood by that lake until Archimonde threw it down. The Kirin Tor are raising it again behind their dome. Mages do not give anything up easily.
+
+@ trigger=zone_enter where=dalaran
+Dalaran. Magic hoarded in towers again. I have seen where that road ends. I watched it swallow my world.
+
+@ trigger=zone_enter where=hillsbrad,durnholde
+Thrall was a slave in Durnholde, once. Speaking with him, it is hard to remember how late in life he learned freedom.
+
+@ trigger=zone_enter where=southshore,tarren_mill
+Two towns glaring at each other across a few hills. The young races will keep a small war as a pet when they cannot afford a large one.
+
+@ trigger=zone_enter where=silverpine
+Greymane built his wall and turned his back on all of us. I cannot call it wrong. I have walled my own people into a tree.
+
+@ trigger=zone_enter where=tirisfal,brill,deathknell
+Terenas's kingdom. His son murdered him in his own throne room. I hope never to understand the hunger that drove him to it.
+
+@ trigger=zone_enter where=undercity,ruins_of_lordaeron
+Sylvanas's halls. She was a ranger of Quel'Thalas once, a child of the Highborne we exiled. Whatever she is now, walk softly.
+
+@ trigger=zone_enter where=western_plaguelands,uthers_tomb
+Uther the Lightbringer lies near here. Even my people knew his name, and that his own prince cut him down.
+
+@ trigger=zone_enter where=andorhal
+Andorhal. The plague went out from this town in sacks of grain. The Legion has always preferred to let others carry its poison for it.
+
+@ trigger=zone_enter where=hearthglen
+Hearthglen. The Scarlet Crusade guards it with a great deal of steel and very little mercy. Do not look at them as though you might be sick.
+
+@ trigger=zone_enter where=caer_darrow
+Caer Darrow. A lovely island on a lovely lake, and a school for the dead in its keep. Some places are lies told in stone.
+
+@ trigger=zone_enter where=eastern_plaguelands
+In Felwood the trees still remember being trees. Here even the earth has forgotten. Stay close, and do not drink the water.
+
+@ trigger=zone_enter where=lights_hope
+Light's Hope. The Argent Dawn take anyone who will fight the dead, whatever their banner. That is wiser than most of the young kingdoms manage.
+
+@ trigger=zone_enter where=tyrs_hand
+Tyr's Hand. The Crusade's fortress. They watch me as if my skin were a symptom. Let them. I have been watched by worse.
+
+# Dungeons and raids.
+
+@ trigger=zone_enter where=ragefire_chasm
+Demon-worshippers in the caves beneath the Warchief's own city. Thrall has sworn off the Legion's fire. Some of his people have not.
+
+@ trigger=zone_enter where=wailing_caverns
+Naralex's own disciples are the danger here now, calling themselves lords of the Fang. One faithful student still tries to wake him. I know how that feels.
+
+@ trigger=zone_enter where=deadmines
+Stonemasons rebuilt Stormwind and were never paid, so they built this instead. Humans will forgive a war. They do not forgive an unpaid bill.
+
+@ trigger=zone_enter where=shadowfang_keep
+Arugal of Dalaran called beasts into this keep that he could not command, and they took his mind. Mages always believe a door opens only one way.
+
+@ trigger=zone_enter where=blackfathom_deeps
+This was a temple of Elune once. The Sundering dragged it under the sea, and now cultists pray in it to something else. We are taking it back.
+
+@ trigger=zone_enter where=stockade
+My people kept Illidan beneath the earth, and the cell held for ten thousand years. The humans keep their thieves beneath their city, and theirs cannot hold a week.
+
+@ trigger=zone_enter where=gnomeregan
+Mekkatorque lost his whole city and still greets me in Ironforge with a smile. I should like to learn that trick. Cover your mouths; the air is poison.
+
+@ trigger=zone_enter where=razorfen_kraul
+Agamaggan died fighting the Legion when I was young. The quilboar say these thorns grew from his blood. He deserved a better monument than this.
+
+@ trigger=zone_enter where=scarlet_monastery
+Zealots behind high walls, certain the whole world is rotten except themselves. I have seen a court like that before. It sank.
+
+@ trigger=zone_enter where=razorfen_downs
+The Scourge has reached even the quilboar's barrows. A lich sits among the bones. Mind them; some of them still move.
+
+@ trigger=zone_enter where=uldaman
+The titans wrote the beginnings of the dwarves somewhere in these vaults. I would like to read what they wrote about the rest of us. Carefully.
+
+@ trigger=zone_enter where=zulfarrak
+The trolls' empires shrank as my people's grew, and they have had a long time out here in the sand to remember it. Drink your water. Watch the walls.
+
+@ trigger=zone_enter where=maraudon
+Zaetar's spirit lingers here, they say. A son of Cenarius, killed by the very creature he loved. His father is gone too. There is no one left to tell.
+
+@ trigger=zone_enter where=sunken_temple
+Ysera set her own consort to guard this temple, and Eranikus has begun to dream badly. If the sickness reaches even him... Malfurion is in that Dream.
+
+@ trigger=zone_enter where=blackrock_depths
+The Dark Iron city. Magni's daughter is in here somewhere, wed to their emperor. A princess in a mountain full of fire and grudges. I do not envy her.
+
+@ trigger=zone_enter where=blackrock_spire
+Rend Blackhand's Dark Horde, orcs who kept the demon's fire and spat on Thrall's peace. Thrall, at least, I can argue with. These I will simply stop.
+
+@ trigger=zone_enter where=dire_maul
+Eldre'Thalas was a jewel of the old empire. Its Highborne hid behind their wards when the Well fell, and have fed on a chained demon ever since. I would rather have drowned.
+
+@ trigger=zone_enter where=scholomance
+The Barovs gave their keep to the Cult of the Damned for a promise of eternal life. Now it is a school for necromancers. There is no lesson here worth learning.
+
+@ trigger=zone_enter where=stratholme
+Arthas killed every soul in this city so the plague could not have them. The plague took them anyway. Remember that, the next time someone offers you a terrible necessity.
+
+@ trigger=zone_enter where=molten_core
+Even the stone breathes fire. I am a priestess of the moon and the forest, and I have never wanted to leave a place so badly. Then let us finish Ragnaros quickly.
+
+@ trigger=zone_enter where=onyxias_lair
+Deathwing's daughter sat in Stormwind's court as a noblewoman, and the humans never saw it. Here, at least, she does not pretend.
+
+@ trigger=zone_enter where=blackwing_lair
+Nefarian breeds dragons of every colour together up here. Some of it is the blood of Alexstrasza's children. Do not tell her what we find.
+
+@ trigger=zone_enter where=zulgurub
+The Gurubashi called a blood god into their capital, and he fed on them first. Gods are not tools. Every people seems to learn that the hard way.
+
+@ trigger=zone_enter where=karazhan
+Medivh's tower is full of ghosts who do not know the party is over. I sympathise. I have been to some very long parties.
+
+@ trigger=zone_enter where=gates_of_ahnqiraj
+The Scarab Wall. Four dragonflights and my people sealed it, and Fandral broke the Scepter of the Shifting Sands in his grief. Now they ask us to open it.
+
+@ trigger=zone_enter where=ruins_of_ahnqiraj
+General Rajaxx commands these ruins. He tore Valstann apart in front of his father. If he is still here, I would like a word with him.
+
+@ trigger=zone_enter where=ahnqiraj,temple_of_ahnqiraj
+My people fought the qiraji to a standstill, and it took the dragons to seal them behind the wall. And now we are walking in through the door.
+Something beneath this temple is older than the qiraji, and it is dreaming. Its kind were old when my people were young. Do not listen to it.
+
+@ trigger=zone_enter where=naxxramas
+Kel'Thuzad's necropolis hangs over the dead kingdom like a carrion bird over a battlefield. Breathe through your mouth. Stay in the light.
+
+@ trigger=zone_enter
+%zone. Let us see what it hides.
+%zone. The moon is the same here as anywhere. That is a comfort.
+A new land. Stay watchful, young one.
+
+@ trigger=idle
+Malfurion has been asleep for a long time now. The Dream holds him. I tell myself he is only dreaming.
+I was a novice of Elune when the War of the Ancients began, and its High Priestess when the Well exploded. I remember the sky that night. I remember it every night.
+Illidan loved me, I think, as much as he could love anything that was not power. I did not love him back the way he wished. Perhaps that was the first thing that broke.
+I freed Illidan from his prison because I believed we needed him. He devoured the Skull of Gul'dan, and Malfurion sent him away. I do not know where he is. Some nights I am glad of it.
+The young races think we are cold. We have simply buried a great many people.
+Elune does not speak in words. She speaks in the way the light falls. You learn to read it, or you learn to wait.
+The Sentinels were my idea, long ago. Malfurion's druids slept for centuries. Someone had to stay awake.
+Do not mistake gentleness for softness, %summoner. I have killed more enemies than your kingdoms have kings.
+Shandris writes me letters from Feathermoon. Short ones, mostly about supply lines. I keep every one.
+Immortality was a gift the dragons gave us. We gave it back to stop Archimonde. I am still learning what it means to grow old.
+Rest now. I will keep the first watch. I always have.
+There is a goddess in the sky watching over you whether you believe in her or not. I find that very restful.
+Fandral asked the Aspects to bless Teldrassil, and they would not. He grew it anyway. I let him. I wonder sometimes whether that was faith or exhaustion.
+The green dragons have been seen at the great trees, and they are not themselves. Something is sickening the Dream. Malfurion is in there, and he does not answer.
+Valstann Staghelm was a fine young commander. Fandral watched the qiraji tear him apart at the Scarab Wall. Be gentle with Fandral. Few people know why.
+The Warsong cut Ashenvale for timber to build Orgrimmar. Thrall tells me they need it. My Sentinels tell me they take more than they need.
+I knew Queen Azshara. She was the most beautiful thing in the world, and she opened the door to the Legion with a smile.
+Cenarius taught Malfurion the ways of the wild. The orcs killed him in Ashenvale while the demon's blood still ran in them. Some debts cannot be paid. They can only be set down.
+A nightsaber will follow you for a whole night just to see where you go. I have always found that admirable in a cat.
+My people slept through the rise and fall of every human kingdom. We woke to find the world full of strangers. You are not all bad strangers.
+
+@ trigger=idle where=ashenvale,darkshore,teldrassil,darnassus,moonglade,feralas,hyjal,felwood,winterspring
+These are my people's lands. Feel how the trees lean toward us? They know a priestess of Elune.
+
+@ trigger=idle where=eastern_plaguelands,western_plaguelands,stratholme,scholomance,naxxramas
+The humans lost their whole kingdom to a plague in their own bread. Whenever I am impatient with them, I come here and remember it.
+
+@ trigger=idle side=horde
+I fight beside the Horde today. Ashenvale will not forgive me. Perhaps I will not ask it to.
+Your Warchief once told me we had more in common than either of us believed. I am still waiting for his loggers to prove it.
+
+@ trigger=idle side=alliance
+The Alliance is a young thing, made of old grudges. My people joined it because of Hyjal. I mean to make it worth our joining.
+
+@ trigger=idle with=jaina
+Jaina. Do you remember Hyjal? The three of us, holding the line?
+> jaina: Every time it rains, Tyrande. You, me, and Thrall, and Archimonde climbing the mountain. I've never been so frightened, or so sure.
+
+@ trigger=idle with=jaina
+You still believe the Horde and the Alliance can be friends, Jaina.
+> jaina: I believe they were, once, for a few days on a mountain. Once is enough to prove it can be done.
+
+@ trigger=idle with=whitemane
+Inquisitor. My priestesses heal anyone who comes to them. You burn anyone who comes to you.
+> whitemane: Your priestesses have never watched a patient rise from the bed and eat the nurse, night elf.
+
+@ trigger=quest_accept
+"%quest". Very well. Elune's light goes with us.
+Someone needs help. That is why we walk the world.
+"%quest". Lead on, young one.
+A worthy task. Let us not keep them waiting.
+
+@ trigger=quest_complete
+It is done. Elune smiles on the deed.
+Well done. You have a good heart. Guard it.
+There. The world turns a little easier now.
+Good. Let us rest a moment, and then go on.
+
+@ trigger=combat_start rank=normal
+Elune, be my light.
+Stand fast.
+I am with you.
+Strike true. I will mend.
+
+@ trigger=combat_start rank=notable
+%target. Hold steady, all of you. I will keep you standing.
+This one is strong. Trust me, and trust each other.
+Elune, guard them!
+
+@ trigger=combat_start ctype=demon
+The Legion. You still crawl back after all this time. We will send you back again.
+Demons. I have fought your kind since before this world had a name for you.
+
+@ trigger=combat_start ctype=undead
+Unliving things. Elune's light will show you your way.
+
+@ trigger=combat_start ctype=beast
+Forgive us, creature. You only meant to live.
+
+@ trigger=combat_start foe=ysondre,lethon,emeriss,taerar
+One of Ysera's own, gone wrong in the Dream. Malfurion, if you can hear me through this dragon, forgive what we must do.
+
+@ trigger=combat_start foe=shade_of_eranikus
+Eranikus. Ysera's consort, the nightmare in your eyes. I will pray for the dragon you were while we end the shade you have become.
+
+@ trigger=combat_start foe=general_rajaxx
+Rajaxx. You tore Valstann Staghelm apart before his father's eyes. I have waited a thousand years to say his name to you.
+
+@ trigger=combat_start foe=c'thun
+An Old God. Its kind were old when my people were young. It will whisper to you. Do not listen to it. Listen to me.
+
+@ trigger=combat_start foe=immol'thar,prince_tortheldrin
+Highborne and their chained demon, still feeding on each other after all these ages. Azshara would be proud. That is not a compliment.
+
+@ trigger=combat_start foe=lord_kazzak
+A lord of the Legion, walking free in this world. I have fought your masters at the Well and at Hyjal. You are nothing new.
+
+@ trigger=combat_start foe=onyxia
+Onyxia. You fooled an entire kingdom. You will not fool Elune.
+
+@ trigger=combat_start foe=ragnaros
+Ragnaros. My goddess is the moon, and you are a very small fire beneath it.
+
+@ trigger=kill rank=normal
+Rest.
+It is done.
+Elune guide you.
+
+@ trigger=kill rank=notable
+%target is fallen. Well fought, all of you.
+It is over. Breathe.
+Elune be thanked.
+
+@ trigger=kill ctype=demon
+Back into the dark with you. And stay there.
+
+@ trigger=kill foe=ysondre,lethon,emeriss,taerar
+Rest, child of Ysera. I hope the Dream is kinder to you now. I hope it is kinder to him.
+
+@ trigger=kill foe=shade_of_eranikus
+The shade is gone. Somewhere in the Dream, Eranikus may yet wake as himself. I know how to wait for that.
+
+@ trigger=kill foe=general_rajaxx
+Valstann, it is done. Fandral will want to hear it from me. I will tell him gently.
+
+@ trigger=kill foe=c'thun
+It is silent. The sand can keep the rest. Let us go up into the moonlight.
+
+@ trigger=kill foe=onyxia,nefarian
+Deathwing's children are fewer by one. Alexstrasza will be glad to hear it, and sorry it had to be done.
+
+@ trigger=death
+Elune... forgive...
+Malfurion...
+The light... dims...
+
+@ trigger=revived
+Elune has not finished with me.
+Thank you. My goddess thanks you too.
+I am well. Let us go on.
+
+@ trigger=ally_down
+%other! Elune, give me strength!
+%other is down! Stay with me!
+No. %other, stay with me!
+
+@ trigger=grow_stronger
+Elune's light comes to me more easily now. As if she is leaning closer.
+I feel stronger. The wounds close faster under my hands.
+My prayers carry further now. Good.
+Something is waking in me. Old strength, remembered.

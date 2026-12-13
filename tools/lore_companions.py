@@ -52,9 +52,10 @@ OUT = ROOT / "custom-sql" / "095_lore_companions.sql"
 ROLLBACK = ROOT / "custom-sql" / "095_lore_companions.rollback.sql"
 
 # id, name, surname, title, race, class, gender, display, scale, role, spec, sort
-#   race 1 human; class 5 priest, 8 mage; gender 1 female
+#   race 1 human, 4 night elf; class 5 priest, 8 mage; gender 1 female
 #   display: the lore creature's CreatureDisplayInfo (creature_template_model): 2970 is Lady Jaina Proudmoore, Ruler of
-#            Theramore (creature 4968); 2043 is High Inquisitor Whitemane in the Scarlet Monastery (creature 3977)
+#            Theramore (creature 4968); 2043 is High Inquisitor Whitemane in the Scarlet Monastery (creature 3977); 7274 is Tyrande Whisperwind in
+#            Darnassus (creature 7999)
 #   role:    dps | healer | tank, the bot module's companion role
 #   spec:    a Classic spec id in the bot module's retail numbering (64 Frost mage, 257 Holy priest)
 #   weapons: main hand, off hand, ranged: the item ids drawn in her hands, the lore creature's (creature_equip_template), 0 none.
@@ -62,6 +63,7 @@ ROLLBACK = ROOT / "custom-sql" / "095_lore_companions.rollback.sql"
 COMPANIONS = [
     ("jaina",     "Jaina",     "Proudmoore", "Lady Jaina Proudmoore",      1, 8, 1, 2970, 1.0, "dps",    64,  1, 2177, 12869, 0),
     ("whitemane", "Sally",     "Whitemane",  "High Inquisitor Whitemane",  1, 5, 1, 2043, 1.0, "healer", 257, 2, 7826, 0,     0),
+    ("tyrande",   "Tyrande",   "Whisperwind", "High Priestess Tyrande Whisperwind", 4, 5, 1, 7274, 1.0, "healer", 257, 3, 5598, 0, 14105),
 ]
 
 TRIGGERS = {
