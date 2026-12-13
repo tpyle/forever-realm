@@ -1,0 +1,75 @@
+# Scarlet Commander Renault Mograine and High Inquisitor Whitemane, in the
+# Classic era. Childhood friends from Hillsbrad who played at knights; now
+# she rules the Scarlet Monastery and raises her champion whenever he falls.
+# She does not know what he did to his father, and he means to keep it so.
+# Both serve Grand Crusader Dathrohan, and both call the rumours about him
+# demon lies; he says it a little too quickly.
+
+@ trigger=zone_enter where=hillsbrad,southshore
+whitemane: Hillsbrad. Do you remember, Mograine? You were the champion, and Jimmy was the dragon.
+> renault: Jimmy was always the dragon. He liked to lose.
+> whitemane: And you died beautifully. Every time.
+> renault: And you raised me. Every time. Some things do not change, Sally.
+> whitemane: Some things should not.
+
+@ trigger=idle
+renault: When you raise me, you always say the same thing. "Arise, my champion."
+> whitemane: It works. Why would I change it?
+> renault: You could try "Get up, you oaf." Just once.
+> whitemane: You would lie there out of spite.
+> renault: ...I would, yes.
+
+@ trigger=idle
+whitemane: Little Jimmy asked after you, before I came away. He sends his regards.
+> renault: Vishas? He still questions the prisoners in the graveyard?
+> whitemane: He has a gift for it. I would not have guessed it of the boy who wept at our pretend funerals.
+> renault: We all became what we pretended to be, Sally. You raise me. I fall down.
+> whitemane: And Jimmy makes people talk. Childhood is a cruel prophet.
+
+@ trigger=idle
+whitemane: Fairbanks was muttering your name again in the cellar last night. And your father's.
+> renault: Fairbanks mutters everyone's name. He is mad, Sally. That is why he is in the cellar.
+> whitemane: He said "Stratholme". He said "the road".
+> renault: He says a great many things. Do you mean to listen to a heretic now?
+> whitemane: ...No. No, of course not. Forgive me, my champion.
+> renault: There is nothing to forgive. Leave it.
+
+@ trigger=idle
+renault: The whispers about the Grand Crusader have reached the Monastery. The novices repeat them.
+> whitemane: Then the novices will do penance. Dathrohan is the Light's sword.
+> renault: Of course he is. He is. I only... he has never once been wrong about me.
+> whitemane: Nor about anyone. Doubt is the plague's first symptom, Mograine. Do not catch it.
+> renault: I never doubt, Sally. You know that.
+
+@ trigger=zone_enter where=scarlet_monastery
+renault: The Monastery. Home, such as it is.
+> whitemane: Such as it is? I have kept it for you, Mograine. Every stone.
+> renault: I know. I only do not care for the chapel at vespers any more.
+> whitemane: You have prayed in that chapel for years.
+> renault: I pray better in the cathedral. Nearer the doors.
+> whitemane: ...Then I will pray in the chapel for both of us.
+
+@ trigger=zone_enter where=naxxramas
+whitemane: They say the Highlord rides in here. Your father, Mograine. Raised by the Scourge.
+> renault: I know what they say.
+> whitemane: If we find him, I will free him. The Light owes him that, after Stratholme.
+> renault: What do you know about Stratholme?
+> whitemane: Only what everyone knows. That he died bravely, betrayed by the dead. Why?
+> renault: No reason. Free him, then. Do not wait for me.
+
+@ trigger=zone_enter where=hearthglen
+renault: Hearthglen. Isillien will want to see us both.
+> whitemane: Isillien wants to see everyone. Then he wants to see their larders, their letters and their dreams.
+> renault: He brought me into the Crusade. I owe him.
+> whitemane: The Crusade brought you in, Mograine. Isillien only opened the door. Owe him nothing.
+
+@ trigger=combat_start rank=notable
+renault: %target! Sally, stay behind me!
+> whitemane: I am always behind you. Who do you think picks you up?
+> renault: Not today. Today I stay standing.
+> whitemane: You say that every time.
+
+@ trigger=ally_down
+whitemane: %summoner is down. Mograine, cover me.
+> renault: Covering. Raise them, Sally. Quickly.
+> whitemane: I raise whom I choose. Today I choose %summoner.

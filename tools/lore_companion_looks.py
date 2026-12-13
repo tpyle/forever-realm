@@ -64,6 +64,9 @@ def main():
     sparse_db2 = load("ItemSparse")
     appearances = load("ItemAppearance")
     modified = load("ItemModifiedAppearance")
+    option_db2 = load("ChrCustomizationOption")      # [Name, ID, SecondaryID, Flags, ChrModelID, ...]
+    choice_db2 = load("ChrCustomizationChoice")      # [Name, ID, ChrCustomizationOptionID, ...]
+    race_model = {(v[0], v[2]): v[1] for v in load("ChrRaceXChrModel").values()}   # (race, sex) -> ChrModel
 
     # ItemAppearance.DisplayType by inventory type: what the client's own items of that type use
     inventory_type = {item_id: values[3] for item_id, values in item_db2.items()}
@@ -94,9 +97,18 @@ def main():
         if not extra_id or extra_id not in extra:
             print(f"{cid}: display {display} has no outfit (no CreatureDisplayInfoExtra); her own look stays")
             continue
+        # Only choices her own character model can take: an option of another model (the creature's outfit may be made
+        # for a different race) is an invalid option to the client, and an invalid option on a player can crash it.
+        own_model = race_model.get((companion[4], companion[6]))
         for option, choice, parent in options.values():
-            if parent == extra_id:
-                look_rows.append((cid, "option", option, choice))
+            if parent != extra_id:
+                continue
+            opt = option_db2.get(option)
+            ch = choice_db2.get(choice)
+            if not opt or opt[4] != own_model or not ch or ch[2] != option:
+                print(f"{cid}: skipped option {option} choice {choice} (not her race's model {own_model})")
+                continue
+            look_rows.append((cid, "option", option, choice))
         pieces = sorted((slot, disp) for disp, slot, parent in npc_slots.values() if parent == extra_id)
         for slot, item_display in pieces:
             if slot not in NPC_SLOTS:

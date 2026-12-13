@@ -1,0 +1,59 @@
+# Scarlet Commander Renault Mograine and Thrall, Warchief of the Horde, in the
+# Classic era. Renault grew up while Lordaeron's taxes kept the orcs in the
+# internment camps; Thrall escaped Durnholde and freed them. To Renault he is
+# a beast in a chieftain's armour who shelters the Forsaken; to Thrall the
+# Crusade is Blackmoore with a holier banner. Thrall knows of Alexandros
+# through Eitrigg and Tirion Fordring, not of what Renault did.
+
+@ trigger=zone_enter where=tirisfal,brill
+renault: Tirisfal. Your Forsaken hang their lanterns in the windows of houses I grew up beside.
+> thrall: They are not mine, Mograine. They are their own. They chose the Horde, and the Horde chose them.
+> renault: You chose corpses.
+> thrall: I chose people who had nothing left but their will. I know something about that.
+> renault: You know nothing about it, orc. Walk on.
+
+@ trigger=zone_enter where=durnholde,hillsbrad
+thrall: Durnholde. I was a slave behind those walls, Mograine. Blackmoore called me his pet.
+> renault: Lordaeron fed you and housed you. That is more than you gave us.
+> thrall: Lordaeron put my people in pens and taught its children to spit at them. I remember the children best.
+> renault: Perhaps I was one of them.
+> thrall: Perhaps. The children grew up. So did I.
+
+@ trigger=idle
+thrall: Eitrigg serves me in Orgrimmar. He tells me a paladin named Tirion Fordring saved his life, and lost everything for it.
+> renault: Fordring is a traitor. He drew steel on his own countrymen for an orc.
+> thrall: He drew steel for honour. Eitrigg says Fordring's dearest friend was a Highlord Mograine.
+> renault: ...What else does your Eitrigg say?
+> thrall: That the Highlord was a great man. That his death was a mystery. You go very still when I say his name.
+> renault: Drop it, orc.
+
+@ trigger=idle
+renault: You call yourself Warchief. In Lordaeron you were a gladiator in a slaver's pit.
+> thrall: And now I am neither. A man can be more than what was done to him, Mograine.
+> renault: Or less. Some men become exactly what was done to them.
+> thrall: Then it is a choice. Who are you choosing to be?
+> renault: A Scarlet Commander. That is all I need to be.
+
+@ trigger=zone_enter where=orgrimmar
+renault: Orgrimmar. A whole city of orcs, and not one of them in chains.
+> thrall: That is the point, Mograine. Look at the walls. We built them. Nobody built them for us.
+> renault: Good walls. I will give you that, orc. I would still burn the place.
+> thrall: Many have said that. You are welcome to try, after the Scourge.
+
+@ trigger=zone_enter where=undercity,ruins_of_lordaeron
+renault: Your ally keeps her court under my king's throne room.
+> thrall: Sylvanas fights the Lich King with everything she has. So do you.
+> renault: She is the Lich King's leavings, orc. Dead is dead.
+> thrall: Your High Inquisitor raises you when you fall, I am told. What does that make you?
+> renault: Faithful.
+
+@ trigger=combat_start ctype=undead
+renault: Infidels! Stand with me or stand aside, orc!
+> thrall: I stand with you, Mograine. Mind your flank.
+> renault: Fine. Do not make me save you.
+> thrall: I would not dream of it.
+
+@ trigger=kill rank=notable
+thrall: Well held, Mograine. My grunts could learn from that shield.
+> renault: Your grunts should learn to stay behind it.
+> thrall: Spoken like an orc. Do not let your Inquisitor hear it.

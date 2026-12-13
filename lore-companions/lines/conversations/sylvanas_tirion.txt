@@ -1,0 +1,64 @@
+# Lady Sylvanas Windrunner and Tirion Fordring, in the Classic era. Tirion
+# is a disgraced paladin, stripped of his title by Terenas for defending the
+# orc Eitrigg, living as a hermit by a river in the Eastern Plaguelands; his
+# son Taelan serves the Scarlet Crusade at Hearthglen. Two exiles of
+# Lordaeron, one living and one dead, who both want Arthas gone.
+
+@ trigger=idle
+sylvanas: You served Terenas, Fordring. I sit in his crypts now. Does that trouble you?
+> tirion: Terenas threw me out of his kingdom for sparing an orc. I don't think he'd mind the company you keep half as much as you'd hope.
+> sylvanas: He would have minded the throne room. His son's sword. His blood on the steps.
+> tirion: Aye. That he would.
+
+@ trigger=idle
+sylvanas: They stripped your title for sparing one orc, Fordring. Was he worth it?
+> tirion: Eitrigg saved my life, and then I saved his. That's the whole of it.
+> sylvanas: Mercy cost you your lands, your wife and your son.
+> tirion: Mercy cost me those things. It didn't cost me myself. I'd pay it again, my lady.
+> sylvanas: Then you are either a saint or a fool. I have not decided which.
+
+@ trigger=idle
+tirion: My boy Taelan rides with the Scarlets in Hearthglen. If you meet him, my lady...
+> sylvanas: If I meet him, he will be trying to burn my people.
+> tirion: I know. I'm only asking you to remember he's someone's son.
+> sylvanas: Everyone I kill is someone's son, Fordring. ...I will remember he is yours. That is all I promise.
+
+@ trigger=idle
+sylvanas: You knew Arthas as a boy, Fordring.
+> tirion: Everyone in the Order did. Bright lad. Brave. Quick to temper.
+> sylvanas: Quick to temper. That is how the living describe a monster before it has finished hatching.
+> tirion: Maybe so. I keep wondering what we'd have seen, if we'd looked harder.
+> sylvanas: Nothing. He would have smiled at you. He smiled at me.
+
+@ trigger=idle
+tirion: Your apothecaries, my lady. The Argent Dawn hears things about that plague of theirs.
+> sylvanas: The Argent Dawn hears a great deal. They should listen more selectively.
+> tirion: A man who's lived in the Plaguelands learns to listen to everything. Be careful what you make.
+> sylvanas: I was made, Fordring. I am always careful about what I make.
+
+@ trigger=zone_enter where=eastern_plaguelands
+sylvanas: The Plaguelands. You live out here alone, they say. In a hut by a river.
+> tirion: A cottage. Built it myself. The roof leaks.
+> sylvanas: Among the Scourge. Why?
+> tirion: Nobody else would have me, and the dead never ask questions.
+> sylvanas: No. They do not. That is the best and the worst of them.
+
+@ trigger=zone_enter where=hearthglen
+tirion: Hearthglen. My home, once. My wife's house is up that road.
+> sylvanas: And the Crusade's banners on its walls.
+> tirion: Aye. My son's among them. I watch from the hills, some evenings.
+> sylvanas: I watched my home from the road too, Fordring, the day he marched me back through it. Do not watch too long.
+
+@ trigger=zone_enter where=uthers_tomb
+tirion: Uther. He'd have known what to do about all of this.
+> sylvanas: Uther stood in front of Arthas once and told him no. Arthas killed him for it.
+> tirion: I know. He still stood there.
+> sylvanas: Yes. He did. I will grant him that much, Fordring. It is more than I grant most.
+
+@ trigger=zone_enter where=stratholme
+sylvanas: Stratholme. Arthas purged it, and Uther walked away, and you were not there.
+> tirion: I'd already been exiled. I've wondered every day since if I could have changed something.
+> sylvanas: You could not. I tried with a whole army of rangers.
+> tirion: Then we'll have to finish it, you and I. In our own ways.
+> sylvanas: Mine involves arrows, Fordring.
+> tirion: Mine too, my lady, if it comes to it. I've kept my eye in.

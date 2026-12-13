@@ -1,0 +1,62 @@
+# Lady Sylvanas Windrunner and High Inquisitor Whitemane, in the Classic
+# era. Whitemane serves Grand Crusader Dathrohan from the Scarlet Monastery
+# and means to purge every Forsaken from Tirisfal; Sylvanas suspects what
+# the Grand Crusader really is, and enjoys not saying.
+
+@ trigger=idle
+sylvanas: Your Grand Crusader, Inquisitor. Dathrohan. Have you ever seen him bleed?
+> whitemane: The Grand Crusader is the Light's chosen. He has no need to bleed in front of me.
+> sylvanas: How convenient. I knew a family of his sort once. They did not bleed easily either.
+> whitemane: Speak plainly, Banshee, or not at all.
+> sylvanas: Then not at all. You would not believe me, and I prefer to watch.
+
+@ trigger=idle
+sylvanas: Your family rose, Inquisitor. I am told you put them down yourself.
+> whitemane: Who told you that?
+> sylvanas: The dead talk. Even mine. Did they know you, at the end?
+> whitemane: No. They knew nothing. They were not my family any more.
+> sylvanas: Then they were not like me. I knew everything. I always knew everything.
+> whitemane: ...That is worse. I will not say I am sorry, Banshee.
+> sylvanas: I would not believe you if you did.
+
+@ trigger=idle
+whitemane: Your apothecaries brew plague in Terenas's own vaults. Do not tell me it is for the Scourge.
+> sylvanas: Then I will not tell you. You will find out when it reaches Northrend.
+> whitemane: And if it reaches Hearthglen first?
+> sylvanas: Then I will have aimed very badly, Inquisitor. I do not aim badly.
+
+@ trigger=idle
+sylvanas: You raise Mograine every time he falls, Inquisitor. Back to his feet, with your prayers in him.
+> whitemane: The Light returns him. It is a gift, not a curse.
+> sylvanas: Ask him, some night, what it is like. Ask him whether he remembers being dead. I would like to hear his answer.
+> whitemane: He does not remember. That is how I know it is the Light.
+
+@ trigger=zone_enter where=tirisfal,brill,deathknell
+whitemane: Tirisfal. My Crusade drove your people from these glades once.
+> sylvanas: You drove them a little way. Then you ran back to your Monastery and barred the door.
+> whitemane: We will open it again.
+> sylvanas: Do. It will save my soldiers the trouble of breaking it.
+
+@ trigger=zone_enter where=scarlet_monastery
+sylvanas: Your Monastery, Inquisitor. My Deathstalkers count your bells every morning.
+> whitemane: Then they count the hours until the Crusade marches on your city.
+> sylvanas: They count the guards on your walls. It is a shorter number every year.
+> whitemane: Come inside, then, Banshee. I have a pyre ready for a queen.
+
+@ trigger=zone_enter where=hearthglen
+whitemane: Hearthglen. It stood when Lordaeron fell. It will stand when your Undercity is ash.
+> sylvanas: Hearthglen stood because Arthas did not bother to knock it down. Do not mistake neglect for victory.
+> whitemane: Then let him come and try.
+> sylvanas: He would rather wait for you to die and raise you. He is patient that way. So am I.
+
+@ trigger=zone_enter where=stratholme
+sylvanas: The Crusade holds a bastion here, behind the Grand Crusader. In the same city as the Scourge. Interesting company.
+> whitemane: We hold the line, Banshee. Street by street.
+> sylvanas: And yet the line never moves. Has that never struck you as strange?
+> whitemane: Faith is not measured in streets.
+> sylvanas: No. It is measured in who you stop asking questions of.
+
+@ trigger=combat_start ctype=undead
+whitemane: The dead. Stand aside, Banshee, or be purged with them.
+> sylvanas: Aim at the ones trying to eat you, Inquisitor. It is a simple rule.
+> whitemane: It is the only one of yours I follow.

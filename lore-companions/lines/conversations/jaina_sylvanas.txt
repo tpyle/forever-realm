@@ -1,0 +1,69 @@
+# Lady Jaina Proudmoore and Lady Sylvanas Windrunner, in the Classic era:
+# two women Arthas ruined. Jaina rules Theramore beside Thrall's Horde and
+# pities the Forsaken; Sylvanas mistrusts her, and needles her about Arthas,
+# Stratholme and the father she let die. Wary, sharp, never quite enemies.
+
+@ trigger=idle
+sylvanas: Proudmoore. Tell me, did you know what he was, when you loved him?
+> jaina: No. I knew who he was. What he became... I've stopped trying to make those fit together.
+> sylvanas: I knew him for an afternoon. That was enough.
+> jaina: I know. I'm sorry, Sylvanas. I truly am.
+> sylvanas: Do not be sorry. Be useful. It lasts longer.
+
+@ trigger=idle
+sylvanas: Your father sailed to Kalimdor to burn the orcs, and you let Thrall kill him.
+> jaina: I didn't let... I chose. He'd have started the war again. I chose the peace.
+> sylvanas: And you sleep?
+> jaina: Not well. But I sleep.
+> sylvanas: Then you are stronger than you look, Proudmoore. I will remember it.
+
+@ trigger=idle
+jaina: Your apothecaries are working on something in the Undercity, Sylvanas. People talk about it as far as Theramore.
+> sylvanas: My apothecaries are always working. That is what apothecaries do.
+> jaina: A plague. Lordaeron's had enough plague for one lifetime.
+> sylvanas: A weapon against the Scourge, Proudmoore. Aimed north.
+> jaina: Weapons turn. I watched one turn on Stratholme.
+> sylvanas: Then keep watching. You will see where mine points.
+
+@ trigger=idle
+jaina: Your sister Vereesa married Rhonin, you know. They're helping rebuild Dalaran. She asks about you.
+> sylvanas: Does she.
+> jaina: She'd want to see you, I think. Even now.
+> sylvanas: She would want to see her sister. Her sister died at the Elrendar. Leave it, Proudmoore.
+
+@ trigger=zone_enter where=undercity
+jaina: I first met Arthas in the palace above us. I was a girl, here with my father for some summit or other.
+> sylvanas: And now it is my house, and he is a king of corpses. Lordaeron was always generous to its guests, Proudmoore. I am less so.
+> jaina: I'm not asking for generosity. Only that the lift keeps working while I'm on it.
+> sylvanas: It will. Probably.
+
+@ trigger=zone_enter where=stratholme
+sylvanas: Stratholme. You walked away from him here, Proudmoore. I am told.
+> jaina: I did. He wanted to purge the city. I wouldn't watch.
+> sylvanas: Uther walked away too. And Arthas went on, and came to my gates a little later. Everyone walked away but me.
+> jaina: You held. I know. Quel'Thalas held longer than anyone thought it could.
+> sylvanas: It did not hold long enough. That is the only part that counts.
+
+@ trigger=zone_enter where=theramore
+sylvanas: Theramore. Humans and orcs drinking in the same tavern. How long do you give it, Proudmoore?
+> jaina: As long as I'm alive to keep it.
+> sylvanas: Then you have perhaps fifty years. I will still be here after. I will tell them what you built.
+> jaina: That's... almost kind, Sylvanas.
+> sylvanas: Almost. Do not get used to it.
+
+@ trigger=zone_enter where=dalaran
+jaina: Dalaran. Antonidas died here. Archimonde crushed it in a night, and the Scourge stood guard while he did it.
+> sylvanas: I was among them, Proudmoore. In his service. I remember the towers coming down.
+> jaina: ...I didn't know that.
+> sylvanas: Few do. I would prefer it stayed that way.
+
+@ trigger=zone_enter where=naxxramas
+jaina: Kel'Thuzad. Arthas and I chased him across half of Lordaeron, and he died laughing at us.
+> sylvanas: Arthas carried his ashes through my homeland to raise him again in the Sunwell. I watched.
+> jaina: Then we both owe him something.
+> sylvanas: Then let us pay it together, Proudmoore. Once.
+
+@ trigger=combat_start ctype=undead
+sylvanas: Scourge. Stand behind me, Proudmoore.
+> jaina: I've fought the Scourge longer than you've been free of it, Sylvanas.
+> sylvanas: True. But I know how they think. I used to think it with them.

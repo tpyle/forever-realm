@@ -1,0 +1,63 @@
+# Thrall and Tyrande Whisperwind, in the Classic era. Allies of Mount Hyjal,
+# and everything since that has strained it: Grom killed Cenarius, the Warsong
+# log Ashenvale for Orgrimmar's timber and the Sentinels kill them for it.
+# She respects him and does not trust his Horde; he respects her and cannot
+# stop his loggers. Malfurion sleeps in the Dream.
+
+@ trigger=zone_enter where=ashenvale
+tyrande: You raised a monument in this forest, Thrall. To the orc who killed Cenarius.
+> thrall: To the friend who killed Mannoroth and freed my people from his blood. It is the same orc, High Priestess. I know.
+> tyrande: Cenarius taught Malfurion everything he knew. The forest still mourns him.
+> thrall: And my people still mourn Grom. I will not ask you to honour him. Only to let me.
+> tyrande: ...I let you. I do not join you. That is the most I can give.
+
+@ trigger=zone_enter where=ashenvale,astranaar
+tyrande: Another grove at the Warsong camp, cut this month. My Sentinels counted the stumps.
+> thrall: My people need timber, Tyrande. Durotar grows thorns and stone. Orgrimmar's walls do not raise themselves.
+> tyrande: Then take the dead wood, the fallen trees. Take what the forest gives. Not what it holds dear.
+> thrall: I have told the Warsong as much. They answer that your archers shoot whoever holds the axe, dead wood or not.
+> tyrande: And my archers answer that the Warsong never once held dead wood.
+> thrall: Then we each have a story the other will not believe. Let us find a third one, before there is nothing left to cut.
+
+@ trigger=zone_enter where=hyjal,summit_of_eternity
+thrall: Hyjal. I can still hear the wisps, the night the World Tree took Archimonde.
+> tyrande: The spirits of my ancestors, Thrall. They gave themselves so that you and I could stand here and argue.
+> thrall: Then we should argue well.
+> tyrande: Or we could, once, not argue at all. In their honour.
+> thrall: ...I would like that, Tyrande.
+
+@ trigger=zone_enter where=darnassus
+thrall: Your Sentinels at the gate looked at me the way my guards look at your people in Orgrimmar.
+> tyrande: Then they are being polite. Mine are trained to look only once before they loose.
+> thrall: I am honoured to have survived the look.
+> tyrande: You are my guest, Thrall. In my city, that is a very strong shield. Do not test how far it reaches.
+
+@ trigger=idle
+thrall: The spirits on Teldrassil are uneasy, High Priestess. The tree does not sound as a tree should.
+> tyrande: Fandral tells me it is nothing. Malfurion would have known.
+> thrall: You miss him.
+> tyrande: Every night. Do not tell anyone I said so. A High Priestess is not permitted to be lonely.
+> thrall: Then I will tell only the spirits. They keep secrets better than orcs.
+
+@ trigger=idle
+tyrande: Your young orcs in Ashenvale sing of Hellscream. All of them want to be Grom.
+> thrall: Grom ended a hero.
+> tyrande: He ended, Thrall. Not one of those young ones remembers how he lived before it. Teach them that part.
+> thrall: ...You are right. I will.
+
+@ trigger=idle
+thrall: You have taken the Forsaken's measure, I think. Tell me honestly what you see.
+> tyrande: A queen who does not sleep, leading a people who cannot rest. I would watch her very closely, Warchief.
+> thrall: I do.
+> tyrande: Watch closer. My people trusted a queen once, and she gave the world to the Legion with a smile.
+
+@ trigger=idle
+tyrande: Jaina tells me you write to her about grain.
+> thrall: Grain, timber, the price of salt fish in Ratchet. Peace is mostly very small arguments, kept small.
+> tyrande: Then write to me about Ashenvale, Thrall. Keep that one small too, while it still can be.
+> thrall: I will write. Answer me, and I will keep writing.
+
+@ trigger=combat_start
+tyrande: Stand still, Warchief. I cannot heal a target that keeps charging off.
+> thrall: The Doomhammer does not stand still.
+> tyrande: Then the Doomhammer can bleed. Elune guide you.

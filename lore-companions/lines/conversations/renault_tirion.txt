@@ -1,0 +1,63 @@
+# Scarlet Commander Renault Mograine and Tirion Fordring, in the Classic era.
+# Renault murdered his father Alexandros, the Ashbringer, at Stratholme;
+# Alexandros now rides for Kel'Thuzad at Naxxramas with the blade corrupted.
+# Tirion was Alexandros's brother-in-arms and knows what Renault did. He is
+# cold with Renault, with a righteous anger he keeps on a short leash, and
+# never cruel. Renault is proud, evasive, and does not ask forgiveness.
+
+@ trigger=zone_enter where=stratholme
+tirion: Stratholme. This is where you did it, isn't it, Renault?
+> renault: I do not know what you have heard, Fordring.
+> tirion: I've heard Fairbanks. I've heard the Scourge laughing about it. Your father lifted you onto your first horse.
+> renault: My father is dead. The Crusade is what remains. Leave it there.
+> tirion: I'll leave it. I'll not forget it.
+
+@ trigger=zone_enter where=naxxramas
+renault: Naxxramas.
+> tirion: Alexandros is in there. They raised him. He rides for Kel'Thuzad with the blade you took from him.
+> renault: Then he is the Scourge, and the Crusade will purge him like the rest.
+> tirion: He's your father, boy. Say it once. Just once, in this place.
+> renault: ...Lead on, Fordring.
+
+@ trigger=zone_enter where=blackrock_spire
+tirion: Blackrock Spire. I killed an ogre here once, just as it swung at your father.
+> renault: I know. He told the story every winter.
+> tirion: He'd have done the same for me. He'd have done it for you, if you'd ever needed it.
+> renault: I did not need it.
+> tirion: No. You needed something else. And you went and took it.
+
+@ trigger=idle
+renault: You were stripped of your rank, Fordring. You have no right to judge a commander of the Crusade.
+> tirion: I've no rank, no lands, and no order. I've still a conscience. That's the one thing they couldn't take, and you gave yours away.
+> renault: For Lordaeron.
+> tirion: For yourself. Don't dress it up in your father's tabard.
+
+@ trigger=idle
+tirion: My son serves at Hearthglen. You'll have stood beside him.
+> renault: Highlord Taelan. A fine officer. He believes.
+> tirion: Then promise me something. If he ever stands in Dathrohan's way, or Isillien's, you'll stand beside him.
+> renault: I make no promises to orc-lovers.
+> tirion: No. I didn't think you would. Your father would have.
+
+@ trigger=combat_start ctype=undead
+tirion: Renault, shield up. Left side.
+> renault: I know where my shield goes, Fordring.
+> tirion: Your father said the same. He usually knew where his back was, too. Until he didn't.
+
+@ trigger=idle
+renault: Whitemane raises me when I fall. Every time.
+> tirion: I know. I've seen her face when she does it.
+> renault: What of it?
+> tirion: She does it because she loves you, lad, and you let her. One day she'll find out what she's been raising. I hope I'm not there for it.
+
+@ trigger=zone_enter where=lights_hope
+tirion: Light's Hope. The ground's holy here. Feel it?
+> renault: I feel nothing.
+> tirion: No. I don't suppose you would. Your father knelt in this chapel once and prayed for both his sons.
+> renault: Then the Light answered one of them, Fordring. Be content with that.
+
+@ trigger=idle
+renault: Why do you walk beside me, if you think me a murderer?
+> tirion: Because the Scourge is worse, and I'm too old to be picky. And because someone ought to be near you when you finally break.
+> renault: I will not break.
+> tirion: Everyone breaks, Renault. I did, at the block in Stratholme. The trick is what you do with the pieces.

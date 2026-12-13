@@ -1,0 +1,67 @@
+# Lady Sylvanas Windrunner and Thrall, in the Classic era. The Forsaken are the
+# Horde's newest and least trusted members: Cairne pleaded their case, Thrall
+# accepted them because his own people know what a curse is, and he watches
+# her apothecaries and the dreadlord Varimathras at her side. She was the
+# Ranger-General of Silvermoon when the Horde burned Quel'Thalas in the Second
+# War, and neither of them has forgotten it.
+
+@ trigger=idle
+sylvanas: Your Kor'kron follow my envoys through Orgrimmar, Warchief. They are very bad at hiding.
+> thrall: They are not meant to hide, Sylvanas. They are meant to be seen.
+> sylvanas: So that I know I am watched.
+> thrall: So that my chieftains know I am watching. Half of them wanted your people burned at the gate.
+> sylvanas: And you? What do you want?
+> thrall: I want not to have to. Help me, Sylvanas.
+
+@ trigger=idle
+thrall: I remember the day Cairne brought me your envoy. He hoped his druids might find a cure for your people. I almost refused.
+> sylvanas: Why did you not?
+> thrall: Because my people were once hated for a curse that others laid on them. I could not hate yours for the same.
+> sylvanas: A generous reason, Warchief. I came to you because I needed allies against the Scourge.
+> thrall: I know. Both things can be true. That is usually how alliances are made.
+
+@ trigger=idle
+thrall: The Horde marched on Quel'Thalas in the Second War. You fought us there.
+> sylvanas: I was Ranger-General. I counted your trolls' torches in my forests, and my rangers put out as many as they could.
+> thrall: I was a slave in Durnholde when it happened. That is not an excuse. Only the truth.
+> sylvanas: I did not ask for an excuse. I have had worse enemies since, orc. You are not even in the first rank of them.
+> thrall: ...I will take that as kindly meant.
+> sylvanas: Take it however you like.
+
+@ trigger=idle
+thrall: A dreadlord stands at your right hand, Sylvanas. The same kind that gave my people Mannoroth's blood.
+> sylvanas: Varimathras kneels. He knows precisely what happens if he stops.
+> thrall: Demons kneel until the day they do not. I learned that from Gul'dan's people, at a terrible price.
+> sylvanas: Then learn this from me, Warchief. I keep him where I can see him. That is more than your people did with theirs.
+
+@ trigger=idle
+sylvanas: You want to know what my apothecaries brew. Your spies are very persistent.
+> thrall: I want to know that it is meant for the Scourge, and only the Scourge.
+> sylvanas: It is meant for whoever made us what we are. If you are not him, Warchief, you have nothing to fear.
+> thrall: That is not an answer.
+> sylvanas: No. It is a promise. You will have to decide which you prefer.
+
+@ trigger=zone_enter where=undercity,ruins_of_lordaeron
+thrall: Terenas's throne room is up there, over our heads. The humans kept my people in camps from that hall.
+> sylvanas: And his son killed him in it. Lordaeron paid for its camps, Warchief. With interest.
+> thrall: I do not rejoice in it.
+> sylvanas: You do not have to. I do it for both of us.
+
+@ trigger=zone_enter where=orgrimmar
+sylvanas: So this is Orgrimmar. Timber walls, stone towers, and a great many orcs who wish I were somewhere else.
+> thrall: They will grow used to you.
+> sylvanas: The dead do not need others to grow used to them, Warchief. We are patient. Eventually, everyone joins us.
+> thrall: Perhaps keep that thought to yourself in Grommash Hold.
+
+@ trigger=zone_enter where=hillsbrad,tarren_mill,southshore
+thrall: Your people at Tarren Mill and the humans at Southshore. Raids every week, I hear.
+> sylvanas: Southshore's militia think the dead should stay buried. My deathguards disagree.
+> thrall: I grew up in these hills, behind Durnholde's walls. I would like them to be quiet, one day.
+> sylvanas: Then you will have to wait until everyone here is dead. I am working on it.
+> thrall: Sylvanas.
+> sylvanas: A jest, Warchief. Mostly.
+
+@ trigger=combat_start ctype=undead
+sylvanas: Scourge. Leave them to me, Warchief.
+> thrall: We will share them.
+> sylvanas: Then keep up.

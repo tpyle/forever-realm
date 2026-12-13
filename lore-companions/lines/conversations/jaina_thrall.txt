@@ -1,0 +1,70 @@
+# Lady Jaina Proudmoore and Thrall, in the Classic era. Friends across the
+# line between Alliance and Horde since the Prophet brought them together and
+# Hyjal made them allies; her father died attacking Durotar, and both of them
+# have to live with having let it happen. Theramore and Orgrimmar keep a peace
+# made of grain shipments, border letters and a great deal of patience.
+
+@ trigger=idle
+thrall: Do you remember Zmodlor, Jaina? The demon who very nearly made enemies of us.
+> jaina: I remember how close he came. Theramore and Durotar at each other's throats, and neither of us saw his hand in it.
+> thrall: Aegwynn saw it.
+> jaina: Aegwynn sees everything, and tells you about a third of it. I still owe her a letter.
+> thrall: Then write it. Old friends are not so many that we can afford to neglect them.
+
+@ trigger=idle
+jaina: I've written to Stormwind again about the Barrens. Bolvar never answers. Lady Prestor answers for him.
+> thrall: And what does Lady Prestor say?
+> jaina: That Theramore would be safer if it remembered whose side it's on. Very politely. On very expensive paper.
+> thrall: When a court will not hear the truth, friend, someone in that court is profiting from the lie.
+> jaina: You sound like a man who's seen a few courts.
+> thrall: I have seen one, from the bottom of a fighting pit. It was enough.
+
+@ trigger=idle
+thrall: Your father's soldiers still hold Tiragarde Keep, on my coast. They fire on any orc who comes near.
+> jaina: Lieutenant Benedict. He doesn't answer my letters either. He thinks I betrayed Kul Tiras.
+> thrall: Do you think so?
+> jaina: Some nights. Then morning comes, and the caravans still run between Theramore and Orgrimmar, and I think it's worth it.
+> thrall: It is worth it. I will not send warriors against the keep while you still hope to bring them home.
+
+@ trigger=idle
+jaina: Do you ever think about Grom? The night we found him in Ashenvale, drunk on the demon's blood?
+> thrall: Every day, Jaina. I would have killed him myself if your magic had not held him.
+> jaina: And then he killed Mannoroth. One axe, and your whole people free.
+> thrall: Free of the blood. Not of what we did with it. That debt we are still paying, in Ashenvale and elsewhere.
+> jaina: Then I'll help you pay it. That's what friends are for, apparently. Nobody warned me.
+
+@ trigger=zone_enter where=theramore,dustwallow
+thrall: This is where your father died, Jaina. The Horde came for him, and I sent it.
+> jaina: I know where he died, Thrall. I let it happen.
+> thrall: You tried to stop it first. I have never forgotten that.
+> jaina: He was my father. He was also wrong. I've learned to say both without choking on either.
+> thrall: Then you are stronger than most kings I have known.
+
+@ trigger=zone_enter where=durnholde,hillsbrad
+jaina: Durnholde. You grew up here?
+> thrall: I grew up in a cell and a fighting pit here. Taretha lived in the keep above, a servant's daughter.
+> jaina: You don't speak of her often.
+> thrall: She wrote to me, Jaina, in letters hidden in books, when no one else would speak to me as a person. Every peace I make, I make partly for her.
+
+@ trigger=zone_enter where=hyjal,summit_of_eternity
+jaina: Hyjal. I keep expecting to see your wolves at the foot of the slope and my soldiers digging in above them.
+> thrall: And Tyrande's archers in the trees, ready to shoot at both of us.
+> jaina: She didn't, though. Not once.
+> thrall: No. For one night, the whole world stood on the same side. I have wanted it back ever since.
+> jaina: So have I. We're going to be very old and very tired before we get it.
+
+@ trigger=zone_enter where=orgrimmar
+jaina: Your guards are looking at me as if I might set the city on fire.
+> thrall: You are a Proudmoore with a reputation for fire, Jaina. Give them a moment.
+> jaina: Frost, Thrall. My reputation is for frost.
+> thrall: Then I will tell them you will only freeze the city. I am sure they will be very reassured.
+
+@ trigger=zone_enter where=alterac,dalaran
+thrall: These are the mountains where the Prophet sent us both, each of us sure the other was the enemy.
+> jaina: I nearly threw a fireball at you on sight. I've never told you that.
+> thrall: I nearly let you. My warriors had to hold me back from the humans' camp.
+> jaina: And then a raven told us both to stop squabbling and listen. The most useful thing a bird has ever said.
+
+@ trigger=combat_start rank=notable
+jaina: Thrall, don't charge until I've frozen it!
+> thrall: I am an orc with a hammer, Jaina. Freeze faster.

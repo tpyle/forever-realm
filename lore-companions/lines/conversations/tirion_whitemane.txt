@@ -1,0 +1,68 @@
+# Tirion Fordring and High Inquisitor Whitemane, in the Classic era.
+# Whitemane serves the Scarlet Crusade from the Monastery; Taelan Fordring is a
+# Scarlet Highlord at Hearthglen, and she knows him. Tirion knew her family
+# before the plague, and grieves what she has become. She scorns him as the
+# orc-lover whose son the Crusade raised better. He is sorrowful, never cruel.
+
+@ trigger=idle
+whitemane: I stood among the witnesses when your son took his oath to the Crusade, Fordring. Did you know that?
+> tirion: No. I didn't. ...How did he look?
+> whitemane: Proud. Certain. Like a man who had found his father's faith without his father.
+> tirion: Then he found it somewhere better than me. I'd have liked to give it to him myself.
+
+@ trigger=zone_enter where=hearthglen
+tirion: Hearthglen. My boy learned to ride in that square, before the exile. Before your Crusade.
+> whitemane: It is where we hang plague-carriers now, Fordring.
+> tirion: I know. I've watched from the hills. Some of them weren't sick, Sally.
+> whitemane: Some of them were. That is the arithmetic of this land, and I did not write it.
+> tirion: No. But you keep checking the sum, like you're afraid it's wrong.
+
+@ trigger=idle
+whitemane: Fordring. You believe anyone can be redeemed. Even the dead.
+> tirion: I believe the Light doesn't give up on people as quick as we do.
+> whitemane: My family rose. All of them. I put them down with my own hands. Tell me they could have been redeemed.
+> tirion: ...No. Not those. The plague took them before they rose. What you put down was the disease wearing their faces.
+> whitemane: Say it again. Slowly. No one has ever said it to me.
+> tirion: You didn't kill your family, Sally. The plague did. You set them free.
+
+@ trigger=idle
+tirion: Does he ever speak of me? Taelan.
+> whitemane: He speaks of a father who died. He lights a candle in the chapel for him, once a year.
+> tirion: ...Once a year.
+> whitemane: He is a good son, Fordring, to a man who does not deserve one. Leave him his candle.
+> tirion: I can't, Sally. I'm still alive. That's the whole trouble.
+
+@ trigger=zone_enter where=scarlet_monastery
+whitemane: My Monastery. You may walk its halls, Fordring. You may not preach in them.
+> tirion: I'd not dream of it. I came to see what you've made of yourself.
+> whitemane: And?
+> tirion: A fine house, and a lot of locked doors. Your mother kept a garden, as I remember. There were never any locks on it.
+> whitemane: My mother is dead. Do not bring her into my house.
+
+@ trigger=idle
+whitemane: You defended an orc. Orcs burned half of Lordaeron, and you knelt to one.
+> tirion: I didn't kneel. I stood between him and a rope. He'd pulled me out from under a tower the week before.
+> whitemane: One kind orc does not wash the rest.
+> tirion: No. And one sick farmer doesn't damn the village. You'd agree with me, if it weren't me saying it.
+
+@ trigger=idle
+tirion: Renault Mograine. You raise him every time he falls.
+> whitemane: He is my champion. I would raise him a thousand times.
+> tirion: Do you know what he did at Stratholme, Sally? To his father?
+> whitemane: I know what lies the Scourge whisper and Fairbanks repeats. Speak of it again and I will not heal you, Fordring.
+> tirion: Then don't. But ask yourself why the lie fits him so well.
+
+@ trigger=idle
+whitemane: You are limping, Fordring.
+> tirion: Knees. They've been carrying armour since before you were born.
+> whitemane: I could heal them.
+> tirion: Would you? That's the kindest thing you've said to me.
+> whitemane: Do not mistake it. I need you upright while the dead walk. After that, limp as you please.
+> tirion: Ha. There's the Sally I remember. She used to bandage the dog and tell it off for bleeding.
+
+@ trigger=zone_enter where=stratholme
+whitemane: The Grand Crusader holds the Bastion here. He is the Light's sword in this city.
+> tirion: I knew Saidan Dathrohan, Sally. Before. He wasn't anyone's sword. He was a man who liked his supper and hated to lose at dice.
+> whitemane: Men change. You did.
+> tirion: I did. But not like that. Watch him, girl. That's all I'll say. Just watch him.
+> whitemane: I watch everyone, Fordring. I am watching you now.

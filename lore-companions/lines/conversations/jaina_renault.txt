@@ -1,0 +1,59 @@
+# Lady Jaina Proudmoore and Scarlet Commander Renault Mograine, in the Classic
+# era. She knew Lordaeron's paladins and the Mograine name, fled to Kalimdor
+# with the refugees, and let the Horde kill her own father at Theramore's
+# gates. He despises her for leaving and for treating with orcs. She does not
+# know what he did to his father; he hears his own guilt in her story.
+
+@ trigger=idle
+renault: Proudmoore. Your father died at Theramore's gates. You stood aside.
+> jaina: I did. He wouldn't stop, and I couldn't let him start another war on my doorstep.
+> renault: And you sleep?
+> jaina: Not always. Some nights I'd give anything to argue with him one more time. Why do you ask, Mograine?
+> renault: No reason, Proudmoore.
+
+@ trigger=idle
+jaina: I met your father once, in Lordaeron. Highlord Mograine. He laughed louder than anyone at court.
+> renault: He did. At everything. At everyone.
+> jaina: He was kind to me. I was only an apprentice, and he treated me like a knight's equal.
+> renault: He was kind to everyone. It was his great talent. Do not speak of him again, Proudmoore.
+> jaina: ...All right. I'm sorry he's gone, Renault.
+
+@ trigger=zone_enter where=stratholme
+renault: Stratholme. You were here with the prince, Proudmoore. The day he did what had to be done.
+> jaina: I was here the day he decided it had to be done. I walked away.
+> renault: And he purged it. The Crusade only finishes what he began.
+> jaina: Look where it led him, Mograine. Look what he is now.
+> renault: He lost his nerve for the Light and found it for the dead. The Crusade will not make that mistake.
+
+@ trigger=zone_enter where=theramore,dustwallow
+jaina: Welcome to Theramore, Commander. Please don't purify the dockhands.
+> renault: Orcs on your roads and refugees in your streets. You left Lordaeron to die, and built this.
+> jaina: I left to save who I could. Some of us leave. Some of us stay and burn. Neither is clean.
+> renault: Some of us stay and burn the right things.
+
+@ trigger=zone_enter where=dalaran,alterac
+renault: Dalaran. Kel'Thuzad studied here. Your masters taught him.
+> jaina: And Antonidas cast him out when he turned to necromancy. Years before the plague.
+> renault: Too late. A man who turns once will turn again. You throw him out. We would have hanged him.
+> jaina: You'd hang half the world on "might turn", Mograine.
+> renault: Half the world might.
+
+@ trigger=idle
+jaina: Whitemane brings you back every time you fall. Doesn't it frighten you?
+> renault: Why would it frighten me?
+> jaina: I've seen what comes back when the dead are made to rise. I watched Arthas become it.
+> renault: That is the Scourge. This is the Light. Sally would never bring back something wrong.
+> jaina: I'm sure she believes that.
+> renault: She does. So do I. Every time.
+
+@ trigger=zone_enter where=naxxramas
+jaina: Kel'Thuzad's necropolis. He raised the strongest of the Silver Hand to ride for him, I'm told.
+> renault: I am aware.
+> jaina: Renault, if your father is in here...
+> renault: Then we kill him. And you will not look at me while we do it, Proudmoore. Is that understood?
+> jaina: ...Understood.
+
+@ trigger=combat_start ctype=undead
+renault: Scourge! Proudmoore, burn them behind me!
+> jaina: Gladly. Keep your shield where I can see it.
+> renault: My shield is always where it should be. Burn!

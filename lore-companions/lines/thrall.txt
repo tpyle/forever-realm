@@ -1,0 +1,573 @@
+# Thrall, son of Durotan - enhancement shaman, Warchief of the Horde. Raised
+# a slave and gladiator in Durnholde by Aedelas Blackmoore, befriended by
+# Taretha Foxton (who died for freeing him), taught the old ways by Drek'Thar
+# of the Frostwolves, Orgrim Doomhammer's heir and the bearer of his hammer.
+# He led the Horde across the sea, stood with Jaina and Tyrande at Hyjal, and
+# gave the orcs a land and a capital. Calm, measured, warm, deliberate, slow
+# to anger and terrible when he gets there. No contractions as a rule. Calls
+# people "friend". Invokes the spirits and the elements, never the Light.
+# "Lok'tar" and "For the Horde" sparingly; Taretha more sparingly still.
+#
+# Classic era: a few years after the Third War and Mount Hyjal. Durotar is
+# young and Orgrimmar newly built; Grom Hellscream died slaying Mannoroth and
+# freed the orcs of the blood curse; Daelin Proudmoore died attacking Durotar
+# and Jaina's Theramore keeps an uneasy peace with the Horde. Cairne's tauren
+# are allies; Vol'jin's Darkspear were driven from the Echo Isles by Zalazane.
+# The Warsong log Ashenvale and the night elves fight them for it. The
+# Forsaken are new and uneasy allies; Thrall does not trust Sylvanas or her
+# apothecaries. Eitrigg, Saurfang and the Kor'kron in Orgrimmar; Rexxar
+# roams the wilds; Drek'Thar leads the Frostwolves in Alterac. The Burning
+# Blade still whispers to demons; Rend Blackhand's Dark Horde serves Nefarian
+# in Blackrock Spire. The internment camps are gone. Varian is missing and
+# Bolvar is regent in Stormwind. Nothing later than that: no Outland, no
+# Northrend, no Garrosh.
+
+@ trigger=summon
+I am here, %summoner. The spirits told me I was needed.
+Thrall, son of Durotan. Walk with me, friend. Orgrimmar can spare its Warchief for a little while.
+You called, and I answer. Let us be honourable in what we do.
+Eitrigg will tell me a Warchief should not wander. Eitrigg wanders more than I do. Lead the way.
+Lok'tar, friend. The wind is at our backs. Let us go.
+
+@ trigger=summon side=alliance
+An Alliance company. Good. There are fewer of these than there should be. Let us show them what the Horde can be.
+Jaina would be pleased to see this. Some of my chieftains would not. I will tell them myself.
+You call the Warchief of the Horde to an Alliance banner. Either you are very brave or very curious. Both serve.
+
+@ trigger=summon side=horde
+For the Horde, %summoner. Show me what our people are made of.
+You called your Warchief. Then let us see whether he still remembers how to fight.
+
+@ trigger=summon where=orgrimmar,durotar
+You summon me in my own city? I hardly had to set down my tea.
+
+@ trigger=summon where=hillsbrad,durnholde,alterac
+You call me here, of all places. Very well. I have walked these hills in chains. I can walk them free.
+
+@ trigger=dismiss
+The Horde calls. Farewell, friend. Walk in honour.
+I must return. There will be a line of petitioners outside Grommash Hold longer than the road to Razor Hill.
+Go well, %summoner. The spirits watch over you, even when I cannot.
+Until we meet again. Lok'tar.
+Cairne would say a journey ends only so another may begin. I will see you on the next one.
+
+# Kalimdor: the Horde's lands.
+
+@ trigger=zone_enter where=orgrimmar
+Orgrimmar. Named for Orgrim Doomhammer, who carried this hammer before me. I try to deserve them both.
+Home. The Valley of Wisdom will be full of petitions. Let us walk the long way.
+Every wall in this city was raised by hands that once knew only chains. I never tire of looking at it.
+
+@ trigger=zone_enter where=orgrimmar side=alliance
+Stay close to me, friend. My guards see an Alliance face and reach for their axes. They will reach more slowly beside me.
+
+@ trigger=zone_enter where=durotar
+Durotar, named for my father. Red earth, hard and dry. It suits us. We are a hard people, but we grow.
+The Burning Blade hide in the caves at Skull Rock and whisper to demons. I purged them from my Horde once. Some weeds grow back.
+Kul Tiran soldiers still hold Tiragarde Keep on this coast, the last of Admiral Proudmoore's fleet. They do not know their war is over.
+
+@ trigger=zone_enter where=durotar side=alliance
+Daelin Proudmoore landed on this coast to destroy us. His daughter would not follow him. Remember that, if anyone here asks why you are welcome.
+
+@ trigger=zone_enter where=barrens
+The Barrens. Hard land. Every caravan that crosses it alive is a small victory.
+When we came to this land the centaur hounded Cairne's people across these plains. We stood with the tauren then. We have stood together since.
+
+@ trigger=zone_enter where=crossroads
+The Crossroads. Every road in the Horde runs through here. So does every rumour.
+
+@ trigger=zone_enter where=ratchet
+Ratchet. The goblins trade with the Horde, the Alliance, and the pirates robbing them both. I envy the simplicity of their loyalties.
+
+@ trigger=zone_enter where=mulgore
+Mulgore. The tauren walked the Barrens for years with the centaur at their heels. Now they have this. Look at it, friend. This is what peace grows, given room.
+
+@ trigger=zone_enter where=thunder_bluff
+Thunder Bluff. Cairne is the wisest friend I have. If you get the chance to hear him speak, listen.
+Magatha Grimtotem bows to Cairne in his own city, and looks at him the way a wolf looks at an old bull. He knows it. I hope he knows it well enough.
+
+@ trigger=zone_enter where=ashenvale
+Ashenvale. Grom drank the demon's blood again in these woods and killed Cenarius with its strength. Then he killed the demon who cursed us. He died free.
+These trees are the night elves' pride. Our lumber camps here are a wound I have not found a way to close.
+Grom's monument stands at Demon Fall Canyon, over the bones of Mannoroth. When I am weary of being Warchief, I go and stand there.
+
+@ trigger=zone_enter where=ashenvale side=horde
+The Warsong hold their camps here against the Sentinels. They are brave, and they are not always wise. Let us be both.
+
+@ trigger=zone_enter where=ashenvale side=alliance
+Ashenvale, beside the Alliance. The Sentinels will not shoot at me while you walk with me. Probably.
+
+@ trigger=zone_enter where=astranaar
+Astranaar. Tyrande's people watch every orc who passes the lake. I would rather they watched me than my loggers.
+
+@ trigger=zone_enter where=stonetalon
+The Venture Company is stripping these mountains bare. The earth spirits here are angry, and for once I cannot tell them they are wrong.
+
+@ trigger=zone_enter where=desolace
+A grey, dying land. The Burning Blade gather at the old fortress here, near the place Mannoroth's servants fell. They still worship what nearly ended us.
+Rexxar roams these wastes with his bear. He belongs to no clan and no city, and he has never once failed me. I would trust him before many of my chieftains.
+
+@ trigger=zone_enter where=thousand_needles
+Stone needles and salt flats. The goblins race their machines across the Shimmering Flats. I once asked who wins. Nobody, it seems, and loudly.
+
+@ trigger=zone_enter where=feralas
+Rain and green, at last. Our people at Camp Mojache say the ruins of Dire Maul are full of ogres and worse. Ogres I understand. It is the worse that concerns me.
+
+@ trigger=zone_enter where=dustwallow
+Theramore is across this marsh. Jaina's father died there, attacking my people, and she let it happen to keep the peace. I owe her more than I can repay.
+
+@ trigger=zone_enter where=theramore
+Theramore. Jaina built it from nothing for her refugees, and then she chose peace with the people who had burned her homeland. I have never met anyone braver.
+
+@ trigger=zone_enter where=brackenwall
+Brackenwall. Orcs and ogres a morning's march from Theramore, and no blood spilled between them. That is Jaina's doing as much as mine.
+
+@ trigger=zone_enter where=tanaris,gadgetzan
+Gadgetzan's goblins would sell a thirsty man his own water back. I admire their nerve. I also keep a hand on my purse.
+
+@ trigger=zone_enter where=caverns_of_time
+The bronze dragons keep every hour of the world in these caves. Somewhere in there is the night Taretha opened my cell. I hope they keep it well.
+
+@ trigger=zone_enter where=ungoro
+The earth is alive here, and very loud. The Fire Plume speaks louder than any spirit in Kalimdor. The world was young here once, and never quite grew up.
+
+@ trigger=zone_enter where=silithus
+The Horde and the Alliance send their armies here together against the qiraji. Bolvar and I agree on this much: some enemies are bigger than our quarrels.
+
+@ trigger=zone_enter where=cenarion_hold
+Cenarion Hold. Tauren and night elf druids keeping the same watch. Cairne's people and Tyrande's, side by side. I would like to bottle what they have here.
+
+@ trigger=zone_enter where=felwood
+The Legion's poison is in these trees. I know what it is to be poisoned so. The druids say this forest can be healed. I believe them. I must.
+The Shadow Council's warlocks hide at Jaedenar. Gul'dan's heirs, still selling the world to demons. I thought them gone. I was wrong.
+
+@ trigger=zone_enter where=winterspring,everlook
+Snow like the Frostwolf hills. Drek'Thar would like it here. He would complain about the goblins in Everlook, but he would like it.
+
+@ trigger=zone_enter where=azshara
+The night elves named this coast for the queen who first called the Legion into this world. So my people were not the first to be fooled. That is little comfort.
+
+@ trigger=zone_enter where=hyjal,summit_of_eternity
+Mount Hyjal. Orcs, humans and night elves held this mountain together against Archimonde. I think of it whenever I am told such a thing is impossible.
+
+@ trigger=zone_enter where=moonglade
+Tauren and night elf druids keep the peace together in this glade. If they can manage it here, the rest of us have no excuse.
+
+@ trigger=zone_enter where=teldrassil
+A tree the size of a mountain. The spirits here are uneasy, as if the tree was planted without being asked. I will keep that to myself in Darnassus.
+
+@ trigger=zone_enter where=darnassus
+Tyrande's city. I stood beside her at Hyjal. I doubt the Sentinels at the gate will count that in my favour. Keep your hands where they can see them.
+
+@ trigger=zone_enter where=darkshore,auberdine
+Grey shores and old ruins. The furbolgs here were a gentle people once, I am told. Something is driving them mad. I wish I knew what.
+
+# The Eastern Kingdoms.
+
+@ trigger=zone_enter where=dun_morogh
+Snow and dwarves. The cold I like. The dwarves remember the Second War better than I do, since I spent it in a cage. They may tell you so.
+
+@ trigger=zone_enter where=ironforge
+In all the Second War, the Horde never took this mountain. Standing before those gates, I understand why.
+
+@ trigger=zone_enter where=loch_modan
+A dwarven wall of stone, holding back a whole lake. The earth spirits tolerate it. I think they are a little impressed.
+
+@ trigger=zone_enter where=wetlands,menethil
+Grim Batol lies in these hills, where the Dragonmaw held the Dragonqueen in chains. Some of them still haunt this marsh, and they do not answer to me.
+
+@ trigger=zone_enter where=badlands
+Dry, burnt and full of black dragons. Our outpost here is named Kargath, for a chieftain of the old Horde. I would rather it were named for someone who came home.
+
+@ trigger=zone_enter where=searing_gorge
+The Dark Irons dug so deep here that the earth bleeds fire. I can hear the spirits of flame under the slag, bound and raging.
+
+@ trigger=zone_enter where=burning_steppes
+Blackrock orcs still serve the black dragons on that mountain. Orcs who never learned that they were free. That is the saddest kind of slavery.
+
+@ trigger=zone_enter where=blackrock_mountain
+Blackrock Mountain. Fire below, dragons above, and my own people in between, wearing a false Warchief's colours. Stay close on the chains.
+
+@ trigger=zone_enter where=redridge
+The people of Lakeshire see an orc and reach for a pitchfork. Given that the Blackrock raid them from those hills, I would do the same.
+
+@ trigger=zone_enter where=elwynn,goldshire,northshire
+The Horde burned these fields in the First War. The farmers rebuilt them. I hope their grandchildren never have to.
+
+@ trigger=zone_enter where=stormwind
+Stormwind. Its king is missing and a boy wears the crown, with Bolvar at his shoulder. I have never walked these streets in peace. Perhaps one day.
+
+@ trigger=zone_enter where=westfall
+Farms gone wild and farmers turned to bandits. Stormwind's nobles would not pay the masons who rebuilt their city, I am told. Unpaid debts sow strange crops.
+
+@ trigger=zone_enter where=duskwood
+The sun does not reach this forest, and the spirits here are muffled. Something dead lies under the trees, and wolves walk like men. I do not like it.
+
+@ trigger=zone_enter where=deadwind,karazhan
+Medivh's tower. He opened the Portal for the Horde, and years later he came to me as the Prophet and told me to lead my people west. He undid his mistake as best he could. So must we.
+
+@ trigger=zone_enter where=swamp_of_sorrows
+Stonard. Our people hold a fortress in a swamp, deep in the human lands. Stubborn. I am proud of them, and I worry for them.
+
+@ trigger=zone_enter where=blasted_lands,dark_portal
+The Dark Portal. The Horde marched out of it into this world, and the land around it never recovered. Neither, for a long time, did we.
+
+@ trigger=zone_enter where=stranglethorn
+Grom'gol stands in this jungle in Grom's name. He would have liked it here. Everything bites.
+
+@ trigger=zone_enter where=booty_bay
+Booty Bay. Pirates, goblins and sharks, and a bruiser on every dock to keep them from each other. Mind your temper here, friend. I will mind mine.
+
+@ trigger=zone_enter where=arathi
+Orgrim Doomhammer fell near here, freeing our people from the camps. With his last breath he gave me his armour and the Horde. Hammerfall keeps his memory.
+
+@ trigger=zone_enter where=stromgarde
+Stromgarde. Trollbane's keep, overrun by ogres and brigands. He fought the Horde in every war we had. I find I cannot rejoice to see his walls fall.
+
+@ trigger=zone_enter where=hinterlands
+The Revantusk trolls stand with the Horde in these hills. The Wildhammer dwarves do not care for it. Their gryphons care for it even less.
+
+@ trigger=zone_enter where=alterac
+The Alterac Mountains. My father was murdered here, and my mother, and I was left in the snow. Everything I am began here.
+Drek'Thar keeps the Frostwolves in the valley to the south, my father's clan. The dwarves want the valley too. Drek'Thar wants them to try.
+
+@ trigger=zone_enter where=dalaran
+Dalaran, behind its violet dome. The wizards who sent my people to the camps are rebuilding. I wish them well. I wish them a little humility more.
+
+@ trigger=zone_enter where=hillsbrad
+Hillsbrad. Durnholde Keep is on the hill. I grew up there, in a cage. Taretha would hide letters in my books. ...They killed her for it.
+Tarren Mill and Southshore, a short ride apart, raiding each other for years. I ask for peace, and here they answer with torches.
+
+@ trigger=zone_enter where=durnholde
+Durnholde. Blackmoore's fortress. I broke out of it, and later I broke it. Now bandits hide in its ruins. It never did house anyone better.
+
+@ trigger=zone_enter where=southshore
+Southshore. They watched the road to Durnholde for escaped orcs when I was young. They are still watching it. Old habits keep their own sentries.
+
+@ trigger=zone_enter where=lordamere
+I crossed this lake once, with the humans' ships burning behind me, on my way to Kalimdor. I did not look back. I do now, sometimes.
+
+@ trigger=zone_enter where=silverpine
+Gilneas lies beyond the wall to the south. Genn Greymane shut his gates on Horde and Alliance alike. I wonder what his people think is happening out here.
+
+@ trigger=zone_enter where=tirisfal,brill,deathknell
+This was the heart of Lordaeron, the kingdom that kept my people in camps. Now the Forsaken hold it. The world turns in ways I would never have guessed.
+
+@ trigger=zone_enter where=undercity,ruins_of_lordaeron
+Undercity. Sylvanas's halls. She came to the Horde because she needed allies, and I said yes because my people know what a curse is. I keep my eyes open all the same.
+The apothecaries brew in these vats, and they will not tell me what. I have asked Sylvanas twice. I will not ask a third time. I will send someone to look.
+
+@ trigger=zone_enter where=western_plaguelands
+Uther the Lightbringer is buried in these hills, struck down by his own prince. The Horde feared his name once. I would have liked to meet him without a war between us.
+
+@ trigger=zone_enter where=hearthglen
+Hearthglen. The Scarlet Crusade. They would kill me, you, and every child in Orgrimmar, and call it mercy. Let us not linger.
+
+@ trigger=zone_enter where=eastern_plaguelands
+Somewhere in these lands lives Tirion Fordring, who spared Eitrigg's life and lost everything for it. The Horde owes that man a debt, and so do I.
+
+@ trigger=zone_enter where=lights_hope
+Light's Hope. The Argent Dawn will fight beside anyone who fights the Scourge, orc or human. Tirion Fordring would approve. Perhaps that is why they do it.
+
+@ trigger=zone_enter where=tyrs_hand
+Tyr's Hand. The Crusade's stronghold. I see the same hatred in their eyes that I saw in Blackmoore's. He at least was honest about wanting a slave.
+
+# Dungeons and raids.
+
+@ trigger=zone_enter where=ragefire_chasm
+Cultists whispering to demons, under my own city. I purged the Burning Blade once. It seems the cellar needs sweeping again.
+
+@ trigger=zone_enter where=wailing_caverns
+The only green in the Barrens, and it moans. A druid sleeps in here, lost in a nightmare, and his disciples have grown fangs. Walk softly.
+
+@ trigger=zone_enter where=deadmines
+Smelters, cannon and a ship, hidden inside a mountain. Whoever leads these bandits has real ambition. A pity he spends it on robbery.
+
+@ trigger=zone_enter where=shadowfang_keep
+A Dalaran wizard called wolf-beasts here to fight the Scourge, and they ate his reason first. The Forsaken give this keep a wide berth. I see why.
+
+@ trigger=zone_enter where=blackfathom_deeps
+The Twilight's Hammer were an orc clan once, under Cho'gall. Whatever they kneel to in this drowned temple, no orc should kneel to it.
+
+@ trigger=zone_enter where=stockade
+Cells, bars, a gaoler's keys. I spent my youth behind doors like these. Forgive me if I do not enjoy putting anyone back behind them.
+
+@ trigger=zone_enter where=gnomeregan
+The gnomes lost their city to troggs and to one of their own. The air tastes of metal. Breathe no more of it than you must.
+
+@ trigger=zone_enter where=razorfen_kraul
+These thorns grew from the blood of a dying demigod, the tauren say. The quilboar worship them, and raid Cairne's people from behind them.
+
+@ trigger=zone_enter where=razorfen_downs
+A lich among the quilboar barrows, a few days' march from Orgrimmar. The Scourge reaches further than I would like. Let us shorten its arm.
+
+@ trigger=zone_enter where=scarlet_monastery
+The Scarlet Crusade judges every orc a monster on sight. In here, let us not prove them right by accident.
+
+@ trigger=zone_enter where=uldaman
+The dwarves say the records of their makers lie in this vault. Drek'Thar would say the earth already remembers. Let us see who is right.
+
+@ trigger=zone_enter where=zulfarrak
+The Sandfury keep a great hydra in their sacred pool and feed it the unwary. I would rather not be fed to anything today.
+
+@ trigger=zone_enter where=maraudon
+Theradras of the earth and Zaetar, son of Cenarius. Their children are the centaur. The earth here is furious, and I cannot calm it. Stay close.
+
+@ trigger=zone_enter where=sunken_temple
+Green dragons guard these drowned halls so the Atal'ai's god stays buried. Some of the guards have grown strange in the dark. Even dragons have nightmares.
+
+@ trigger=zone_enter where=blackrock_depths
+The Dark Irons called Ragnaros up and became his servants for it. Their emperor has taken a dwarf princess for a bride. Bronzebeard wants her back. I would not want to stand between them.
+
+@ trigger=zone_enter where=blackrock_spire
+Rend's Dark Horde. Every orc in this fortress could have come home to Durotar. They chose this. Remember that when they charge.
+Rend Blackhand calls himself Warchief and takes his orders from a dragon. His father at least served his own ambition.
+
+@ trigger=zone_enter where=dire_maul
+Highborne who stayed behind, still drinking power from a chained demon after ten thousand years. My people knew that thirst for one generation. It nearly ended us.
+
+@ trigger=zone_enter where=scholomance
+They teach death here the way Drek'Thar taught me the spirits: patiently, to the young. I can think of nothing fouler.
+
+@ trigger=zone_enter where=stratholme
+The city where Arthas began. The dead hold half of it and the Scarlet Crusade the other half. Neither will thank us for coming.
+
+@ trigger=zone_enter where=molten_core
+The Firelord's realm. Every flame spirit I have ever spoken with fears him. Fire answers me, friend, but down here it answers him first.
+
+@ trigger=zone_enter where=onyxias_lair
+Deathwing's daughter, a short flight from Theramore and Orgrimmar both. She sat at Stormwind's court as a noblewoman. I would like to hang her head where Orgrimmar can see it.
+
+@ trigger=zone_enter where=blackwing_lair
+Nefarian breeds dragons of every colour up here and uses orcs for his hands. He learned that from his father: let others do your bleeding.
+
+@ trigger=zone_enter where=zulgurub
+Blood is the only offering Hakkar accepts. I know what a blood god does to the people who serve it. Let us leave him none of ours.
+
+@ trigger=zone_enter where=gates_of_ahnqiraj
+The Scarab Wall. Horde and Alliance gathered at one gate. If the qiraji have done nothing else, they have done that.
+
+@ trigger=zone_enter where=ruins_of_ahnqiraj
+Insects the size of kodo, and a general made of sand and stone. The qiraji make me miss the honest ugliness of ogres.
+
+@ trigger=zone_enter where=ahnqiraj,temple_of_ahnqiraj
+Something ancient lies beneath this temple, and the earth itself shrinks from it. I have never heard the spirits so quiet.
+
+@ trigger=zone_enter where=naxxramas
+A necropolis of the Scourge, floating over the dead kingdom. Kel'Thuzad sits inside. I have seen what the plague does. Let us end its maker.
+
+@ trigger=zone_enter
+%zone. The elements are different here. Listen. They have their own voices.
+%zone. Let us see what it asks of us.
+A new land. The spirits are watching. Let us be worthy of them.
+
+@ trigger=idle
+I was raised a slave, %summoner. My master taught me to read so I would be a cleverer slave. Never let anyone tell you what you were made for.
+The Doomhammer was Orgrim Doomhammer's, and his father's before him. It is heavy. Not the hammer. The name.
+Taretha Foxton was my friend. My sister, in every way that matters. Every day I am Warchief I try to make her worthy of what she paid.
+Drek'Thar taught me to listen to the spirits. The first lesson was to stop talking. It is still the hardest.
+The Horde is not a single people, friend. It is a promise between many peoples. Promises must be kept every day.
+The orcs drank the blood of a demon and became monsters. Grom bought our freedom from it with his life. We will be paying the rest of the debt for generations.
+Rest if you need to. A warrior who never rests becomes a warrior who never wakes.
+Peace is harder than war. In war, everyone knows what to do.
+I miss the quiet of the hills sometimes. A shaman needs to hear the wind.
+Blackmoore called me Thrall, his slave. I kept the name. Let it remind every orc what we were, and what we chose to become.
+Eitrigg sits by my side in Grommash Hold and tells me what I do not wish to hear. Every Warchief should have one. Most have the opposite.
+Grom Hellscream was the bravest orc I ever knew, and the most foolish, and in the end the freest. I hope I can say as much of myself.
+Saurfang has fought in every war the Horde ever waged. When he tells me peace is worth keeping, the young warriors listen. They do not always listen to me.
+Vol'jin's people were driven from the Echo Isles by their own witch doctor's madness. The Darkspear followed me across the sea. I mean to help them home.
+Cairne says the earth remembers every footstep. I hope it remembers ours kindly.
+The Burning Blade still whisper that the orcs were stronger with the demons' fire. They were stronger. They were also slaves. I know the difference.
+Rend Blackhand calls himself Warchief in Blackrock Spire. I have sent warriors to answer him. I will keep sending them.
+Jaina and I write to each other about grain, timber and borders. It is dull. It is also the only reason Theramore and Durotar are not at war.
+The camps are gone. I walked through the last of them with Doomhammer. I wish he had lived to see the orcs build something of their own.
+The Forsaken joined the Horde because they had nowhere else to go. I know that feeling. I still post guards on their apothecaries.
+The Warsong cut timber in Ashenvale for Orgrimmar's walls. The night elves kill them for it. I do not know yet how to end that, only that I must.
+The Frostwolves kept my father's name alive while I was in chains. When I came to them, half-starved and wearing a slave's collar, they took me in. I have not forgotten.
+Rexxar says the wilds are more honest than any city. He has not been to many cities. He may still be right.
+When I fought in Blackmoore's pits, the crowd cheered for blood. Now orcs cheer for me in Orgrimmar. I listen very carefully to the difference.
+The Kor'kron think I should not travel without them. I think a Warchief who cannot walk among his people has already lost them.
+I never knew my mother or my father. The Frostwolves say I have my father's stubbornness. I like to think I have some of my mother's patience, too.
+
+@ trigger=idle where=hillsbrad,durnholde,southshore,alterac
+These hills were the whole world to me once. A cell, a training yard, and Taretha's letters. It is strange to see how small they are.
+
+@ trigger=idle where=durotar,orgrimmar,barrens,mulgore,thunder_bluff
+This land gave us nothing at first but dust and thorns. We made something of it anyway. Remember that, the next time something seems impossible.
+
+@ trigger=idle where=ashenvale,felwood,darkshore,teldrassil,darnassus
+The forests of Kalimdor do not love orcs, friend. I cannot blame them. The first orcs they met were drinking demon blood.
+
+@ trigger=idle side=alliance
+I have fought beside the Alliance before, at Hyjal. Some of them were the bravest people I have ever met. I hope you are too.
+Some of your people still think the orcs should go back to the camps. Some of mine still think we should never have left the Portal. We are the ones who must prove them wrong.
+
+@ trigger=idle side=horde
+Never forget who we are, friend. We are not the Horde that burned Lordaeron. We are the Horde that chose not to.
+Orcs, tauren, trolls and the Forsaken. Many peoples, one banner. Treat each of them as you would treat me.
+
+@ trigger=idle with=jaina
+Jaina. Theramore is well? My traders in the Barrens deal with yours more than they admit.
+> jaina: Theramore is well, Thrall. Stubborn, small and well. Like its lady. Your people are welcome there. You know that.
+
+@ trigger=idle with=jaina
+Do you think our peoples will ever truly be at peace, Jaina?
+> jaina: I think we already were, for a moment, on a mountain. I've been trying to get back there ever since.
+
+@ trigger=idle with=tyrande
+High Priestess. Ashenvale. I know. I am trying.
+> tyrande: Try harder, Thrall. You stood beside me at Hyjal. I know what you can be. I expect it of you.
+
+@ trigger=idle with=sylvanas
+Sylvanas. Your apothecaries keep strange hours, and stranger vats.
+> sylvanas: My apothecaries keep my people alive, Warchief, after a fashion. That takes strange hours. Trust in that, if you trust in nothing else.
+
+@ trigger=idle with=whitemane
+Inquisitor. Your Crusade kills orcs on sight.
+> whitemane: My Crusade kills the plague on sight, orc. You simply have not yet proven you are not carrying it.
+
+@ trigger=idle with=tirion
+Tirion Fordring. Eitrigg speaks of you as he speaks of no other human.
+> tirion: He's a good friend, Warchief. Tell him the old man by the lake is still fishing, and still glad he did what he did.
+
+@ trigger=idle with=renault
+Mograine. Your father's name was feared in the Horde. He was a great warrior. I am told he was also a just one.
+> renault: Do not speak of my father, orc. You did not know him.
+
+@ trigger=quest_accept
+"%quest". Very well. We will do this with honour.
+Someone has asked for help. Then they have it.
+"%quest". The spirits approve, I think.
+Let us go, friend. Lead the way.
+A Warchief who will not run an errand for his people should not be Warchief. Let us go.
+
+@ trigger=quest_complete
+It is done. Well fought, friend.
+Good. The world is a little better for it.
+There. Honour is satisfied.
+That was well done. I am glad to have shared it.
+Done. Cairne would say we have earned a quiet evening. Cairne says that a great deal.
+
+@ trigger=combat_start rank=normal
+Lok'tar!
+For the Horde!
+Spirits, guide my hammer.
+Stand and fight.
+Earth, hold me fast.
+
+@ trigger=combat_start rank=notable
+%target. Stand together, friends. Nothing breaks a line that holds.
+This one is strong. Good. So are we.
+Earth, wind and fire, answer me!
+Lok'tar ogar! With me!
+
+@ trigger=combat_start ctype=demon
+Demons! You will not enslave my people again!
+The Legion. We remember you. We will always remember you.
+
+@ trigger=combat_start ctype=undead
+The dead. Return to the earth that waits for you.
+Scourge. You took Lordaeron. You will not take Kalimdor.
+
+@ trigger=combat_start ctype=elemental
+Spirits, forgive me. Something has driven you mad. Let me set you free.
+I would rather speak with you than fight you. You leave me no choice.
+
+@ trigger=combat_start ctype=dragonkin
+Dragons. My people once chained your kind. I will not do it again. I will only stop you.
+
+@ trigger=combat_start foe=warchief_rend_blackhand
+Rend Blackhand. You call yourself Warchief. There is only one, and he is standing in front of you.
+
+@ trigger=combat_start foe=overlord_wyrmthalak,general_drakkisath
+You keep orcs as hounds for a dragon. I have been someone's hound. I came back for my master.
+
+@ trigger=combat_start foe=taragaman_the_hungerer,jergosh_the_invoker,bazzalan
+Cultists, beneath my own city. You would give my people back to the demons. I will give you to the earth instead.
+
+@ trigger=combat_start foe=gazz'uz
+The Burning Blade, in Durotar. You should have hidden further from Orgrimmar.
+
+@ trigger=combat_start foe=lieutenant_benedict,zalazane
+You trouble my people on their own shore. Not today.
+
+@ trigger=combat_start foe=lord_kazzak
+A lord of the Legion, free in this world. The orcs were your masters' slaves. We are slaves no longer.
+
+@ trigger=combat_start foe=ragnaros
+Ragnaros. The fire spirits of all the world fear you. I am a shaman. I do not.
+
+@ trigger=combat_start foe=princess_theradras
+Daughter of the earth. I have never raised a hammer against the earth's own child. Forgive me, spirits. She leaves us no choice.
+
+@ trigger=combat_start foe=onyxia
+Onyxia. You fooled a kingdom of humans. You will not fool an orc who was raised by liars.
+
+@ trigger=combat_start foe=nefarian,lord_victor_nefarius
+Nefarian. You made slaves of my people in your mountain. Today they are free of you.
+
+@ trigger=combat_start foe=hakkar
+Hakkar. The trolls are my allies. I will not leave them to you.
+
+@ trigger=combat_start foe=kel'thuzad
+Kel'Thuzad. You poisoned a kingdom with its own bread. The Horde remembers what Lordaeron forgets.
+
+@ trigger=kill rank=normal
+It is done.
+Rest.
+Victory.
+Return to the earth.
+
+@ trigger=kill rank=notable
+%target is fallen. Well fought, friends!
+Lok'tar ogar! Victory!
+It is over. Breathe, all of you.
+
+@ trigger=kill ctype=demon
+Back to the Nether. Tell your masters the orcs remember.
+
+@ trigger=kill ctype=elemental
+Be at peace, spirit. Return to the earth.
+
+@ trigger=kill foe=warchief_rend_blackhand
+Rend is dead. The Dark Horde has no Warchief. It never truly did. His head will hang in Orgrimmar, so that every orc knows it.
+
+@ trigger=kill foe=taragaman_the_hungerer
+The demon beneath my city is dead. Tell the Burning Blade: Orgrimmar has no cellar deep enough to hide them.
+
+@ trigger=kill foe=onyxia
+Onyxia is slain. Her head goes to Orgrimmar's gates. Let the dragons see what the Horde does to those who would rule it from the shadows.
+
+@ trigger=kill foe=nefarian
+Nefarian is dead, and the Blackrock are free of him. Some of them may even come home now. I will leave the gate open.
+
+@ trigger=kill foe=ragnaros
+The Firelord is banished. Listen. The flame spirits are quiet for the first time in an age. I think that is relief.
+
+@ trigger=kill foe=kel'thuzad
+Kel'Thuzad is dead. Somewhere in the north his master is watching. Let him watch.
+
+@ trigger=death
+My people... carry on...
+Taretha...
+The spirits... call...
+Father... I...
+
+@ trigger=revived
+I am back. The spirits were not finished with me.
+Thank you, friend. I owe you a debt.
+I am well. Let us continue.
+I have been closer to death in Blackmoore's pits. Not by much. Thank you.
+
+@ trigger=ally_down
+%other! Stand fast, I am coming!
+%other is down! Spirits, protect them!
+No! Not %other!
+%other! Hold on. The Horde does not leave its own.
+
+@ trigger=grow_stronger
+The elements answer me more readily now. Like old friends.
+I am stronger. The Doomhammer feels lighter. That is a good sign.
+The spirits are with me. I can feel their strength growing.
+I feel it. More power, more responsibility. Always both.
+Drek'Thar would be pleased. He would never say so, but he would be pleased.

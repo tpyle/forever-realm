@@ -1,0 +1,56 @@
+# Tirion Fordring and Tyrande Whisperwind, in the Classic era.
+# Strangers: an exiled human hermit and the High Priestess of Elune. She is
+# formal, no contractions, wary of the Horde he defended; he is plain,
+# courteous, a little in awe and too honest to show it. They find common
+# ground in long vigils and in loved ones who do not come home.
+
+@ trigger=idle
+tirion: My knees don't take kindly to the road any more, High Priestess. I don't know how you manage it, at your age. Begging your pardon.
+> tyrande: Night elves do not complain of their knees, Fordring.
+> tirion: No?
+> tyrande: Not where humans can hear. That is not the same thing.
+
+@ trigger=idle
+tyrande: They say you gave up everything for one orc. Was he worth it?
+> tirion: Eitrigg? He saved my life. Then he saved my soul, though he'd laugh to hear me say it.
+> tyrande: I have watched the Horde cut down my forests. It is hard for me to see what you saw.
+> tirion: It was hard for me too. I only had to see it in one orc. That was enough to start.
+
+@ trigger=idle
+tyrande: You live alone, I am told. By a lake, in the dead lands.
+> tirion: Five years now. It's quiet. The fish don't argue.
+> tyrande: My people kept a vigil of ten thousand years, waiting for our druids to wake. I know something of waiting by water.
+> tirion: Did they wake, in the end?
+> tyrande: Most of them. Not the one I waited for longest. He sleeps still.
+> tirion: ...I'm sorry. I've a son who thinks I'm dead. It's not the same, but it rhymes.
+
+@ trigger=zone_enter where=ashenvale,astranaar
+tyrande: Ashenvale. Every stump here was cut for Orgrimmar's walls.
+> tirion: I see them. I'll not pretend I don't.
+> tyrande: And you still speak for the orcs?
+> tirion: I speak for the one who spared me, and I hope for the rest. Hope's cheap, High Priestess. That's why I can afford so much of it.
+> tyrande: It is not cheap, Fordring. It is only paid for later.
+
+@ trigger=zone_enter where=eastern_plaguelands,western_plaguelands
+tyrande: This land is sick to its roots. How do you live in it?
+> tirion: Same way you'd sit by a sick friend's bed. You stay, and you don't make a fuss about the smell.
+> tyrande: A druid would say the land can be healed.
+> tirion: Then send me a druid. I'll catch him a fish and show him where to start.
+
+@ trigger=idle
+tirion: Your goddess and my Light. Do you suppose they're the same thing, wearing different faces?
+> tyrande: Elune does not tell me what she is. Only where to stand.
+> tirion: Ha. The Light's the same. Never a word of explanation. Just a feeling in your hands that says, here. Stand here.
+> tyrande: Then perhaps they are sisters, Fordring. Both very bad at letters.
+
+@ trigger=zone_enter where=darnassus
+tirion: I'll mind my boots, High Priestess. I don't want to scuff a temple older than my whole kingdom.
+> tyrande: The temple is younger than you think. We built it after Hyjal. Everything we have is newer than we would like.
+> tirion: Then we've that in common too. I'm rebuilding from a fishing hut.
+> tyrande: Every kingdom began as a hut, Tirion Fordring. Some of them should have stayed one.
+
+@ trigger=zone_enter where=hyjal
+tyrande: Here we held the line against Archimonde. Orc, human and night elf, side by side.
+> tirion: I'd have given a lot to see that. Men and orcs, together, and nobody on trial for it.
+> tyrande: You would have been welcome on that mountain, Fordring.
+> tirion: That's the kindest thing anyone's said to me in years. Thank you.

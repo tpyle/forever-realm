@@ -1,0 +1,60 @@
+# Scarlet Commander Renault Mograine and Tyrande Whisperwind, in the Classic
+# era. To him she is a heathen and her goddess a moon; to her he is a young
+# man with something rotting under the armour, and she sees more than he
+# wants her to without knowing why. They agree, briefly, about the Horde.
+# Tyrande speaks formally, without contractions.
+
+@ trigger=idle
+tyrande: You flinch whenever someone speaks of your father, Commander.
+> renault: I do not flinch.
+> tyrande: I have watched one son of a great house envy another for ten thousand years. I know the look. It ends badly for everyone.
+> renault: Keep your fables to yourself, priestess. My family is my own affair.
+
+@ trigger=idle
+renault: Your army is all women, I am told. In Lordaeron we would call that desperation.
+> tyrande: In Kalimdor we called it the Long Vigil. Our men slept for thousands of years, and we held the forests.
+> renault: And held them well, I suppose.
+> tyrande: Well enough that you are speaking to me, Mograine, and not to a demon.
+
+@ trigger=idle
+tyrande: How many times have you died, Commander?
+> renault: Enough. Whitemane raises me. I get up.
+> tyrande: And each time you come back a little angrier. I have seen that before. It is rarely the dying that does it.
+> renault: It is duty, night elf. You would not understand.
+> tyrande: I have kept my vigil longer than your kingdom has stood, Mograine. I have never once needed to die for it.
+
+@ trigger=idle
+renault: Does your moon ever answer you, priestess?
+> tyrande: Elune answers those who listen, Mograine.
+> renault: The Light answers those who act.
+> tyrande: Then you must hear a great deal. And yet you never seem to be at peace.
+
+@ trigger=zone_enter where=ashenvale,astranaar
+renault: The orcs cut your forest and you kill them for it. Good. On that, priestess, the Crusade agrees with you.
+> tyrande: I do not kill them for sport, Commander. I kill them because they will not stop.
+> renault: That is how every crusade begins.
+> tyrande: Yes. And I have seen how they end. Mine will not end in a burning village.
+
+@ trigger=zone_enter where=darnassus,teldrassil
+renault: A city in a tree, and not a single wall. How do you sleep?
+> tyrande: Behind the Sentinels, Commander. Soundly.
+> renault: Lordaeron slept soundly too. Then the grain came.
+> tyrande: I have not forgotten your plague. But fear makes poor walls. You build yours very high.
+
+@ trigger=zone_enter where=tirisfal,scarlet_monastery
+tyrande: This is your home? The forest weeps here, Commander. It has seen too much fire.
+> renault: It has seen too many corpses. The fire is the cure.
+> tyrande: I have heard that said before, in an older forest, by people very sure of themselves.
+> renault: And were they wrong?
+> tyrande: They were the Highborne. Ask Azshara. If you can find her.
+
+@ trigger=combat_start ctype=demon
+tyrande: Demon! Mograine, hold it there. Elune's light will do the rest.
+> renault: Hold it? I will break it.
+> tyrande: Hold it, Commander. Pride has lost more battles against the Legion than any blade.
+
+@ trigger=revived
+renault: Up again. Do not look at me like that, priestess.
+> tyrande: I only wonder who you are trying so hard to come back to.
+> renault: The Crusade.
+> tyrande: Of course. The Crusade.

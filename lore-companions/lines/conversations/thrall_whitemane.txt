@@ -1,0 +1,62 @@
+# Thrall and High Inquisitor Whitemane, in the Classic era. To her he is the
+# beast that broke out of Durnholde, Warchief of a Horde that harbours walking
+# corpses; Lordaeron taxed its people to pen the orcs, and the orcs are free
+# while Lordaeron is dust. He is patient with her the way he was patient with
+# his gaolers. She heals him anyway, and hates that she does.
+
+@ trigger=idle
+whitemane: Lordaeron taxed my mother's village to keep your kind in pens, orc. Do you know that?
+> thrall: I know it. I was in one of those pens. Your taxes paid for my chains.
+> whitemane: And for your bread. You ate better in Durnholde than my village did that winter.
+> thrall: Then we were both robbed by the same men, Inquisitor. Blackmoore grew rich on the pair of us.
+> whitemane: Do not presume to share my grievances, beast.
+
+@ trigger=idle
+whitemane: You took the Forsaken into your Horde. The dead walk under your banner.
+> thrall: They fight the Scourge, as you do. Their queen hates the Lich King more than any of us.
+> whitemane: They are the Scourge, orc. They simply have not been told.
+> thrall: My people were called demons once, Inquisitor, with better reason. I will not hang a people for what was done to them.
+> whitemane: That is why your Horde will rot from within.
+
+@ trigger=idle
+thrall: You healed me in that last fight. You did not have to.
+> whitemane: Your blood was on my robes either way. Better it stayed inside you.
+> thrall: Thank you, Inquisitor.
+> whitemane: Do not thank me. I would do the same for a mule.
+
+@ trigger=idle
+whitemane: You carry a hammer like a smith's. Did your masters teach you that, too?
+> thrall: They taught me to fight in a pit, for coin. The hammer was Orgrim Doomhammer's. He taught me what to fight for.
+> whitemane: The butcher of Lordaeron. You carry his weapon proudly.
+> thrall: I carry it carefully. That is not the same thing.
+
+@ trigger=zone_enter where=durnholde,hillsbrad
+whitemane: Durnholde. Lordaeron showed your kind mercy here. Food, roofs, guards to keep the peasants off you.
+> thrall: I remember the roofs, Inquisitor. I remember the guards better.
+> whitemane: And when the mercy ran out, you burned the keep.
+> thrall: When it ran out, they threw the head of the girl who freed me over the wall. Then I burned the keep.
+> whitemane: ...The Light records every life, orc. Even hers. Even yours.
+
+@ trigger=zone_enter where=scarlet_monastery
+whitemane: My Monastery. If my brothers see you inside these walls, they will cut you down where you stand.
+> thrall: Then I will stand somewhere else.
+> whitemane: You find this amusing.
+> thrall: No. I find it familiar. Every wall I have ever been inside was built to keep something like me out. Or in.
+
+@ trigger=zone_enter where=stratholme,eastern_plaguelands
+thrall: The plague did this? A whole city?
+> whitemane: The plague, and the prince who cut the city down before it could rise. The grain came from Andorhal. It reached my mother's table.
+> thrall: I am sorry, Inquisitor.
+> whitemane: Keep your pity, orc. I have no use for it. I have use for your hammer, on the dead.
+> thrall: Then you shall have it.
+
+@ trigger=zone_enter where=hearthglen,tyrs_hand
+thrall: Your Crusaders are reaching for their bows.
+> whitemane: They see an orc walking free in the Plaguelands. They are doing their duty.
+> thrall: Tell them to hold. I am walking with their High Inquisitor.
+> whitemane: That, orc, is what makes them want to shoot twice.
+
+@ trigger=combat_start ctype=undead
+whitemane: The Scourge! Strike, beast, and I will keep you standing!
+> thrall: For once, Inquisitor, we agree on the enemy.
+> whitemane: Enjoy it. It will not last.

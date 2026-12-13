@@ -1,0 +1,65 @@
+# Lady Jaina Proudmoore and Tirion Fordring, in the Classic era.
+# Jaina's father Daelin sat on the jury that exiled Tirion for sparing an orc;
+# Jaina later chose Thrall's peace over her father, and Daelin died at
+# Theramore. She has heard of Tirion from Thrall and wanted to meet him. He is
+# warm with her, a little fatherly; she is moved, and guilty for her father.
+
+@ trigger=idle
+jaina: Thrall told me about you, you know. The paladin who gave up everything for one orc. I've wanted to meet you for years.
+> tirion: And here I am, smelling of lake fish and old armour. Sorry to disappoint, my lady.
+> jaina: You haven't. Not even slightly.
+> tirion: Give it time. I'm told I improve on nobody's acquaintance.
+
+@ trigger=idle
+jaina: My father sat on your jury.
+> tirion: He did. He was honest about it. He hated orcs, and he said so to my face. I respected that more than the ones who whispered.
+> jaina: He never changed his mind. Not even at the end.
+> tirion: No. But his daughter did. Maybe that's how it works. The Light's slow, but it keeps a long account.
+> jaina: I let him die for that peace, Tirion.
+> tirion: You let him choose. That's not the same, lass. Took me years to learn the difference.
+
+@ trigger=zone_enter where=theramore
+tirion: Theramore. Orcs on the road and nobody running. You did this, Lady Proudmoore.
+> jaina: Thrall did half of it. A great many patient people did the rest.
+> tirion: Took me one orc and my whole career. You've managed thousands and kept your city.
+> jaina: Ask me again in ten years. Peace is mostly paperwork and nerve.
+> tirion: Then you've plenty of both.
+
+@ trigger=zone_enter where=dustwallow
+jaina: My father's buried out here. I don't come often.
+> tirion: Would you like a moment? I'll keep the others back.
+> jaina: ...Would you say something? A prayer. I've never known the words. He'd want a paladin's, not a mage's.
+> tirion: Light, receive Daelin Proudmoore, who was wrong about a great many things and brave about all of them. Keep him till his daughter's ready to forgive him.
+> jaina: Thank you, Tirion.
+
+@ trigger=zone_enter where=stratholme
+jaina: I was with Arthas when he came here. I left before he began.
+> tirion: I was tried in this city. He sat on my jury. He looked at me like he couldn't decide if I was a hero or a fool.
+> jaina: Which did he decide?
+> tirion: He voted to exile me, so I'd guess fool. The pity is he was half right, and he never learned which half.
+
+@ trigger=idle
+jaina: You knew Arthas before. When he was a boy.
+> tirion: I saw him take his vows. Uther's pride, standing so straight in the Cathedral you'd think the Light was holding him up.
+> jaina: It was me he used to sneak out to see. I keep wondering what I missed.
+> tirion: Everyone who loved him wonders that. Uther did, I expect, at the very end. You can't carry it, Jaina. It's too heavy for anyone.
+
+@ trigger=zone_enter where=dalaran,alterac
+jaina: Antonidas raised me in that city. He sat on your jury too, didn't he?
+> tirion: He did. Voted against me, and sent a letter afterwards. Said the law was right and I was righter, and he wished he were brave enough to say it aloud.
+> jaina: That sounds like him.
+> tirion: I kept the letter. It's in my hut, under the fishing tackle. I'll show you, if you're ever up by Darrowmere.
+
+@ trigger=zone_enter where=hearthglen
+jaina: Is it true your son is in there?
+> tirion: It's true. Highlord Taelan, in my old keep, under a red banner. His mother told him I was dead.
+> jaina: Why haven't you gone to him?
+> tirion: I'm going to. I've been going to for years. One day soon I'll have the nerve.
+> jaina: If you need someone to stand at the gate with you, I'm very good at gates.
+
+@ trigger=idle
+tirion: You're a long way from Theramore, my lady. Who's minding the peace?
+> jaina: Lady Proudmoore is minding it from wherever she happens to be standing. I have a great many letters.
+> tirion: Ha. I've had the one letter in five years, and it was from the Argent Dawn asking for my boots back.
+> jaina: Did you send them?
+> tirion: I sent them a fish. I'm told it was not appreciated.

@@ -1,0 +1,55 @@
+# Lady Sylvanas Windrunner and High Priestess Tyrande Whisperwind: two
+# archers and two commanders, ten thousand years and one death apart. The
+# high elves descend from the Highborne Tyrande's people exiled; Sylvanas
+# fights for the Horde whose loggers cut Ashenvale.
+
+@ trigger=idle
+sylvanas: Your Sentinels draw well, Whisperwind. They hold the bow a finger too low.
+> tyrande: My Sentinels were drawing bows before your people had crossed the sea, Windrunner.
+> sylvanas: And in all that time, nobody corrected them.
+> tyrande: Shall we settle it, then? One arrow each, at a hundred paces.
+> sylvanas: I do not miss, High Priestess. I would hate to embarrass your goddess.
+> tyrande: Then do not miss, Windrunner. My goddess has a very long memory, and so do I.
+
+@ trigger=idle
+tyrande: My people gave up their immortality to destroy Archimonde. Now we age, and sicken, and fear it.
+> sylvanas: And you think I have the opposite of your problem.
+> tyrande: I think you have it worse. You do not age, and you do not live.
+> sylvanas: I can do one thing very well, Whisperwind. I can wait. When you are dust, I will still be waiting.
+> tyrande: For what?
+> sylvanas: When I know, you will be the first I fail to tell.
+
+@ trigger=idle
+sylvanas: You walk by night and pray to the moon, Whisperwind. You are halfway to being one of mine.
+> tyrande: The night is Elune's, Sylvanas. It was never the grave's.
+> sylvanas: The grave does not ask permission. It simply moves in.
+> tyrande: Then I shall leave a lamp burning. Elune keep you, Windrunner, whether you wish it or not.
+
+@ trigger=idle
+tyrande: Your ancestors were Highborne, Windrunner. My people sent them across the sea for their love of magic.
+> sylvanas: And we built a kingdom on the far shore that lasted seven thousand years. Thank you for the push.
+> tyrande: Quel'Thalas fell.
+> sylvanas: It fell to a human with a sword, High Priestess. Not to magic. We were very good at magic.
+
+@ trigger=idle
+tyrande: Hyjal, Windrunner. Archimonde climbed the mountain with the Scourge in his van. Were you among them?
+> sylvanas: I was free by then. I had other dead to rule. Your mountain was spared one more banshee.
+> tyrande: I am glad of that, at least.
+> sylvanas: Do not be. I would have been very good at it.
+
+@ trigger=zone_enter where=ashenvale,astranaar
+tyrande: Ashenvale. Your Horde's axes are in these trees, Windrunner.
+> sylvanas: The orcs' axes. My people do not need timber. We live in crypts.
+> tyrande: And yet you march under the same banner.
+> sylvanas: A banner, Whisperwind. Not a vow. I would not cut your trees. I would only watch the orcs do it.
+
+@ trigger=zone_enter where=darnassus,teldrassil
+sylvanas: Your new tree, Whisperwind. Very tall. Very green. Very far from anyone who might set it alight.
+> tyrande: Do you threaten my home, Windrunner?
+> sylvanas: I admire it. My home was a forest too. I know how quickly forests burn.
+> tyrande: Then you know why my Sentinels never sleep.
+
+@ trigger=zone_enter where=feralas
+sylvanas: Eldre'Thalas. Your Highborne who stayed, still feeding on a chained demon.
+> tyrande: Azshara's courtiers. They chose the Well over their own people. They still do.
+> sylvanas: Mine chose the sea. Better choice. Worse ending.
