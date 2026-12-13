@@ -1,0 +1,1 @@
+-- Apply to the `characters` database. Nothing to roll back: the rename flag was set by mistake.
