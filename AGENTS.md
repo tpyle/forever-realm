@@ -19,8 +19,11 @@ before touching it. This file is the short list of rules and traps.
 
 - systemd units `forever-world` and `forever-bnet` (copies in
   `tools/systemd/`). Never start the binaries by hand.
-- `forever-world` allows only 3 starts in 30 minutes. If systemd refuses a
-  restart, `sudo systemctl reset-failed forever-world` and start it.
+- `forever-world` allows only 3 starts in 30 minutes, to stop a crash loop.
+  The limit counts every start, manual or automatic, clean or not. Run
+  `sudo systemctl reset-failed forever-world` before every deliberate
+  restart. Despite its name, it also resets the start counter. Automatic
+  restarts after a crash still count against the limit.
 - Ask before restarting while a player is online. Run `saveall` first.
 - World console: `timeout 5 sh -c "echo '<command>' > /run/forever-world/console"`;
   the output is in `journalctl -u forever-world`.
