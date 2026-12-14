@@ -48,12 +48,15 @@ NPC_SLOTS = {
 # A companion with no lore display in this client (display 0) gets a look built by hand: ChrCustomizationOption ->
 # ChrCustomizationChoice of her own race's model, and real client items (drawn through their own ItemModifiedAppearance)
 # by equipment slot. Her weapons are in lore_companions.py.
-#   Liadrin: High Order Skyborne female (ChrModel 219; blood elves are NPC-only in this client). Ponytail (60998), deep
-#   red hair (61023, swatch #BA1C07), fel-green eyes (61056, #49FF38), no feathers (63029); the red-and-gold Judgement
-#   plate, bare-headed so the hair shows.
+#   Liadrin: High Order Skyborne female (ChrModel 219; blood elves are NPC-only in this client). Her choices are copied
+#   from a character made for the purpose in the character creator (ponytail, red hair 62836, golden eyes 62421, no
+#   feathers); the red-and-gold Judgement plate, bare-headed so the hair shows.
+#   Only player choices: a choice whose ChrCustomizationReq lacks the player flag (1) is not drawn on a player.
 HAND_BUILT = {
     "liadrin": {
-        "options": {9035: 60998, 9036: 61023, 9038: 61056, 9230: 63029},
+        "options": {9033: 60949, 9034: 62211, 9035: 60998, 9036: 62836, 9037: 61045, 9038: 62421, 9039: 61086,
+                    9040: 61098, 9041: 61101, 9043: 61119, 9044: 61126, 9046: 61137, 9048: 61146, 9218: 79306,
+                    9219: 62903, 9230: 63029, 9233: 63099, 9234: 63103},
         "slots": {2: 16953, 4: 16958, 5: 16952, 6: 16954, 7: 16957, 8: 16951, 9: 16956},
     },
 }
@@ -79,6 +82,7 @@ def main():
     appearances = load("ItemAppearance")
     modified = load("ItemModifiedAppearance")
     option_db2 = load("ChrCustomizationOption")      # [Name, ID, SecondaryID, Flags, ChrModelID, ...]
+    req_db2 = load("ChrCustomizationReq")             # [Name, Flags, ...]
     choice_db2 = load("ChrCustomizationChoice")      # [Name, ID, ChrCustomizationOptionID, ...]
     race_model = {(v[0], v[2]): v[1] for v in load("ChrRaceXChrModel").values()}   # (race, sex) -> ChrModel
 
@@ -114,6 +118,9 @@ def main():
                 ch = choice_db2.get(choice)
                 if not opt or opt[4] != own_model or not ch or ch[2] != option:
                     sys.exit(f"{cid}: option {option} choice {choice} is not one of her race's model {own_model}")
+                req = req_db2.get(ch[3])
+                if ch[3] and (not req or not req[1] & 1):
+                    sys.exit(f"{cid}: choice {choice} is not a player choice (ChrCustomizationReq {ch[3]})")
                 look_rows.append((cid, "option", option, choice))
             for equip_slot, item_id in look["slots"].items():
                 if item_id not in item_db2 or not any(v[1] == item_id for v in modified.values()):
