@@ -61,6 +61,8 @@ ROLLBACK = ROOT / "custom-sql" / "095_lore_companions.rollback.sql"
 #            High General Abbendis at Tyr's Hand (10828); 10339 Grand Inquisitor Isillien (1840); 8705 Princess Moira
 #            Bronzebeard in Blackrock Depths (8929); 0 for Liadrin, whose models are not in this client: the Skyborne
 #            model (blood elves are NPC-only here) with a look built by hand (HAND_BUILT in lore_companion_looks.py)
+#   scale:   1 / the display's own CreatureDisplayInfo scale (1.2 for most lore displays, 1.25 Whitemane, 1.3 Sylvanas),
+#            so she stands at a player's size: every race's player display has scale 1.0
 #   role:    dps | healer | tank, the bot module's companion role
 #   spec:    a Classic spec id in the bot module's retail numbering (64 Frost mage, 257 Holy priest, 263 Enhancement shaman, 254
 #            Marksmanship hunter, 70 Retribution, 66 Protection and 65 Holy paladin,
@@ -68,14 +70,14 @@ ROLLBACK = ROOT / "custom-sql" / "095_lore_companions.rollback.sql"
 #   weapons: main hand, off hand, ranged: the item ids drawn in her hands, the lore creature's (creature_equip_template), 0 none.
 #            Her armour slots are drawn empty, so the lore model's own outfit shows; her real gear still does the fighting.
 COMPANIONS = [
-    ("jaina",     "Jaina",     "Proudmoore", "Lady Jaina Proudmoore",      1, 8, 1, 2970, 1.0, "dps",    64,  1, 2177, 12869, 0),
-    ("whitemane", "Sally",     "Whitemane",  "High Inquisitor Whitemane",  1, 5, 1, 2043, 1.0, "healer", 257, 2, 7826, 0,     0),
+    ("jaina",     "Jaina",     "Proudmoore", "Lady Jaina Proudmoore",      1, 8, 1, 2970, 0.83, "dps",    64,  1, 2177, 12869, 0),
+    ("whitemane", "Sally",     "Whitemane",  "High Inquisitor Whitemane",  1, 5, 1, 2043, 0.8, "healer", 257, 2, 7826, 0,     0),
     ("tyrande",   "Tyrande",   "Whisperwind", "High Priestess Tyrande Whisperwind", 4, 5, 1, 7274, 1.0, "healer", 257, 3, 5598, 0, 14105),
-    ("thrall",    "Thrall",    "",           "Thrall, Warchief of the Horde", 2, 7, 0, 4527, 1.0, "dps", 263, 4, 12183, 0, 0),
-    ("sylvanas",  "Sylvanas",  "Windrunner", "Lady Sylvanas Windrunner",   95, 3, 1, 11657, 1.0, "dps",   254, 5, 2179,  0, 14118),
-    ("tirion",    "Tirion",    "Fordring",   "Tirion Fordring",            1, 2, 0, 9477, 1.0, "dps",    70,  6, 14082, 0,     0),
-    ("renault",   "Renault",   "Mograine",   "Scarlet Commander Mograine", 1, 2, 0, 2042, 1.0, "tank",   66,  7, 7706,  12933, 0),
-    ("brigitte",  "Brigitte",  "Abbendis",   "High General Brigitte Abbendis", 1, 2, 1, 10431, 1.0, "healer", 65, 8, 13104, 12933, 0),
+    ("thrall",    "Thrall",    "",           "Thrall, Warchief of the Horde", 2, 7, 0, 4527, 0.83, "dps", 263, 4, 12183, 0, 0),
+    ("sylvanas",  "Sylvanas",  "Windrunner", "Lady Sylvanas Windrunner",   95, 3, 1, 11657, 0.77, "dps",   254, 5, 2179,  0, 14118),
+    ("tirion",    "Tirion",    "Fordring",   "Tirion Fordring",            1, 2, 0, 9477, 0.83, "dps",    70,  6, 14082, 0,     0),
+    ("renault",   "Renault",   "Mograine",   "Scarlet Commander Mograine", 1, 2, 0, 2042, 0.83, "tank",   66,  7, 7706,  12933, 0),
+    ("brigitte",  "Brigitte",  "Abbendis",   "High General Brigitte Abbendis", 1, 2, 1, 10431, 0.83, "healer", 65, 8, 13104, 12933, 0),
     ("isillien",  "Isillien",  "",           "Grand Inquisitor Isillien",  1, 5, 0, 10339, 1.0, "dps",    258, 9, 12591, 0,     0),
     ("moira",     "Moira",     "Bronzebeard", "Princess Moira Bronzebeard", 3, 5, 1, 8705, 1.0, "dps",    258, 10, 0,    0,     0),
     ("liadrin",   "Liadrin",   "",           "Lady Liadrin, Blood Knight Matriarch", 95, 2, 1, 0, 1.0, "tank", 66, 11, 19352, 19349, 0),
