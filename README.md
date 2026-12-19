@@ -813,6 +813,29 @@ never started a server, so steps 4 and 5 only turned up during the deploy:
 5. Stop it, run `tools/rerun_custom_sql.sh` (it lists the tables that
    changed: those upstream had overwritten), start again.
 
+The 2026-12-18 merge (WoW Forever 0.1.43, client builds 71427 and 71542;
+trunk merge `04e90776f7`, bots merges `9bff735a2f` of trunk and `4bd781d131`
+of upstream `forever-bots`; 3 auth, 3 characters, 30 hotfixes and 128 world
+files) had three conflicts on trunk:
+- **`Player.cpp`:** upstream's new `Player::IsQuestTrivial` replaced our
+  world-scaled check at its two call sites. It now takes the world-scaled
+  quest level first.
+- **`Unit.cpp`:** upstream split the melee log into `FillAttackerStateUpdate`
+  and `SendAttackSwingLandedLog`, sent after the damage with the victim's real
+  health. That replaces our "health after the swing" guess. Ours stays in two
+  places: `GetSwingOverDamage` uses `WorldScale::DamageBeyondHealth`, and a
+  world-scaled creature gets no landed log.
+- **`WorldSession::SendAccountDataTimes`:** ours stays, as at the last merge.
+
+The bots merges were clean. `rerun_custom_sql.sh` put back rows in
+`world.conditions` and `world.quest_template`, and the updater re-ran nothing
+at the first start. Config: 71427 and 71542 are added to
+`Realm.AlsoAcceptBuilds`. Upstream's new settings keep their defaults:
+`Classic.ForeverRage` 1 (rage as live), `Classic.ShapeshiftIndoorsRules` 1,
+`Instance.KeepDungeonProgress` 0, `LazyKey.Enable` 0, and the new bot settings
+(`Playerbot.Remote.*`, world bot passers-by, live gold). Backups:
+`server/backups/pre-0.1.43-20261218-2057-*`.
+
 The 2026-12-13 merge (WoW Forever 0.1.42.1, client build 71346; trunk merge
 `4b3e346338`, bots merges `40326c8760` of upstream `forever-bots` and
 `bbed485dfa` of trunk; 1 auth, 2 characters, 20 hotfixes and 157 world files)
