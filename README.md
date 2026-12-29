@@ -813,6 +813,34 @@ never started a server, so steps 4 and 5 only turned up during the deploy:
 5. Stop it, run `tools/rerun_custom_sql.sh` (it lists the tables that
    changed: those upstream had overwritten), start again.
 
+The 2026-12-29 merge (WoW Forever 0.1.44 and 0.1.45, client build 71619;
+trunk merge `896983ba20`, bots merges `d8abb100f2` of trunk and `a27ab1d336`
+of upstream `forever-bots`; 2 auth, 4 characters, 31 hotfixes and 507 world
+custom files, plus one in `sql/updates/world/master/` that the updater applies
+itself) had seven conflicts on trunk:
+- **`KillRewarder.cpp`:** upstream's `_isPvP` check for reputation, with our
+  `WorldScale.GroupXPSplit` XP rate.
+- **`Player.cpp`/`.h`:** our `UpdateStablePetHappiness` and upstream's new
+  `UpdateStablePetExperience` sit side by side.
+- **`StatSystem.cpp`:** upstream's one mana-from-Spirit formula and the main
+  realm's health-from-Spirit rates (`ClassicStatRates.h`), both on the class
+  stance's class. The Dwarf floor for Skyborne is gone: it guarded the vanilla
+  fits, and the per-point rates never fall to zero. Upstream's new crit and
+  dodge rate lookups in `Player.cpp` take the stance's class too.
+- **`TraitHandler.cpp`:** upstream's saved-loadout check, then our shared
+  talent points state.
+- **`Formulas.h`, `Spell.cpp`:** both sets of includes.
+
+`bots` merged trunk first this time (only `NOTICE.md` conflicted, which we
+never edit: upstream's `forever-bots` copy), then `upstream/forever-bots`
+cleanly. `rerun_custom_sql.sh` put back rows in `world.class_expansion_requirement`,
+`creature_loot_template`, `creature_questitem`, `quest_poi` and
+`quest_poi_points`; the updater re-ran nothing of ours. Config: 71619 is
+added to `Realm.AlsoAcceptBuilds`. Upstream's new defaults are kept, among
+them `Classic.ForeverKillXp` 1 (live XP for lower mobs), the new PvP rank
+points, `Creature.WoundedSlowdown` 1 and `Forever.VanillaPermafrost` /
+`Forever.VanillaConeOfCold` 0. Backups: `server/backups/pre-0.1.45-20261229-1705-*`.
+
 The 2026-12-18 merge (WoW Forever 0.1.43, client builds 71427 and 71542;
 trunk merge `04e90776f7`, bots merges `9bff735a2f` of trunk and `4bd781d131`
 of upstream `forever-bots`; 3 auth, 3 characters, 30 hotfixes and 128 world
